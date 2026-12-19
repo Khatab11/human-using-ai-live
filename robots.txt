@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://khatab11.github.io/human-using-ai-live/sitemap.xml
