@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<style id="fg">html{display:none!important}</style><script>if(top===self)document.getElementById("fg").remove();else try{top.location.replace(location.href)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>الزيارات · Human Using AI</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--ink:#f4f4f1;--paper:#0b0b0b;--mut:#9a9a94;--dim:#2a2a28;--line:2px solid var(--ink)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:400 15px/1.55 'Chakra Petch','Changa',sans-serif;padding:24px 16px 80px}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:20px}
+h1{font-size:28px;font-weight:700}
+h2{font-size:15px;font-weight:600;margin-bottom:10px;color:var(--mut)}
+.box{border:var(--line);box-shadow:6px 6px 0 var(--ink);padding:18px;background:#111}
+button,input{font:inherit;color:inherit}
+button{background:var(--paper);border:var(--line);box-shadow:4px 4px 0 var(--ink);padding:8px 14px;cursor:pointer;font-weight:600}
+button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+button:active{transform:translate(4px,4px);box-shadow:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+input{background:var(--paper);border:var(--line);padding:8px 12px;width:100%;direction:ltr}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.top{justify-content:space-between}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.kpi b{display:block;font-size:34px;font-weight:700;line-height:1.1;margin-top:4px}
+.kpi span{color:var(--mut);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:160px;direction:ltr;border-bottom:var(--line)}
+.bars i{flex:1;background:var(--ink);min-height:1px;position:relative}
+.bars i:hover{background:var(--mut)}
+.axis{display:flex;justify-content:space-between;direction:ltr;color:var(--mut);font-size:12px;margin-top:6px}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 0;border-bottom:1px solid var(--dim);vertical-align:top}
+td.n{text-align:left;font-weight:600;white-space:nowrap;padding-inline-start:12px}
+td .bar{height:3px;background:var(--ink);margin-top:4px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.mut{color:var(--mut);font-size:13px}
+.log td{font-size:13px;padding-inline-end:10px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="row top"><h1>زيارات الموقع</h1><button id="out" hidden>خروج</button></div>
+
+  <form id="door" class="box" style="display:grid;gap:12px;max-width:440px">
+    <label for="key">مفتاح الـ inbox</label>
+    <input id="key" type="password" autocomplete="current-password" required>
+    <button type="submit">افتح</button>
+    <p id="say" class="mut"></p>
+  </form>
+
+  <section id="app" hidden style="display:grid;gap:20px">
+    <div class="row">
+      <button data-d="1">النهارده</button><button data-d="7">7 أيام</button><button data-d="30">30 يوم</button><button data-d="90">90 يوم</button><button data-d="365">سنة</button>
+      <span id="since" class="mut"></span>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="box"><h2 id="chartT">الزيارات كل يوم</h2><div class="bars" id="bars"></div><div class="axis" id="axis"></div></div>
+    <div class="grid">
+      <div class="box"><h2>جايين منين</h2><table id="t-src"></table></div>
+      <div class="box"><h2>الصفحات</h2><table id="t-page"></table></div>
+      <div class="box"><h2>المكان (من المنطقة الزمنية)</h2><table id="t-tz"></table></div>
+      <div class="box"><h2>الجهاز</h2><table id="t-dev"></table></div>
+      <div class="box"><h2>المتصفح</h2><table id="t-br"></table></div>
+      <div class="box"><h2>نظام التشغيل</h2><table id="t-os"></table></div>
+      <div class="box"><h2>لغة الجهاز</h2><table id="t-lang"></table></div>
+      <div class="box"><h2>أول مرة ولا راجع</h2><table id="t-back"></table></div>
+    </div>
+    <div class="box"><h2>آخر 60 صفحة اتفتحت</h2><div class="scroll"><table class="log" id="log"></table></div></div>
+    <p class="mut">الأرقام من غير كوكيز ومن غير IP. "زائر" = نفس الجهاز في نفس اليوم. زياراتك إنت مش بتتحسب على الجهاز ده.
+      <button id="me" type="button" style="margin-inline-start:8px"></button></p>
+  </section>
+</main>
+<script>
+(()=>{
+  const API=/(^|\.)humanusingai\.com$|\.github\.io$/.test(location.hostname)?'https://clever-salamander-641.eu-west-1.convex.site':'https://healthy-crane-849.eu-west-1.convex.site';
+  const $=s=>document.querySelector(s), K='hua-inbox';
+  const store={get:()=>{try{return sessionStorage.getItem(K)}catch{return null}},set:v=>{try{v?sessionStorage.setItem(K,v):sessionStorage.removeItem(K)}catch{}}};
+  let key=store.get(), days=+(localStorage.getItem('hua-stats-days')||30), rows=[];
+  const WHY={key:'المفتاح ده مش صح.',slow:'محاولات كتير. استنى ربع ساعة.'};
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const nf=new Intl.NumberFormat('en');
+
+  // where a visit came from, in words
+  const SRC=[[/linkedin|lnkd\.in/,'LinkedIn'],[/google/,'Google'],[/bing/,'Bing'],[/duckduckgo/,'DuckDuckGo'],
+    [/^t\.co$|^x$|(^|\.)x\.com$|twitter/,'X'],[/facebook|^fb(\.me)?$/,'Facebook'],[/instagram|^ig$/,'Instagram'],[/github/,'GitHub'],
+    [/chatgpt|openai/,'ChatGPT'],[/perplexity/,'Perplexity'],[/claude/,'Claude'],[/behance/,'Behance'],[/youtube|youtu\.be/,'YouTube'],
+    [/whatsapp|^wa$/,'WhatsApp'],[/telegram|^t\.me$/,'Telegram'],[/^direct$/,'مباشر (لينك متبعت، واتساب، أو مكتوب)'],[/^internal$/,'من صفحة تانية في الموقع']];
+  const src=s=>{for(const [re,n] of SRC) if(re.test(s)) return n; return s};
+  const place=tz=>tz?tz.split('/').pop().replace(/_/g,' ')+(tz.includes('/')?' · '+tz.split('/')[0]:''):'مش معروف';
+  const DEV={phone:'موبايل',tablet:'تابلت',desktop:'كمبيوتر'};
+  const page=p=>({'/':'البروفايل (الرئيسية)','/work':'Work','/book-call':'Book a call','/designer-kit':'Designer Kit'}[p]||p);
+  const dur=s=>s==null?'—':s<60?Math.round(s)+'s':Math.floor(s/60)+'m '+String(Math.round(s%60)).padStart(2,'0')+'s';
+
+  async function load(){
+    const r=await fetch(API+'/stats',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify({days})});
+    const j=await r.json().catch(()=>({}));
+    if(!r.ok) throw new Error(j.error||'net');
+    rows=j.rows; draw();
+  }
+  async function open(){
+    $('#say').textContent='';
+    try{await load();store.set(key);localStorage.setItem('hua-nocount','1');show(true)}
+    catch(e){$('#say').textContent=WHY[e.message]||'في مشكلة في الاتصال. جرّب تاني.';key=null;store.set(null);show(false)}
+  }
+  function show(on){$('#door').hidden=on;$('#app').hidden=!on;$('#out').hidden=!on;meBtn()}
+  function meBtn(){const off=!!localStorage.getItem('hua-nocount');$('#me').textContent=off?'احسب زياراتي تاني':'متحسبش زياراتي'}
+
+  function count(list,f){const m=new Map();for(const x of list){const k=f(x);m.set(k,(m.get(k)||0)+1)}return [...m].sort((a,b)=>b[1]-a[1])}
+  function table(id,pairs,label,max=12){
+    const tot=pairs.reduce((a,b)=>a+b[1],0)||1, top=pairs[0]?pairs[0][1]:1;
+    $(id).innerHTML=pairs.slice(0,max).map(([k,n])=>`<tr><td>${esc(label(k))}<div class="bar" style="width:${n/top*100}%"></div></td><td class="n">${nf.format(n)} <span class="mut">${Math.round(n/tot*100)}%</span></td></tr>`).join('')||'<tr><td class="mut">لسه مفيش</td></tr>';
+  }
+  function draw(){
+    document.querySelectorAll('[data-d]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.d===days));
+    const from=days===1?new Date(new Date().setHours(0,0,0,0)).getTime():0;
+    const R=from?rows.filter(r=>r.at>=from):rows;
+    const entries=R.filter(r=>r.src!=='internal');           // a visit = arriving on the site from outside
+    const people=new Set(R.map(r=>r.day)).size;
+    const timed=R.filter(r=>r.secs!=null&&r.secs>0), avg=timed.length?timed.reduce((a,r)=>a+r.secs,0)/timed.length:null;
+    const backN=entries.filter(r=>r.back).length;
+    $('#kpis').innerHTML=[['زيارات',entries.length],['زوار',people],['صفحات اتشافت',R.length],['متوسط الوقت على الصفحة',dur(avg)],['رجعوا تاني',entries.length?Math.round(backN/entries.length*100)+'%':'—']]
+      .map(([t,v])=>`<div class="box kpi"><span>${t}</span><b class="ltr">${typeof v==='number'?nf.format(v):v}</b></div>`).join('');
+    $('#since').textContent=R.length?'أول زيارة في الفترة: '+new Date(Math.min(...R.map(r=>r.at))).toLocaleString('ar-EG-u-nu-latn',{dateStyle:'medium',timeStyle:'short'}):'';
+    // chart: per hour for today, per day otherwise
+    const byHour=days===1, n=byHour?24:days, bins=new Array(n).fill(0), now=new Date();
+    const start=byHour?from:new Date(now.getFullYear(),now.getMonth(),now.getDate()-n+1).getTime();
+    for(const r of entries){const i=byHour?new Date(r.at).getHours():Math.floor((r.at-start)/864e5);if(i>=0&&i<n)bins[i]++}
+    const mx=Math.max(1,...bins), lab=i=>byHour?i+':00':new Date(start+i*864e5).toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+    $('#chartT').textContent=byHour?'الزيارات كل ساعة النهارده':'الزيارات كل يوم';
+    $('#bars').innerHTML=bins.map((v,i)=>`<i style="height:${v/mx*100}%" title="${lab(i)}: ${v}"></i>`).join('');
+    $('#axis').innerHTML=`<span>${lab(0)}</span><span>${lab(Math.floor(n/2))}</span><span>${lab(n-1)}</span>`;
+    table('#t-src',count(entries,r=>src(r.src)),x=>x,15);
+    table('#t-page',count(R,r=>r.path),page);
+    table('#t-tz',count(entries,r=>r.tz),place);
+    table('#t-dev',count(entries,r=>r.device),x=>DEV[x]||x);
+    table('#t-br',count(entries,r=>r.browser),x=>x);
+    table('#t-os',count(entries,r=>r.os),x=>x);
+    table('#t-lang',count(entries,r=>(r.lang||'?').split('-')[0]),x=>x);
+    table('#t-back',count(entries,r=>r.back),x=>x?'راجع تاني':'أول مرة');
+    $('#log').innerHTML='<tr class="mut"><td>الوقت</td><td>الصفحة</td><td>جاي منين</td><td>الجهاز</td><td>المكان</td><td>قعد قد إيه</td></tr>'+
+      R.slice(0,60).map(r=>`<tr><td class="ltr">${new Date(r.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</td><td>${esc(page(r.path))}</td><td>${esc(src(r.src))}</td><td>${DEV[r.device]||r.device} · ${esc(r.os)}</td><td>${esc(place(r.tz))}</td><td class="ltr">${dur(r.secs)}</td></tr>`).join('');
+  }
+
+  $('#door').onsubmit=e=>{e.preventDefault();key=$('#key').value.trim();$('#key').value='';open()};
+  $('#out').onclick=()=>{key=null;store.set(null);show(false)};
+  $('#me').onclick=()=>{localStorage.getItem('hua-nocount')?localStorage.removeItem('hua-nocount'):localStorage.setItem('hua-nocount','1');meBtn()};
+  document.querySelectorAll('[data-d]').forEach(b=>b.onclick=async()=>{days=+b.dataset.d;localStorage.setItem('hua-stats-days',days);try{await load()}catch(e){if(e.message==='key'){key=null;store.set(null);show(false)}}});
+  if(key) open();
+})();
+</script>
+</body>
+</html>
