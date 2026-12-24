@@ -32,4 +32,4 @@ const SKIN=['#b98560','#a06f4c','#8a5c3f','#6b4630'];
 // راكب على فرسه بمقاس الجيش، وعلامة الناس المعروفة بالاسم، ونقط الطريق
 const MRIDE=[spr(['...HH...q','...FF...q','..RRRr..q','..RRRrX..','XXXRRXXX.','XXXXXXx..','.x..x....','.x..x....'],PM,4),spr(['...HH...q','...FF...q','..RRRr..q','..RRRrX..','XXXRRXXX.','XXXXXXx..','..x..x...','..x..x...'],PM,4)];
 const SHEEP=[spr(['......kk','.CCCCCkk','CCCCCCk.','CCCCCCc.','.CcccC..','.k..k...'],{C:1,c:2,k:3}),spr(['........','.CCCCC..','CCCCCCkk','CCCCCCkk','.CcccCk.','.k..k...'],{C:1,c:2,k:3})];
-const MARK=spr(['AAA','AAA','.A.'],{A:1},1),DOT=spr(['AA','AA'],{A:1},1);
+const MARK=spr(['AAA','AAA','.A.'],{A:1},1),DOT=spr(['AA','AA'],{A:1},1),BDOT=spr(Array(30).fill('A'.repeat(30)),{A:1},1);
