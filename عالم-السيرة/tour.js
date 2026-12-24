@@ -1,0 +1,82 @@
+// التجربة: القصة بتمشي لوحدها بالصوت، والمستخدم يوقف ويستكشف. بيركب فوق story.js و world.js من غير ما يعدّلهم
+const VO={rawi:['راوي 1: هادي وواضح',1.1],ahmed:['راوي 2: وثائقي',1.05],mohammed:['راوي 3: عميق',.95]},QG={husary:1.2,minshawi:.42,basit:.85};
+// كلام النبي ﷺ: الراوي ينقله بعد «قال رسول الله ﷺ»، أو نص في سكوت. القرار الأخير لسه
+const PR={say:'الراوي ينقله',text:'مكتوب في سكوت'};
+const T_={tk:0,mode:'idle',hold:false,end:0,to:null,found:new Set(),cfg:{v:'rawi',q:'husary',p:'say',m:0},rec:null,finds:{}};
+try{const s=JSON.parse(localStorage.getItem('seerah-lab')||'{}');if(VO[s.v])T_.cfg.v=s.v;if(QG[s.q])T_.cfg.q=s.q;if(PR[s.p])T_.cfg.p=s.p;(s.f||[]).forEach(f=>T_.found.add(f));T_.at=s.at}catch(e){}
+const keep=()=>{try{localStorage.setItem('seerah-lab',JSON.stringify({v:T_.cfg.v,q:T_.cfg.q,p:T_.cfg.p,f:[...T_.found],at:T_.at}))}catch(e){}};
+// ---------- الصوت: راوي أو قارئ واحد في المرة، وتحته صوت المكان
+const AU={c:null,buf:{},cur:null,amb:null,
+init(){if(!this.c){this.c=new (window.AudioContext||webkitAudioContext)();this.out=this.c.createGain();this.out.gain.value=T_.cfg.m?0:1;this.out.connect(this.c.destination)}this.c.resume()},
+get(u){return this.buf[u]||(this.buf[u]=fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.arrayBuffer()}).then(b=>this.c.decodeAudioData(b)).catch(e=>{delete this.buf[u];throw e}))},
+play(b,g){this.stop();const s=this.c.createBufferSource(),v=this.c.createGain();s.buffer=b;v.gain.value=g;s.connect(v).connect(this.out);const o=this.cur={s,v,t0:this.c.currentTime,d:b.duration};s.start();return o},
+stop(){const o=this.cur;if(!o)return;this.cur=null;const t=this.c.currentTime;o.v.gain.setTargetAtTime(0,t,.03);try{o.s.stop(t+.15)}catch(e){}},
+at(o){return this.c.currentTime-o.t0},
+async bed(k){if(this.amb&&this.amb.k==k)return;const b=await this.get(`audio/${k}.mp3`).catch(()=>0);if(!b||this.amb&&this.amb.k==k)return;const old=this.amb;if(old){old.v.gain.setTargetAtTime(0,this.c.currentTime,.4);old.s.stop(this.c.currentTime+3)}const s=this.c.createBufferSource(),v=this.c.createGain();s.buffer=b;s.loop=true;v.gain.value=0;s.connect(v).connect(this.out);s.start();this.amb={k,s,v};this.level(this.tg??.5,1.5)},
+level(x,sec=1){this.tg=x;if(this.amb){const g=this.amb.v.gain,t=this.c.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(x,t+sec)}},
+mute(m){T_.cfg.m=m;if(this.c)this.out.gain.setTargetAtTime(m?0:1,this.c.currentTime,.05)}};
+// انتظار بيقف مع الإيقاف، ويتلغي لو القصة اتنقلت
+const nap=(sec,me,tick)=>new Promise(r=>{let left=sec*1000,l=performance.now();const f=()=>{const n=performance.now();if(me!=T_.tk)return r(false);if(!T_.hold)left-=n-l;l=n;tick&&tick(clamp(1-left/sec/1000,0,1));left<=0?r(true):setTimeout(f,60)};f()});
+const until=(o,me,tick)=>new Promise(r=>{const f=()=>{if(me!=T_.tk)return r(false);const t=AU.at(o);tick&&tick(t);t>=o.d?r(true):setTimeout(f,60)};f()});
+const PAN=['story','paused','invite','found','fin','ayah'],panel=id=>{PAN.forEach(p=>$(p).hidden=p!=id);dirty=true};
+const words=t=>t.trim().split(/\s+/).length;
+// ---------- الطيران: بنعرف منه الكاميرا رايحة فين وهتوصل إمتى
+const HOOK=()=>{const f=flyTo;flyTo=(b,o)=>{const ms=f(b,o);T_.to=b;T_.end=performance.now()+(ms||0);return ms};
+  const r=relayer;relayer=()=>{if(T_.mode=='play'||T_.mode=='idle')return r();const s=STORY.on;STORY.on=false;try{r()}finally{STORY.on=s}};
+  const s=select;select=h=>{const L=h.L||W,l=h.lm&&L.lms[h.lm],k=l&&FIND(L.pid,l.id);if(k){discover(k);return}s(h)};
+  const en=ensure;ensure=id=>en(id).then(L=>{mark(L);return L})};
+const FIND=(p,id)=>Object.keys(T_.finds).find(k=>T_.finds[k].p==p&&T_.finds[k].lm==id);
+function mark(L){for(const b of L.lb)if(b){const k=FIND(L.pid,b.l.id);if(b.p0==null)b.p0=b.l.pr;if(!k){if(b.e.classList.contains('find')){b.l.pr=b.p0;b.e.classList.remove('find','seen');b.e.onclick=null;b.w=0}continue}b.l.pr=11;b.e.classList.add('find');b.e.classList.toggle('seen',T_.found.has(k));b.w=0;b.e.onclick=()=>discover(k)}dirty=true}
+const count=()=>{const k=Object.keys(T_.finds);return`اكتشفت ${k.filter(f=>T_.found.has(f)).length} من ${k.length}`};
+// ---------- القصة
+STORY.load=async function(){if(!this.all){HOOK();const[t,t2,r]=await Promise.all(['tour-1','tour-2','reciters'].map(n=>fetch(`data/${n}.json`,{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error(n);return r.json()})));this.all=[t,t2];T_.rec=r;[...T_.found].forEach(f=>t.finds[f]||t2.finds[f]||T_.found.delete(f));const p=T_.at,ps=p&&this.all[p[0]]&&this.all[p[0]].stops[p[1]];if(ps&&ps.b[p[2]]&&(p[0]||p[1]||p[2])){this.saved=1;[this.e,this.i]=p}else T_.at=null;this.d=this.all[this.e];T_.finds=this.d.finds;this.seenOne=1;Object.values(LY).forEach(mark);chooser();ensure('makkah_r').catch(()=>0);ensure('hira').catch(()=>0)}return this.all};
+const go0=STORY.go;STORY.go=function(i,b){cut();T_.mv=T_.pm=T_.sk=null;T_.mode='play';panel('story');return go0.call(this,i,b).then(()=>{T_.fw=!!(W.mv&&W.mv.follow);return AU.c&&AU.bed(this.d.stops[i].bed)})};
+STORY.exit=()=>{};STORY.i=0;
+// كل حلقة ليها أماكنها، فالعلامات بتتغير مع الحلقة
+const open0=STORY.open;STORY.open=async function(e,i,b){await this.load();const d=this.all[clamp(e,0,this.all.length-1)];T_.fin=false;T_.cam=null;if(d.finds!==T_.finds){T_.finds=d.finds;Object.values(LY).forEach(mark)}return open0.call(this,e,i,b)};
+const move0=STORY.move;STORY.move=function(d){if(!this.on||T_.mode=='end')return;if(T_.mode!='play'){if(d>0&&T_.next)return resume();T_.mode='play'}const s=this.d.stops[this.i];if(d>0&&this.b+1>=s.b.length&&this.i+1>=this.d.stops.length)return finish();return move0.call(this,d)};
+STORY.show=function(k){const s=this.d.stops[this.i],b=s.b[k];this.b=k;cut();T_.mode='play';T_.next=null;W.spot=b.f?'who:'+b.f:null;if(M.later&&k>=1){setMood(M.later.k,M.later.dur);M.later=null}T_.at=[this.e,this.i,k];keep();frozen=!!b.v;closeCard();
+  if(b.v){const t=$('aT');$('aH').textContent=b.h;$('aN').textContent=b.v[1]==b.v[2]?`سورة ${b.vn}، الآية ${b.v[1]}`:`سورة ${b.vn}، الآيات ${b.v[1]} إلى ${b.v[2]}`;t.textContent='';b.a.forEach((x,j)=>{const e=document.createElement('span');e.textContent=x+'\u00a0\u06dd'+String(b.v[1]+j).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);t.append(e,' ')});$('aM').hidden=true;this.src($('aS'),b);$('aQ').textContent='القارئ: '+T_.rec[T_.cfg.q].n}
+  else{panel('story');$('sT').textContent=s.n;$('sW').textContent=s.t;$('sWho').textContent=b.pr&&T_.cfg.p=='say'?'الراوي ينقل قول النبي ﷺ':b.w||'';$('sWho').hidden=!b.w;$('sX').textContent=b.n||b.q;$('sX').className=b.q?'q':'';$('sX').scrollTop=0;this.src($('sS'),b);const d=$('sD');d.textContent='';s.b.forEach((_,j)=>{const e=document.createElement('i');if(j<=k)e.className='on';d.append(e)});$('sPrev').disabled=!this.i&&!k;$('sC').textContent=count()}
+  say(b,k)};
+function cut(){T_.tk++;T_.hold=false;if(AU.c){AU.stop();AU.c.resume()}btn()}
+function btn(){$('aPause').textContent=T_.hold?'كمّل':'وقّف'}
+async function say(b,k){const me=T_.tk,ok=()=>me==T_.tk;if(!AU.c)return;
+  const nx=STORY.d.stops[STORY.i].b[k+1]||(STORY.d.stops[STORY.i+1]||{b:[]}).b[0];if(nx&&(nx.a_id||nx.v))AU.get(nx.v?rec(nx.v[0]):url(nx.a_id)).catch(()=>0);
+  if(b.v)return verses(b,me);
+  // مع كلام النبي ﷺ صوت المكان بيسكت خالص في الحالتين
+  const v=b.say&&!(b.pr&&T_.cfg.p=='text');AU.level(b.pr||b.hush?0:.5,1);
+  const left=T_.end-performance.now();if(left>0&&!await nap(left/1000,me))return;
+  if(v){const a=await AU.get(url(b.a_id)).catch(()=>0);if(!ok())return;if(a){if(!await until(AU.play(a,VO[T_.cfg.v][1]),me))return}else if(!await nap(Math.max(4,words(b.say)/1.8),me))return;if(!await nap(.7,me))return}
+  else if(!await nap(Math.max(4,words(b.q)/2),me))return;
+  next()}
+const url=id=>`audio/${T_.cfg.v}/${id}.mp3`,rec=(n,q=T_.cfg.q)=>`audio/quran/${q}-${n}.mp3`;
+// كل الأصوات تسكت، وبعدها القارئ لوحده
+async function verses(b,me){const R=T_.rec[T_.cfg.q],g=QG[T_.cfg.q],sp=[...$('aT').children];panel('ayah');$('ayah').classList.add('wait');AU.level(0,1);const a=await AU.get(rec(b.v[0])).catch(()=>0);if(!await nap(2,me))return;$('ayah').classList.remove('wait');$('aPause').focus({preventScroll:true});
+  const lit=t=>{let n=-1;R.t[b.v[0]].forEach((x,i)=>{if(t>=x-.15)n=i});sp.forEach((e,i)=>e.className=i==n?'now':'dim')};
+  if(a){if(!await until(AU.play(a,g),me,lit))return}else if(!await nap(20,me))return;sp.forEach(e=>e.className='');if(!await nap(2,me))return;next()}
+function next(){const s=STORY.d.stops[STORY.i];if(STORY.b+1<s.b.length)return STORY.show(STORY.b+1);if(s.find&&!T_.found.has(s.find))return invite(s.find);STORY.i+1<STORY.d.stops.length?STORY.go(STORY.i+1,0):finish()}
+async function invite(k){cut();const me=T_.tk;T_.mode='invite';T_.next=STORY.i+1;T_.inv=k;$('iN').textContent=T_.finds[k].n;panel('invite');if(await nap(5,me,p=>$('iB').style.transform=`scaleX(${1-p})`))resume()}
+async function discover(k){const F=T_.finds[k];if(!STORY.on)return;if(T_.mode=='play')hold();cut();const me=T_.tk;T_.mode='find';closeCard();const L=await ensure(F.p);if(me!=T_.tk)return;const l=L.lms.find(l=>l&&l.id==F.lm);setW(L);frozen=false;T_.sk=T_.sk||{k:M.sky,c:M.cyc};setMood('day',T_.sk.k=='day'&&!T_.sk.c?0:2);
+  $('fN').textContent=F.n;$('fX').textContent=F.say;const s=$('fS');s.textContent='';const a=document.createElement('a');a.href=F.url;a.target='_blank';a.rel='noopener';a.textContent=F.src;s.append('المصدر: ',a,' · المكان: '+GR[F.g]);T_.found.add(k);keep();mark(L);$('fC').textContent=count();$('fGo').textContent=T_.fin?'ارجع للنهاية':'كمّل القصة';panel('found');
+  const v=near(L,F.z*(innerWidth<821?.7:1)),[e,n]=toG(L,l.x,l.y),ms=flyTo({e,n,el:L.e0+hAt(l.x,l.y)*L.mpc-innerHeight*.15*v.m/v.px,...v,phi:L.fr[2]-(L.yaw||0)});AU.level(.5,1);if(!await nap((ms||0)/1000,me))return;const b=await AU.get(url(F.a_id)).catch(()=>0);if(b&&me==T_.tk)await until(AU.play(b,VO[T_.cfg.v][1]),me)}
+// ---------- وقّف وكمّل: بنفتكر الكاميرا ونعيد الجملة من أولها
+function sky(){const k=T_.sk;if(!k)return;T_.sk=null;if(k.c){M.cyc=k.c;M.fade=null}else if(M.sky!=k.k)setMood(k.k,1)}
+function hold(){const L=LY[STORY.d.stops[STORY.i].p];if(L&&L.mv){T_.mv=[L,L.mv];L.mv=null}if(L&&L.pm&&L.pm.length){T_.pm=[L,L.pm];L.pm=[]}T_.cam=performance.now()<T_.end&&T_.to?T_.to:camG();T_.fol=T_.fw}
+function pause(){if(T_.mode!='play'||!STORY.on)return;const b=STORY.d.stops[STORY.i].b[STORY.b];if(b.v){T_.hold=!T_.hold;AU.c[T_.hold?'suspend':'resume']();btn();return}hold();cut();T_.mode='pause';AU.level(.5,1);panel('paused');$('pGo').focus({preventScroll:true})}
+function resume(){const n=T_.next;closeCard();if(T_.fin){cut();return finish()}if(n!=null){T_.next=null;if(n<STORY.d.stops.length)return STORY.go(n,0);return finish()}
+  const s=STORY.d.stops[STORY.i];if(!LY[s.p])return STORY.go(STORY.i,STORY.b);setW(LY[s.p]);sky();T_.mode='play';if(T_.cam)flyTo(T_.cam,{ms:900});if(T_.mv){if(T_.mv[0]===W)W.mv=T_.mv[1];T_.mv=null}if(T_.pm){if(T_.pm[0]===W)W.pm=T_.pm[1];T_.pm=null}if(W.mv&&T_.fol)W.mv.follow=1;STORY.show(STORY.b)}
+function finish(){cut();sky();T_.at=null;keep();T_.mode='end';T_.fin=true;frozen=false;AU.level(.5,1.5);$('eC').textContent=count();const k=Object.keys(T_.finds).find(k=>!T_.found.has(k));$('eTop').hidden=!k;if(k){$('eTop').textContent='اكتشف '+T_.finds[k].n;$('eTop').onclick=()=>discover(k)}const nx=STORY.all[STORY.e+1];$('eH').textContent='خلصت الحلقة '+(STORY.e?'التانية':'الأولى');$('eN').hidden=!nx;if(nx)$('eN').textContent='الحلقة الجاية: '+nx.n;$('eAgain').classList.toggle('go',!nx);panel('fin')}
+// ---------- اختيار الأصوات
+function chooser(){const row=(box,id,n,kind)=>{const d=document.createElement('div'),b=document.createElement('button'),p=document.createElement('button');b.textContent=n;b.dataset.k=id;b.onclick=()=>{T_.cfg[kind]=id;keep();pick_()};p.textContent='اسمع';p.setAttribute('aria-label','اسمع '+n);p.onclick=()=>sample(kind,id);d.append(b,p);box.append(d)};$('vN').textContent=$('vQ').textContent=$('vP').textContent='';for(const k in VO)row($('vN'),k,VO[k][0],'v');for(const k in PR){const b=document.createElement('button');b.textContent=PR[k];b.dataset.k=k;b.onclick=()=>{T_.cfg.p=k;keep();pick_()};const d=document.createElement('div');d.append(b);$('vP').append(d)}for(const k in QG)row($('vQ'),k,T_.rec[k].n,'q');pick_()}
+const pick_=()=>{for(const[b,k]of[['vN','v'],['vQ','q'],['vP','p']])[...$(b).querySelectorAll('[data-k]')].forEach(e=>e.setAttribute('aria-pressed',e.dataset.k==T_.cfg[k]))};
+async function sample(kind,id){AU.init();if(T_.mode=='play'&&STORY.on){if(STORY.d.stops[STORY.i].b[STORY.b].v){hold();cut();T_.mode='pause';panel('paused');frozen=false}else pause()}else AU.stop();const me=T_.tk;if(kind=='q')AU.level(0,.4);const a=await AU.get(kind=='q'?rec(96,id):`audio/${id}/old-1.mp3`).catch(()=>0);if(!a||me!=T_.tk)return;const o=AU.play(a,kind=='q'?QG[id]:VO[id][1]);if(kind=='q')until(o,me).then(k=>k&&AU.level(.5,1))}
+// ---------- التوصيل
+addEventListener('load',()=>{const start=(...a)=>{AU.init();$('start').hidden=true;STORY.open(...a).catch(fail)};$('sStory').onclick=()=>start(0,0,0);$('sE2').onclick=()=>start(1,0,0);$('sCont').onclick=()=>start(...T_.at);$('eN').onclick=()=>start(STORY.e+1,0,0);
+  $('sPause').onclick=$('aPause').onclick=pause;$('pGo').onclick=$('iNo').onclick=$('fGo').onclick=resume;$('iYes').onclick=()=>discover(T_.inv);$('eAgain').onclick=()=>{T_.fin=false;T_.cam=null;STORY.go(0,0)};$('eLook').onclick=()=>{cut();T_.mode='pause';panel('paused')};
+  $('mute').onclick=()=>{const m=T_.cfg.m?0:1;AU.mute(m);$('mute').setAttribute('aria-pressed',!!m);$('mute').textContent=m?'شغّل الصوت':'اقفل الصوت'};
+  $('vBtn').onclick=()=>{const h=$('voices').hidden;$('voices').hidden=!h;$('vBtn').setAttribute('aria-expanded',h)};
+  $('sC').onclick=null;const look=()=>{if(STORY.on&&T_.mode=='play'&&!frozen)pause();else if(T_.mode=='invite'){cut();T_.mode='pause';panel('paused')}};
+  cv.addEventListener('pointerdown',look,true);cv.addEventListener('wheel',look,{capture:true,passive:true});
+  addEventListener('keydown',e=>{if(e.code=='Space'&&STORY.on&&!e.target.closest('button,a')){e.preventDefault();T_.mode=='play'?pause():T_.mode=='pause'&&resume()}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&STORY.on&&!T_.hold){if(T_.mode=='play')pause();else if(AU.c){AU.c.suspend()}}else if(!document.hidden&&AU.c&&!T_.hold)AU.c.resume()})});
