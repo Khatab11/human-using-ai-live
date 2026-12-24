@@ -8,8 +8,14 @@ try{const s=JSON.parse(localStorage.getItem('seerah-lab')||'{}');if(VO[s.v])T_.c
 const keep=()=>{try{localStorage.setItem('seerah-lab',JSON.stringify({v:T_.cfg.v,q:T_.cfg.q,p:T_.cfg.p,f:[...T_.found],at:T_.at}))}catch(e){}};
 // ---------- الصوت: راوي أو قارئ واحد في المرة، وتحته صوت المكان
 const AU={c:null,buf:{},cur:null,amb:null,
-init(){if(!this.c){this.c=new (window.AudioContext||webkitAudioContext)();this.out=this.c.createGain();this.out.gain.value=T_.cfg.m?0:1;this.out.connect(this.c.destination)}this.c.resume()},
-get(u){return this.buf[u]||(this.buf[u]=fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.arrayBuffer()}).then(b=>this.c.decodeAudioData(b)).catch(e=>{delete this.buf[u];throw e}))},
+init(){// الآيفون: يشتغل حتى لو زرار الصامت مقفول
+if(navigator.audioSession)try{navigator.audioSession.type='playback'}catch(e){}
+if(!this.c){this.c=new (window.AudioContext||webkitAudioContext)();this.out=this.c.createGain();this.out.gain.value=T_.cfg.m?0:1;this.out.connect(this.c.destination)}this.wake()},
+// المتصفح ممكن يرفض الصوت من غير لمسة، فالرفض مايوقعش الصفحة
+wake(){const p=this.c&&this.c.resume();p&&p.catch(()=>{})},
+// لو الموبايل قفل الصوت (مكالمة، سيري، تبديل تطبيق): سياق جديد من اللمسة ونعيد الجملة
+fix(){const o=this.c;this.c=null;this.buf={};this.cur=this.amb=null;if(o)o.close().catch(()=>{});this.init()},
+get(u){return this.buf[u]||(this.buf[u]=fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.arrayBuffer()}).then(b=>this.c.decodeAudioData(b)).then(b=>{const k=Object.keys(this.buf);k.slice(0,Math.max(0,k.length-6)).forEach(x=>x!=u&&delete this.buf[x]);return b}).catch(e=>{delete this.buf[u];throw e}))},
 play(b,g){this.stop();const s=this.c.createBufferSource(),v=this.c.createGain();s.buffer=b;v.gain.value=g;s.connect(v).connect(this.out);const o=this.cur={s,v,t0:this.c.currentTime,d:b.duration};s.start();return o},
 stop(){const o=this.cur;if(!o)return;this.cur=null;const t=this.c.currentTime;o.v.gain.setTargetAtTime(0,t,.03);try{o.s.stop(t+.15)}catch(e){}},
 at(o){return this.c.currentTime-o.t0},
@@ -18,7 +24,9 @@ level(x,sec=1){this.tg=x;if(this.amb){const g=this.amb.v.gain,t=this.c.currentTi
 mute(m){T_.cfg.m=m;if(this.c)this.out.gain.setTargetAtTime(m?0:1,this.c.currentTime,.05)}};
 // انتظار بيقف مع الإيقاف، ويتلغي لو القصة اتنقلت
 const nap=(sec,me,tick)=>new Promise(r=>{let left=sec*1000,l=performance.now();const f=()=>{const n=performance.now();if(me!=T_.tk)return r(false);if(!T_.hold)left-=n-l;l=n;tick&&tick(clamp(1-left/sec/1000,0,1));left<=0?r(true):setTimeout(f,60)};f()});
-const until=(o,me,tick)=>new Promise(r=>{const f=()=>{if(me!=T_.tk)return r(false);const t=AU.at(o);tick&&tick(t);t>=o.d?r(true):setTimeout(f,60)};f()});
+const until=(o,me,tick)=>new Promise(r=>{let lt=-1,at=performance.now();const f=()=>{if(me!=T_.tk){stuck(0);return r(false)}const t=AU.at(o),n=performance.now();if(t!=lt||T_.hold||document.hidden){lt=t;at=n;stuck(0)}else if(n-at>900)stuck(1);tick&&tick(t);t>=o.d?r(true):setTimeout(f,60)};f()});
+// الصوت واقف رغم إن القصة شغالة: زرار كبير يرجّعه
+const stuck=x=>{if($('snd').hidden==!!x)$('snd').hidden=!x};
 const PAN=['story','paused','invite','found','fin','ayah'],panel=id=>{PAN.forEach(p=>$(p).hidden=p!=id);dirty=true};
 const words=t=>t.trim().split(/\s+/).length;
 // ---------- الطيران: بنعرف منه الكاميرا رايحة فين وهتوصل إمتى
@@ -42,7 +50,7 @@ STORY.show=function(k){const s=this.d.stops[this.i],b=s.b[k];this.b=k;cut();T_.m
   if(b.v){const t=$('aT');$('aH').textContent=b.h;$('aN').textContent=b.v[1]==b.v[2]?`سورة ${b.vn}، الآية ${b.v[1]}`:`سورة ${b.vn}، الآيات ${b.v[1]} إلى ${b.v[2]}`;t.textContent='';b.a.forEach((x,j)=>{const e=document.createElement('span');e.textContent=x+'\u00a0\u06dd'+String(b.v[1]+j).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);t.append(e,' ')});$('aM').hidden=true;this.src($('aS'),b);$('aQ').textContent='القارئ: '+T_.rec[T_.cfg.q].n}
   else{panel('story');$('sT').textContent=s.n;$('sW').textContent=s.t;$('sWho').textContent=b.pr&&T_.cfg.p=='say'?'الراوي ينقل قول النبي ﷺ':b.w||'';$('sWho').hidden=!b.w;$('sX').textContent=b.n||b.q;$('sX').className=b.q?'q':'';$('sX').scrollTop=0;this.src($('sS'),b);const d=$('sD');d.textContent='';s.b.forEach((_,j)=>{const e=document.createElement('i');if(j<=k)e.className='on';d.append(e)});$('sPrev').disabled=!this.i&&!k;$('sC').textContent=count()}
   say(b,k)};
-function cut(){T_.tk++;T_.hold=false;if(AU.c){AU.stop();AU.c.resume()}btn()}
+function cut(){T_.tk++;T_.hold=false;if(AU.c){AU.stop();AU.wake()}btn()}
 function btn(){$('aPause').textContent=T_.hold?'كمّل':'وقّف'}
 async function say(b,k){const me=T_.tk,ok=()=>me==T_.tk;if(!AU.c)return;
   const nx=STORY.d.stops[STORY.i].b[k+1]||(STORY.d.stops[STORY.i+1]||{b:[]}).b[0];if(nx&&(nx.a_id||nx.v))AU.get(nx.v?rec(rk(nx)):url(nx.a_id)).catch(()=>0);
@@ -78,11 +86,22 @@ function chooser(){const row=(box,id,n,kind)=>{const d=document.createElement('d
 const pick_=()=>{for(const[b,k]of[['vN','v'],['vQ','q'],['vP','p']])[...$(b).querySelectorAll('[data-k]')].forEach(e=>e.setAttribute('aria-pressed',e.dataset.k==T_.cfg[k]))};
 async function sample(kind,id){AU.init();if(T_.mode=='play'&&STORY.on){if(STORY.d.stops[STORY.i].b[STORY.b].v){hold();cut();T_.mode='pause';panel('paused');frozen=false}else pause()}else AU.stop();const me=T_.tk;if(kind=='q')AU.level(0,.4);const a=await AU.get(kind=='q'?rec(96,id):`audio/${id}/old-1.mp3`).catch(()=>0);if(!a||me!=T_.tk)return;const o=AU.play(a,kind=='q'?QG[id]:VO[id][1]);if(kind=='q')until(o,me).then(k=>k&&AU.level(.5,1))}
 // ---------- التوصيل
-addEventListener('load',()=>{const start=(...a)=>{AU.init();$('start').hidden=true;STORY.open(...a).catch(fail)};$('eps').onclick=e=>{const b=e.target.closest('button');if(b)start(+b.dataset.e,0,0)};$('eAll').onclick=()=>{cut();panel('');$('start').hidden=false;eps()};$('sCont').onclick=()=>start(...T_.at);$('eN').onclick=()=>start(STORY.e+1,0,0);
+addEventListener('load',()=>{const start=(...a)=>{AU.init();$('start').hidden=true;STORY.open(...a).catch(fail)};$('eps').onclick=e=>{const b=e.target.closest('button');if(b)start(+b.dataset.e,0,0)};$('eAll').onclick=()=>{cut();panel('');$('start').hidden=false;eps()};$('sCont').onclick=()=>start(...T_.at);$('sStory').onclick=()=>start(0,0,0);$('snd').onclick=()=>{const m=T_.mode;stuck(0);AU.fix();if(m=='play'){AU.bed(STORY.d.stops[STORY.i].bed);STORY.show(STORY.b)}else if(m=='find')T_.tk++};$('eN').onclick=()=>start(STORY.e+1,0,0);
   $('sPause').onclick=$('aPause').onclick=pause;$('pGo').onclick=$('iNo').onclick=$('fGo').onclick=resume;$('iYes').onclick=()=>discover(T_.inv);$('eAgain').onclick=()=>{T_.fin=false;T_.cam=null;STORY.go(0,0)};$('eLook').onclick=()=>{cut();T_.mode='pause';panel('paused')};
   $('mute').onclick=()=>{const m=T_.cfg.m?0:1;AU.mute(m);$('mute').setAttribute('aria-pressed',!!m);$('mute').textContent=m?'شغّل الصوت':'اقفل الصوت'};
   $('vBtn').onclick=()=>{const h=$('voices').hidden;$('voices').hidden=!h;$('vBtn').setAttribute('aria-expanded',h)};
   $('sC').onclick=null;const look=()=>{if(STORY.on&&T_.mode=='play'&&!frozen)pause();else if(T_.mode=='invite'){cut();T_.mode='pause';panel('paused')}};
-  cv.addEventListener('pointerdown',look,true);cv.addEventListener('wheel',look,{capture:true,passive:true});
+  // اللمسة الخفيفة ماتوقفش القصة. السحب أو صباعين بس
+  let tp=null;const grab=e=>{const t=tp;tp=null;look();[t,e].forEach(q=>q&&q.type=='pointerdown'&&cv.dispatchEvent(new PointerEvent('pointerdown',{pointerId:q.pointerId,clientX:q.clientX,clientY:q.clientY,pointerType:'touch',button:0,bubbles:true})))};
+  cv.addEventListener('pointerdown',e=>{if(e.pointerType!='touch'||!STORY.on||!(T_.mode=='play'||T_.mode=='invite'))return look();e.stopImmediatePropagation();if(tp)grab(e);else tp=e},true);
+  cv.addEventListener('pointermove',e=>{if(!tp||e.pointerId!=tp.pointerId)return;e.stopImmediatePropagation();if(Math.hypot(e.clientX-tp.clientX,e.clientY-tp.clientY)>14)grab(e)},true);
+  ['pointerup','pointercancel'].forEach(k=>cv.addEventListener(k,e=>{if(tp&&e.pointerId==tp.pointerId)tp=null},true));
+  // أي لمسة بترجّع الصوت لو نام
+  addEventListener('click',()=>{if(AU.c&&!T_.hold&&AU.c.state!='running')AU.wake()},true);
+  // الشاشة ماتنامش والقصة شغالة
+  let wl=null;const lock=async()=>{const w=STORY.on&&['play','invite','find'].includes(T_.mode)&&!document.hidden;if(w&&!wl&&navigator.wakeLock){wl=1;try{wl=await navigator.wakeLock.request('screen');wl.onrelease=()=>wl=null}catch(e){setTimeout(()=>wl=null,20000)}}else if(!w&&wl&&wl.release)wl.release()};setInterval(lock,1500);
+  // الموبايل ممكن يمسح الرسم من الذاكرة: نفتح من نفس الوقفة
+  cv.addEventListener('webglcontextlost',()=>location.reload());
+cv.addEventListener('wheel',look,{capture:true,passive:true});
   addEventListener('keydown',e=>{if(e.code=='Space'&&STORY.on&&!e.target.closest('button,a')){e.preventDefault();T_.mode=='play'?pause():T_.mode=='pause'&&resume()}});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&STORY.on&&!T_.hold){if(T_.mode=='play')pause();else if(AU.c){AU.c.suspend()}}else if(!document.hidden&&AU.c&&!T_.hold)AU.c.resume()})});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&STORY.on&&!T_.hold){if(T_.mode=='play')pause();else if(AU.c){AU.c.suspend()}}else if(!document.hidden&&AU.c&&!T_.hold)AU.wake()})});
