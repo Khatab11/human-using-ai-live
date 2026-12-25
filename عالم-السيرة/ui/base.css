@@ -1,0 +1,28 @@
+/* أساس مشترك للتصميمات الثلاثة: يشيل الشرايط والحدود التخينة، والألوان من متغيرات كل تصميم */
+html{-webkit-tap-highlight-color:transparent;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+body>header,#ctl,#scale,#hint,#time,#list,#start,#map{display:none!important}
+button,a{touch-action:manipulation}button{-webkit-user-select:none;user-select:none;border:0;border-radius:var(--r2);background:var(--soft);color:var(--ink);transition:transform .12s ease-out,background .15s}button:hover{background:var(--soft)}button:active{transform:scale(.96)}
+button:focus-visible{outline:2px solid var(--red);outline-offset:3px}button.go,#sNext,#aNext,#qTl,#qTl:hover,button.go:hover{background:var(--red);color:var(--on)}
+button[aria-pressed=true],button[aria-current=true],button[aria-expanded=true]{background:var(--ink);color:var(--page)}
+.lb{border:0;border-radius:8px;background:var(--lab,rgba(28,21,20,.78));color:var(--labi,#f3e7d0);padding:3px 10px 4px}.lb::after{background:var(--lab,rgba(28,21,20,.78));width:2px;margin-left:-1px}.lb.on{background:var(--red);color:var(--on)}.lb.find{background:var(--find,#3f5b42);color:#f3e7d0}.lb.find::after{background:var(--find,#3f5b42)}
+#tip{border-radius:8px}
+#paused,#invite,#found,#fin,#card,#voices{border:0;border-radius:var(--r);background:var(--page);color:var(--ink);box-shadow:var(--sh);z-index:6}
+#card{inset-inline:12px;top:auto;bottom:calc(100px + env(safe-area-inset-bottom));width:auto;max-width:520px;margin:auto;max-height:46dvh}#close{background:none}
+#voices{top:auto;bottom:calc(12px + env(safe-area-inset-bottom));inset-inline:12px;width:auto;max-width:480px;margin:auto;max-height:76dvh;padding:12px 16px 18px;z-index:21}
+#found,#invite,#fin{bottom:calc(12px + env(safe-area-inset-bottom));width:min(520px,calc(100% - 24px));padding:20px}
+#iB{height:4px;border-radius:4px;background:var(--red)}
+#fin .nav{flex-direction:column-reverse;align-items:stretch}#fin .nav button{width:100%;white-space:normal;padding:8px 14px}#eAll{order:-1}
+#snd{border-radius:999px}
+#load{background:var(--page);color:var(--ink)}
+/* القرآن */
+#qur{background:var(--page);color:var(--ink)}#qur .mh{background:var(--page);padding-top:max(8px,env(safe-area-inset-top))}#qur .mh button{border-radius:999px;padding:0 16px}
+#qS,#qR{border:0;border-radius:var(--r2);background:var(--soft);color:var(--ink);font-size:16px}#qC{border-radius:10px}
+#qNz{border:0;border-radius:var(--r);background:var(--soft)}#qNz a,#qA a,#qA b,.nz b,#qNz summary::before{color:var(--link)}.nz button{background:var(--page)}
+#qL button{border-radius:var(--r2);padding:10px 16px}#qBar{border:0;background:var(--page);box-shadow:0 -1px 0 var(--hair)}#qA{border:0;border-radius:var(--r) var(--r) 0 0;background:var(--page);box-shadow:var(--sh)}#qT .on{background:var(--hi)}#qT .now{color:var(--link)}#qA h3{color:var(--ink)}.cr a,#sS a,#aS a,#fS a,#cs a{color:var(--link)}
+/* لوحة القوايم المشتركة */
+#ush{position:fixed;inset:0;z-index:20;background:rgba(15,12,14,.5);display:flex;align-items:flex-end;justify-content:center;opacity:0;pointer-events:none;transition:opacity .2s}#ush.on{opacity:1;pointer-events:auto}
+#ush>div{width:min(560px,100%);max-height:80dvh;overflow:auto;overscroll-behavior:contain;background:var(--page);color:var(--ink);border-radius:28px 28px 0 0;padding:10px 16px calc(20px + env(safe-area-inset-bottom));transform:translateY(40px);transition:transform .28s cubic-bezier(.2,.8,.2,1)}#ush.on>div{transform:none}
+#ush>div::before{content:'';display:block;width:40px;height:4px;border-radius:4px;background:var(--hair);margin:0 auto 12px}#ush h2{padding:0 4px 10px;font-size:22px}
+#ush .row{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;text-align:start;white-space:normal;background:none;padding:8px 10px;font-size:17px;text-decoration:none;color:inherit;border-radius:14px}#ush .row span{flex:1}#ush .row i{font-style:normal;color:var(--mut);font-size:15px;min-width:24px}#ush .row.on{background:var(--soft)}#ush .row.on i{color:var(--link)}#ush p{color:var(--mut);font-size:14px;line-height:1.8;padding:8px 10px 0}
+.ic{width:48px;height:48px;min-width:48px;padding:0;border-radius:50%;display:grid;place-items:center}.ic svg{width:22px;height:22px;display:block}
+@media(prefers-reduced-motion:reduce){#ush,#ush>div,button{transition:none!important}}
