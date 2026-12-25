@@ -14,7 +14,7 @@ UI.ready(()=>{
       if(!R.length)mk('p','nt','مالقيناش حاجة بالاسم ده. جرّب كلمة أقصر، زي «بدر» أو «الكهف».',B);R.slice(0,60).forEach(([a,b,f])=>{const x=mk('button','hit',a,B,()=>{I.blur();f()});mk('small','',b,x)});return}
     const at=T_.at||[0,0,0],D=STORY.all[at[0]],n=mk('button','now2',null,B,()=>UI.cont());pic(at[0],n);const s=mk('span','',null,n);mk('small','',T_.at?'كمّل من مكانك':'ابدأ الرحلة',s);s.append(T_.at?D.stops[at[1]].n:D.n);n.insertAdjacentHTML('beforeend',svg('play'));
     const qc=mk('button','qc',null,B,()=>UI.quran()),qs=mk('span','','القرآن كله',qc);mk('small','','اقرا واسمع، واعرف نزلت في إيه',qs);
-    mk('h3','','زور مكان',B);const P=mk('div','pls',null,B);[['makkah','مكة',11],['hira','غار حراء',0],['madinah','المدينة',12],['uhud','أُحد',8],['all','العالم كله',4]].forEach(([id,t,c])=>{const b=mk('button','',null,P,()=>{id=='all'?wide():goTo(id);set(0)});pic(c,b);b.append(t)});
+    mk('h3','','زور مكان',B);const P=mk('div','pls',null,B);[['makkah','مكة',11],['hira','غار حراء','hira'],['madinah','المدينة',12],['uhud','أُحد',8],['all','العالم كله',4]].forEach(([id,t,c])=>{const b=mk('button','',null,P,()=>{id=='all'?wide():goTo(id);set(0)});pic(c,b);b.append(t)});
     mk('h3','','طريق الرحلة',B);const r=mk('div','rt',null,B),r2=[];STORY.all.forEach((x,e)=>{if(x.stops[0].tale){r2.push(e);return}ep(x,e,r)});mk('h3','','حكايات قصيرة',B);const t=mk('div','rt',null,B);r2.forEach(e=>ep(STORY.all[e],e,t))}
   const ep=(x,e,r)=>{const b=mk('button','',null,r,()=>UI.begin(e));pic(e,b);const s=mk('span','',x.n,b);mk('small','',x.stops[0].tale?cnt(x):`${epn(x,e)} · ${cnt(x)}`,s)};
   I.oninput=()=>{body();B.scrollTop=0};I.onfocus=()=>set(2);

@@ -26,3 +26,7 @@ button[aria-pressed=true],button[aria-current=true],button[aria-expanded=true]{b
 #ush .row{display:flex;align-items:center;gap:14px;width:100%;min-height:54px;text-align:start;white-space:normal;background:none;padding:8px 10px;font-size:17px;text-decoration:none;color:inherit;border-radius:14px}#ush .row span{flex:1}#ush .row i{font-style:normal;color:var(--mut);font-size:15px;min-width:24px}#ush .row.on{background:var(--soft)}#ush .row.on i{color:var(--link)}#ush p{color:var(--mut);font-size:14px;line-height:1.8;padding:8px 10px 0}
 .ic{width:48px;height:48px;min-width:48px;padding:0;border-radius:50%;display:grid;place-items:center}.ic svg{width:22px;height:22px;display:block}
 @media(prefers-reduced-motion:reduce){#ush,#ush>div,button{transition:none!important}}
+.lb{line-height:22px;padding-block:3px 5px}#labels .lb{height:auto}
+#stage{right:-1px}
+/* سفاري على الآيفون بينزّل خط القرآن تحت، فنرفعه */
+@supports(-webkit-touch-callout:none){button:not(.ic):not(.row):not(.hit):not(#c1 .n){padding-bottom:9px}body #feed p,body #toc .in>p{margin-top:22px}.lb{padding-block:0 8px}}

@@ -3,7 +3,7 @@ const IC={play:'<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>',pause:'<path 
 const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>`;
 const mk=(tag,cls,txt,box,fn)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;if(fn)e.onclick=fn;if(box)box.append(e);return e};
 const icb=(k,name,box,fn,cls='')=>{const b=mk('button','ic '+cls,null,box,fn);b.innerHTML=svg(k);b.setAttribute('aria-label',name);return b};
-const cover=e=>`ui/covers/${e+1}.jpg?v=2`;
+const cover=e=>`ui/covers/${e>=0?e+1:e}.jpg?v=3`;
 const cnt=d=>`${d.stops.length} ${d.stops[0].tale?'حكاية':d.stops.length<11?'وقفات':'وقفة'}`,epn=(d,i)=>d.stops[0].tale?'حكايات':'الحلقة '+ORD[i];
 const UI={
 begin(e,i=0,b=0){sheet();T_.one=null;AU.init();$('start').hidden=true;STORY.open(e,i,b).catch(fail)},
