@@ -94,7 +94,7 @@ td .bar{height:3px;background:var(--ink);margin-top:4px}
   const src=s=>{for(const [re,n] of SRC) if(re.test(s)) return n; return s};
   const place=tz=>tz?tz.split('/').pop().replace(/_/g,' ')+(tz.includes('/')?' · '+tz.split('/')[0]:''):'مش معروف';
   const DEV={phone:'موبايل',tablet:'تابلت',desktop:'كمبيوتر'};
-  const page=p=>({'/':'البروفايل (الرئيسية)','/work':'Work','/book-call':'Book a call','/designer-kit':'Designer Kit'}[p]||p);
+  const page=p=>({'/':'البروفايل (الرئيسية)','/work':'Work','/book-call':'Book a call','/designer-kit':'Designer Kit','/seerah':'عالم السيرة'}[p]||p);
   const dur=s=>s==null?'—':s<60?Math.round(s)+'s':Math.floor(s/60)+'m '+String(Math.round(s%60)).padStart(2,'0')+'s';
 
   async function load(){

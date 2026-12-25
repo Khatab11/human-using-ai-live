@@ -339,6 +339,11 @@ body::after{content:"";position:fixed;left:0;right:0;top:0;height:22vh;will-chan
 .seercard .pic img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated}
 .seercard h6{font-size:26px!important;margin-bottom:6px!important}
 .seercard .send{width:100%;justify-content:center}
+.seercard{position:relative;margin-top:14px}
+.seercard .pic{display:block;border-bottom:var(--thick);overflow:hidden}
+.seercard .pic img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated}
+.seercard h6{font-size:26px!important;margin-bottom:6px!important}
+.seercard .send{width:100%;justify-content:center}
 .stk2{position:absolute;inset-inline-start:14px;top:-16px;z-index:3;transform:rotate(-4deg);background:var(--ink);color:var(--paper);border:3px solid var(--paper);box-shadow:4px 4px 0 var(--paper);padding:6px 12px;font:700 13px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase}
 html[dir=rtl] .stk2{transform:rotate(4deg)}
 .csub{font-size:14px;font-weight:300;line-height:1.35;color:var(--g4)}
@@ -766,6 +771,17 @@ html[dir=rtl] #skills .skill:hover h5{transform:translateX(-16px)}
       <p class="csub">How a human uses AI at work. 3 episodes, 33 short lessons, in Arabic.</p>
       <p class="free"><b>100% free.</b> No sign-up. We don't even want your email.</p>
       <a class="btn p send" href="course.html"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Start the course</a>
+    </div>
+  </div>
+  <!-- Seerah World card (2026-12-26): what it is, under review, call for reviewers; opens seerah.html -->
+  <div class="box seercard" id="seerah">
+    <span class="stk2">Under review</span>
+    <a class="pic" href="seerah.html" tabindex="-1" aria-hidden="true"><img src="media/seerah/card.webp?v=1" width="800" height="450" alt="" loading="lazy"></a>
+    <div class="pad">
+      <h6>Seerah World</h6>
+      <p class="csub">The life of the Prophet ﷺ and the verses revealed along the way, in a pixel world you can walk through. In Arabic.</p>
+      <p class="free"><b>Help us review it.</b> Join the review team, or send us a mistake you found.</p>
+      <a class="btn p send" href="seerah.html"><span>See the project</span><svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a>
     </div>
   </div>
   <!-- Designer Kit card (2026-12-22): under the course, opens designer-kit.html -->

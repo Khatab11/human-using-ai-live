@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<style id="fg">html{display:none!important}</style><script>if(top===self)document.getElementById("fg").remove();else try{top.location.replace(location.href)}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>مراجعات عالم السيرة</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--ink:#f4f4f1;--paper:#0b0b0b;--mut:#9a9a94;--dim:#2a2a28;--line:2px solid var(--ink)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:400 15px/1.55 'Chakra Petch','Changa',sans-serif;padding:24px 16px 80px}
+.wrap{max-width:1100px;margin:0 auto;display:grid;gap:20px}
+h1{font-size:28px;font-weight:700}
+h2{font-size:15px;font-weight:600;margin-bottom:10px;color:var(--mut)}
+.box{border:var(--line);box-shadow:6px 6px 0 var(--ink);padding:18px;background:#111}
+button,input{font:inherit;color:inherit}
+button{background:var(--paper);border:var(--line);box-shadow:4px 4px 0 var(--ink);padding:8px 14px;cursor:pointer;font-weight:600}
+button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+button:active{transform:translate(4px,4px);box-shadow:none}
+button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+input{background:var(--paper);border:var(--line);padding:8px 12px;width:100%;direction:ltr}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.top{justify-content:space-between}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.kpi b{display:block;font-size:34px;font-weight:700;line-height:1.1;margin-top:4px}
+.kpi span{color:var(--mut);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.bars{display:flex;align-items:flex-end;gap:3px;height:160px;direction:ltr;border-bottom:var(--line)}
+.bars i{flex:1;background:var(--ink);min-height:1px;position:relative}
+.bars i:hover{background:var(--mut)}
+.axis{display:flex;justify-content:space-between;direction:ltr;color:var(--mut);font-size:12px;margin-top:6px}
+table{width:100%;border-collapse:collapse}
+td{padding:6px 0;border-bottom:1px solid var(--dim);vertical-align:top}
+td.n{text-align:left;font-weight:600;white-space:nowrap;padding-inline-start:12px}
+td .bar{height:3px;background:var(--ink);margin-top:4px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.mut{color:var(--mut);font-size:13px}
+.log td{font-size:13px;padding-inline-end:10px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+a{color:inherit}.it{display:grid;gap:10px}.it.done{opacity:.5}.it h3{font-size:19px;font-weight:700}.it p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:17px}.k{border:var(--line);padding:2px 10px 4px;font-weight:600}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="row top"><h1>مراجعات عالم السيرة</h1><button id="out" hidden>خروج</button></div>
+  <form id="door" class="box" style="display:grid;gap:12px;max-width:440px">
+    <label for="key">مفتاح الـ inbox</label>
+    <input id="key" type="password" autocomplete="current-password" required>
+    <button type="submit">افتح</button>
+    <p id="say" class="mut" role="status"></p>
+  </form>
+  <section id="app" hidden style="display:grid;gap:20px"><div class="row" id="tabs"></div><div id="list" style="display:grid;gap:20px"></div></section>
+</main>
+<script>
+(()=>{
+  const API=/(^|\.)humanusingai\.com$|\.github\.io$/.test(location.hostname)?'https://clever-salamander-641.eu-west-1.convex.site':'https://healthy-crane-849.eu-west-1.convex.site';
+  const $=s=>document.querySelector(s),K='hua-inbox',KIND={join:'عايز ينضم',error:'لقى خطأ',ok:'راجع ومفيش خطأ'},TABS=[['all','الكل'],['join','طلبات الانضمام'],['error','الأخطاء'],['ok','مفيش خطأ']];
+  const store=v=>{try{if(v===undefined)return sessionStorage.getItem(K);v?sessionStorage.setItem(K,v):sessionStorage.removeItem(K)}catch{}};
+  let key=store(),rows=[],tab='all';
+  const WHY={key:'المفتاح ده مش صح.',slow:'محاولات كتير. استنى ربع ساعة.'};
+  const post=async b=>{const r=await fetch(API+'/reviews',{method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json'},body:JSON.stringify(b)}),j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'net');return j};
+  const show=on=>{$('#door').hidden=on;$('#app').hidden=!on;$('#out').hidden=!on};
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};   // everything people wrote goes in as plain text
+  function draw(){
+    $('#tabs').replaceChildren(...TABS.map(([k,t])=>{const b=el('button','',`${t} (${rows.filter(r=>k==='all'||r.kind===k).length})`);b.setAttribute('aria-pressed',k===tab);b.onclick=()=>{tab=k;draw()};return b}));
+    const L=rows.filter(r=>tab==='all'||r.kind===tab);
+    $('#list').replaceChildren(...L.map(r=>{const d=el('article','box it'+(r.done?' done':'')),h=el('div','row');
+      h.append(el('span','k',KIND[r.kind]),el('span','mut',new Date(r.at).toLocaleString('ar-EG-u-nu-latn',{dateStyle:'medium',timeStyle:'short'})));d.append(h,el('h3','',r.kind==='join'?r.name:r.place));
+      const sub=[r.field,r.type].filter(Boolean).join('، ');if(sub)d.append(el('p','mut',sub));if(r.text)d.append(el('p','',r.text));if(r.source)d.append(el('p','','المصدر: '+r.source));
+      const f=el('div','row');if(r.email){const a=el('a','ltr',r.email);a.href='mailto:'+encodeURIComponent(r.email).replace('%40','@');f.append(a)}
+      const b=el('button','',r.done?'رجّعها':'خلصت');b.onclick=async()=>{b.disabled=true;try{await post({id:r.id,done:!r.done});r.done=!r.done;draw()}catch{b.disabled=false;b.textContent='ماتحفظتش، جرّب تاني'}};f.append(b);d.append(f);return d}));
+    if(!L.length)$('#list').append(el('p','box','لسه مفيش حاجة هنا.'))}
+  async function open(){$('#say').textContent='';try{rows=(await post({})).rows;store(key);show(true);draw()}catch(e){$('#say').textContent=WHY[e.message]||'في مشكلة في الاتصال. جرّب تاني.';key=null;store(null);show(false)}}
+  $('#door').onsubmit=e=>{e.preventDefault();key=$('#key').value.trim();$('#key').value='';open()};
+  $('#out').onclick=()=>{key=null;store(null);$('#list').replaceChildren();show(false)};
+  if(key)open();
+})();
+</script>
+</body>
+</html>
