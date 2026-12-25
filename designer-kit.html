@@ -3,6 +3,11 @@
 <script>if(top!==self){document.documentElement.style.display="none";try{top.location.replace(location.href)}catch(e){}}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Designer Kit · Khattab | Human Using AI</title>
 <!--HEAD-->
+<script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
+if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
+l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
+if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="The skills and repos I build products with as a designer using AI, and our own skill that builds a project's context: the 10 files every product needs.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -49,11 +54,11 @@
   --ink:#f4f4f1;--paper:#0b0b0b;--g2:#3d3d3a;--g3:#b8b8b3;--g4:#d2d2cd;
   --glass:rgba(12,12,12,.6);--blur:blur(4px) contrast(.9);--static-base:#1d1d1c;--bar:rgba(244,244,241,.93);--bar-sub:#5a5a55;
   --line:2px solid var(--ink);--thick:3px solid var(--ink);--sh:6px 6px 0 var(--ink);--sh-sm:4px 4px 0 var(--ink);
-  --disp:"Chakra Petch",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
+  --disp:"Chakra Petch","Changa",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0;border-radius:0!important}
 html{min-height:100%}
 body{background:var(--static-base);color:var(--ink);font:400 16px/1.5 var(--disp);min-height:100vh}
-html[lang=ar] body{font-family:"Changa","Chakra Petch",sans-serif}
+html[lang=ar] body{font-family:var(--disp)}   /* English words and digits stay in Chakra Petch, only Arabic letters fall to Changa */
 html[lang=ar] *{letter-spacing:0!important}
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
@@ -71,20 +76,18 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .hua,.tb,.tlang{height:56px;border:var(--thick);box-shadow:var(--sh);background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);text-decoration:none;
   transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .hua{display:inline-flex;align-items:center;gap:12px;padding:0 16px;margin-inline-end:auto;direction:ltr}
-html[lang=ar] .hua{direction:rtl}
 .hua .mk{width:30px;height:30px;background:#3a3a37;position:relative;overflow:hidden;flex:none}
 .hua .mk canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .hua .t{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .hua .w{font:700 16px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
 .hua .by{font:500 9px/1 var(--disp);letter-spacing:.26em;text-transform:uppercase;opacity:.6;white-space:nowrap}
-html[lang=ar] .hua .w{font-family:"Changa";text-transform:none;font-size:17px}
-html[lang=ar] .hua .by{font-family:"Changa";font-size:11px}
 .tb{display:inline-flex;align-items:center;gap:10px;padding:0 20px;font:700 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .tlang{width:56px;display:grid;place-items:center;font:600 16px/1 "Changa",var(--disp);cursor:pointer}
 html[lang=ar] .tlang{font-family:var(--disp);font-size:15px}
 .tb:hover,.tlang:hover{background:var(--ink);color:var(--paper);transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
 .tb:active,.tlang:active{transform:translate(6px,6px);box-shadow:none}
-html[lang=ar] .tb .i{transform:scaleX(-1)}
+.hua{direction:ltr}html[dir=rtl] .hua{margin-left:auto;margin-right:0}
+html[dir=rtl] .i:has(>use[href="#i-arrow-left"]),html[dir=rtl] .i:has(>use[href="#i-arrow-right"]),html[dir=rtl] .i:has(>use[href="#i-arrow-ne"]),html[dir=rtl] .fx{transform:scaleX(-1)}   /* arrows follow the reading direction */
 
 /* layout */
 .wrap{max-width:1180px;margin:28px auto 0;padding:0 20px 60px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
@@ -103,7 +106,7 @@ html[lang=ar] .stk{transform:rotate(3deg)}
 .hero .pad{container-type:inline-size}
 .line{font:700 min(8.4cqi,76px)/.98 var(--disp);text-transform:uppercase;letter-spacing:-.01em}
 .line span{display:block;white-space:nowrap}
-html[lang=ar] .line{font-family:"Changa";font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
+html[lang=ar] .line{font-family:var(--disp);font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
 .sub{margin-top:16px;max-width:56ch;color:var(--g4);font-size:17px;font-weight:300}
 .sub b{color:var(--ink);font-weight:600}
 .pick{margin-top:22px;display:inline-flex;align-items:center;border:2px dashed var(--g3);color:var(--g3)}
@@ -145,7 +148,7 @@ html[lang=ar] .pick .i{transform:scaleX(-1)}
 .type{border:var(--thick);background:transparent;padding:18px 16px;text-align:start;cursor:pointer;display:grid;gap:8px;align-content:start;box-shadow:var(--sh-sm);transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .type .i{width:28px;height:28px}
 .type b{font:700 18px/1.1 var(--disp);text-transform:uppercase}
-html[lang=ar] .type b{font-family:"Changa";text-transform:none;font-size:19px}
+html[lang=ar] .type b{font-family:var(--disp);text-transform:none;font-size:19px}
 .type span{font-size:14px;font-weight:300;color:var(--g3);line-height:1.4}
 .type:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .type[aria-checked=true]{background:var(--ink);color:var(--paper);transform:translate(4px,4px);box-shadow:none}
@@ -162,7 +165,7 @@ html[dir=rtl] .ctx{padding:4px 14px 4px 0}
 .ctx b{color:var(--ink)}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .opts button{border:var(--line);background:transparent;padding:8px 12px;cursor:pointer;font:600 13px/1 var(--disp);letter-spacing:.05em;text-transform:uppercase}
-html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14px}
+html[lang=ar] .opts button{font-family:var(--disp);text-transform:none;font-size:14px}
 .opts button:hover{background:rgba(244,244,241,.12)}
 .opts button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .f .bad{border-color:#ff5a4f;box-shadow:4px 4px 0 #ff5a4f}
@@ -225,7 +228,7 @@ html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14
       Everything else keeps its normal size. JS sizes the line so its widest row fills the box. ── */
 html.xl .wrap>.hero{grid-column:1/-1}
 html.xl .line{line-height:.8;letter-spacing:-.035em}
-html.xl[lang=ar] .line{line-height:1.12;letter-spacing:0;padding-top:.08em}
+html.xl[lang=ar] .line{line-height:1.22;letter-spacing:0;padding:.04em 0 .22em}
 html.xl .line span{width:max-content;max-width:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
@@ -234,6 +237,7 @@ html.xl .line span{width:max-content;max-width:none}
 .kit .hero .facts{margin-top:18px}
 .kit .bar h2{font-size:24px}
 .code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-weight:700;letter-spacing:-.01em}
+html[lang=ar] .bar h2{white-space:nowrap}
 html[dir=rtl] .code{direction:ltr;unicode-bidi:isolate}
 .ty{color:var(--g3)}
 .star{position:relative;border-bottom:var(--thick)}
@@ -251,7 +255,7 @@ html[dir=rtl] .code{direction:ltr;unicode-bidi:isolate}
 html[lang=ar] .mode b{text-transform:none;font-size:17px}
 .mode span{font-size:14px;color:var(--g3);font-weight:300}
 .sh{margin-top:28px;font:700 22px/1.1 var(--disp);text-transform:uppercase}
-html[lang=ar] .sh{font-family:"Changa";text-transform:none}
+html[lang=ar] .sh{font-family:var(--disp);text-transform:none}
 .files{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
 .files li{counter-increment:f;display:grid;grid-template-columns:34px minmax(0,1fr);gap:2px 10px;border:var(--line);padding:12px 14px;box-shadow:var(--sh-sm)}
 .files li::before{content:counter(f,decimal-leading-zero);grid-row:span 2;font:700 18px/1 var(--disp);color:var(--g3)}
@@ -287,13 +291,11 @@ html[lang=ar] .sh{font-family:"Changa";text-transform:none}
 .repo:hover .who,.repo:hover .ty,.repo:hover p{color:var(--paper);opacity:.75}
 .help .pad{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .help .kick{font:700 22px/1.15 var(--disp);text-transform:uppercase}
-html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
+html[lang=ar] .help .kick{font-family:var(--disp);text-transform:none}
 @media (max-width:980px){.repos{grid-template-columns:1fr 1fr}.repo:nth-child(n){border-inline-start:var(--line);border-top:var(--line)}.repo:nth-child(2n+1){border-inline-start:0}.repo:nth-child(-n+2){border-top:0}}
 @media (max-width:640px){.modes,.files,.ours,.repos{grid-template-columns:1fr}.own{border-inline-start:0;border-top:var(--line)}.own:first-child{border-top:0}
   .repo:nth-child(n){border-inline-start:0;border-top:var(--line)}.repo:first-child{border-top:0}.star .pad,.own,.repo{padding-left:16px;padding-right:16px}.nm .code{font-size:24px}}
-/* Arabic is switched off for now (his call 2026-12-22): English only. To bring it back: AR_ON=true and delete the .tlang rule. */
-.tlang{display:none!important}
-.dkt{position:relative;margin:22px 0 0;border:var(--line);box-shadow:var(--sh);aspect-ratio:16/9;overflow:hidden;background:#1d1d1c}
+.dkt{direction:ltr;position:relative;margin:22px 0 0;border:var(--line);box-shadow:var(--sh);aspect-ratio:16/9;overflow:hidden;background:#1d1d1c}
 .dkt-stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
 .dkt-stage canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .dkt-win{position:absolute;left:250px;top:96px;width:1420px;height:880px;border:3px solid #f4f4f1;box-shadow:10px 10px 0 #f4f4f1;background:rgba(12,12,12,.6);-webkit-backdrop-filter:blur(4px) contrast(.9);backdrop-filter:blur(4px) contrast(.9);display:none}
@@ -317,40 +319,40 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none"><path d="M20 12H4" stroke-width="2" stroke="currentColor"/><path d="M11 5L4 12L11 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none"><path d="M4 12H20" stroke-width="2" stroke="currentColor"/><path d="M13 5L20 12L13 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-map-pin" viewBox="0 0 24 24" fill="none"><path d="M12 22L5 14V7L9 3H15L19 7V14L12 22Z" stroke-width="2" stroke="currentColor"/><path d="M14.5 9.5C14.5 10.8807 13.3807 12 12 12C10.6193 12 9.5 10.8807 9.5 9.5C9.5 8.11929 10.6193 7 12 7C13.3807 7 14.5 8.11929 14.5 9.5Z" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-width="2" stroke="currentColor"/><path d="M2 12H22" stroke-width="2" stroke="currentColor"/><path d="M10.2 2.2L8 7V17L10.2 21.8" stroke-width="2" stroke="currentColor"/><path d="M13.8 2.2L16 7V17L13.8 21.8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none"><path d="M21.5 12C21.5 17.2467 17.2467 21.5 12 21.5C6.75329 21.5 2.5 17.2467 2.5 12C2.5 6.75329 6.75329 2.5 12 2.5C17.2467 2.5 21.5 6.75329 21.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 7V12L15 14" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V18L18 21H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 10H21" stroke-width="2" stroke="currentColor"/><path d="M8 2V7" stroke-width="2" stroke="currentColor"/><path d="M16 2V7" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9 17.5L20 6.5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-copy" viewBox="0 0 24 24" fill="none"><path d="M8 8H21V18L18 21H8V8Z" stroke-width="2" stroke="currentColor"/><path d="M16 8V3H3V16H8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V17L18 20H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 5L12 12L21 5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-note" viewBox="0 0 24 24" fill="none"><path d="M5 3H19V18L16 21H5V3Z" stroke-width="2" stroke="currentColor"/><path d="M9 8H15" stroke-width="2" stroke="currentColor"/><path d="M9 12H15" stroke-width="2" stroke="currentColor"/><path d="M9 16H12" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none"><path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke-width="2" stroke="currentColor"/><path d="M16.5 12C16.5 14.4853 14.4853 16.5 12 16.5C9.51472 16.5 7.5 14.4853 7.5 12C7.5 9.51472 9.51472 7.5 12 7.5C14.4853 7.5 16.5 9.51472 16.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 11V13" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24" fill="none"><path d="M12 15L9 12L11 8L15 4L22 2L20 9L16 13L12 15Z" stroke-width="2" stroke="currentColor"/><path d="M9 12H4L6 8H11" stroke-width="2" stroke="currentColor"/><path d="M12 15V20L16 18V13" stroke-width="2" stroke="currentColor"/><path d="M4.5 16.5L2.5 21.5L7.5 19.5L8.5 18L6 15.5L4.5 16.5Z" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-arrow-ne" viewBox="0 0 24 24" fill="none"><g transform="rotate(-45 12 12)"><path d="M4 12H20" stroke-width="2" stroke="currentColor"/><path d="M13 5L20 12L13 19" stroke-width="2" stroke="currentColor"/></g></symbol></svg>
 
 <header class="top" id="topbar"><div class="in">
-  <a class="hua" href="./" aria-label="Human Using AI, back to the profile"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w" data-ar="إنسان يستخدم الـAI">Human using AI</span><span class="by" data-ar="من خطّاب">by Khattab</span></span></a>
-  <a class="tb" href="./" aria-label="Profile"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
+  <a class="hua" href="./" aria-label="Human Using AI, back to the profile" data-ar-label="Human Using AI، ارجع للبروفايل"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a>
+  <a class="tb" href="./" aria-label="Profile" data-ar-label="البروفايل"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
   <button class="tlang" type="button" id="lang" aria-label="اقرأ بالعربي">عربي</button>
 </div></header>
 
 <div class="wrap kit">
 
   <!-- Hero: same display line system as Book a call -->
-  <section class="box hero full" aria-label="Designer Kit">
-    <div class="bar"><h2 data-ar="كيت المصمم">Designer Kit</h2><span class="mono" data-ar="ببلاش · لـClaude Code وCodex">Free · for Claude Code &amp; Codex</span></div>
+  <section class="box hero full" aria-label="Designer Kit" data-ar-label="كيت المصمم">
+    <div class="bar"><h2 data-ar="كيت المصمم">Designer Kit</h2><span class="mono" data-ar="مجانًا · لـClaude Code وCodex">Free · for Claude Code &amp; Codex</span></div>
     <div class="pad">
       <h1 class="line" id="line" data-en-rows="Everything|I build|products with." data-ar-rows="كل اللي|ببني بيه المنتجات."></h1>
       <p class="sub" data-ar-html="الريبوز والسكيلز اللي بستخدمها عشان آخد منتج من فكرة لإطلاق بالـAI. <b>شوية منهم إحنا اللي عاملينهم</b>، والباقي من ناس تانية، وكل واحد مكتوب عليه بتاع مين.">The repos and skills I use to take a product from idea to launch with AI. <b>A few we made ourselves</b>, the rest come from other people, and each one says whose it is.</p>
       <div class="facts"><span class="fact"><span data-ar="3 سكيلز عاملينها إحنا">3 skills made by us</span></span><span class="fact"><span data-ar="9 من ناس تانية">9 from others</span></span><span class="fact"><span data-ar="شغالة مع Claude Code وCodex">Works with Claude Code &amp; Codex</span></span></div>
-      <figure class="dkt" data-term="start" role="img" aria-label="A terminal: product-brain asks one question before it writes anything"></figure>
+      <figure class="dkt" data-term="start" role="img" aria-label="A terminal: product-brain asks one question before it writes anything" data-ar-label="شاشة terminal: سكيل product-brain بيسأل سؤال واحد قبل ما يكتب أي حاجة"></figure>
     </div>
   </section>
 
   <!-- 1. Made by us -->
-  <section class="box" aria-label="Made by us">
+  <section class="box" aria-label="Made by us" data-ar-label="عاملينها إحنا">
     <div class="bar"><h2 data-ar="عاملينها إحنا">Made by us</h2><span class="mono" data-ar="3 سكيلز">3 skills</span></div>
 
     <article class="star">
       <div class="pad">
         <div class="nm"><svg class="i big" aria-hidden="true"><use href="#i-target"/></svg><div><b class="code">product-brain</b><span class="ty mono" data-ar="سكيل · الأهم في الكيت">Skill · the heart of the kit</span></div></div>
         <p class="what" data-ar-html="بتاخدك في رحلة المنتج بتاعك. <b>بتتعرّف عليك الأول، وبتسألك الأسئلة الصح سؤال سؤال</b>، وبتبني الكونتكست بتاع مشروعك في فولدر واحد. وكل سكيل تانية في الكيت بتقرا منه قبل ما تشتغل.">Takes you through your product journey. <b>It gets to know you first and asks the right questions, one at a time</b>, then builds your project's context in one folder. Every other skill in the kit reads it before it starts.</p>
-        <figure class="dkt" data-term="question" role="img" aria-label="The interview: one question at a time, and the answer typed under it"></figure>
+        <figure class="dkt" data-term="question" role="img" aria-label="The interview: one question at a time, and the answer typed under it" data-ar-label="المقابلة: سؤال واحد كل مرة، والإجابة بتتكتب تحته"></figure>
         <div class="modes">
-          <div class="mode"><b data-ar="عندك منتج؟ Audit">Have a product? Audit</b><span data-ar="بيدرس الموقع والأب وفيجما والمنافسين، وبيقيّم المنتج، ويطلّعلك أهم 5 حاجات تتصلّح.">Studies your site, app, Figma and competitors, scores the product and gives you the top 5 fixes.</span></div>
+          <div class="mode"><b data-ar="عندك منتج؟ Audit">Have a product? Audit</b><span data-ar="بيدرس الموقع والتطبيق وفيجما والمنافسين، وبيقيّم المنتج، ويطلّعلك أهم 5 حاجات تتصلّح.">Studies your site, app, Figma and competitors, scores the product and gives you the top 5 fixes.</span></div>
           <div class="mode"><b data-ar="من الصفر؟ Interview">Starting from zero? Interview</b><span data-ar="بيسألك سؤال واحد كل مرة، وبيلخّصلك قبل ما يكتب أي حاجة.">Asks you one question at a time and sums up before it writes anything.</span></div>
         </div>
-        <figure class="dkt" data-term="audit" role="img" aria-label="Audit mode: it reads the site, app, Figma and competitors, scores 8 areas from 1 to 5 and lists the top fixes"></figure>
+        <figure class="dkt" data-term="audit" role="img" aria-label="Audit mode: it reads the site, app, Figma and competitors, scores 8 areas from 1 to 5 and lists the top fixes" data-ar-label="وضع Audit: بيقرا الموقع والتطبيق وفيجما والمنافسين، ويقيّم 8 جوانب من 1 لـ5، ويرتّب أهم الإصلاحات"></figure>
         <h3 class="sh" data-ar="أهم 10 ملفات في بناء المنتج">The 10 files every product needs</h3>
-        <figure class="dkt" data-term="files" role="img" aria-label="The product folder: the 10 files written one by one"></figure>
+        <figure class="dkt" data-term="files" role="img" aria-label="The product folder: the 10 files written one by one" data-ar-label="فولدر المنتج: الـ10 ملفات بيتكتبوا واحد ورا التاني"></figure>
         <ol class="files">
           <li><code>vision.md</code><span data-ar="المشكلة، والوعد، وليه دلوقتي">The problem, the promise, why now</span></li>
           <li><code>goals.md</code><span data-ar="الـnorth star، و3 أهداف للـ90 يوم الجايين بأرقام">The north star and three 90‑day goals, in numbers</span></li>
@@ -369,7 +371,7 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
         </div>
         <div class="inst">
           <span class="lb mono" data-ar="أو ركّبه بأمر واحد">Or install with one command</span>
-          <div class="cmd"><code>npx skills add Khatab11/designer-kit -a claude-code -a codex</code><button type="button" class="cp" aria-label="Copy the install command"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span data-ar="انسخ">Copy</span></button></div>
+          <div class="cmd"><code>npx skills add Khatab11/designer-kit -a claude-code -a codex</code><button type="button" class="cp" aria-label="Copy the install command" data-ar-label="انسخ أمر التركيب"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span data-ar="انسخ">Copy</span></button></div>
           <p data-ar="بعدها قول للإيجنت: «استخدم سكيل product-brain». الطريقة الكاملة، والنسخة العربية، في INSTALL.md.">Then tell your agent: “Use the product-brain skill.” Full setup, in English and Arabic, is in INSTALL.md.</p>
         </div>
       </div>
@@ -379,14 +381,14 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
       <article class="own">
         <span class="tag" data-ar="عاملينها إحنا">Made by us</span>
         <b class="code">board-bridge</b><span class="ty mono" data-ar="سكيل">Skill</span>
-        <figure class="dkt" data-term="bridge" role="img" aria-label="board-bridge shows a dry run of Trello cards becoming Linear issues, then applies it after a yes"></figure>
-        <p data-ar="بتربط Trello (المنتج والتصميم) بـLinear (التطوير). الكارت اللي يوصل Ready for Dev يبقى إيشو، والحالة والأسئلة بترجع للكارت.">Connects Trello (product and design) to Linear (engineering). A card that reaches Ready for Dev becomes an issue, and status and questions flow back to the card.</p>
+        <figure class="dkt" data-term="bridge" role="img" aria-label="board-bridge shows a dry run of Trello cards becoming Linear issues, then applies it after a yes" data-ar-label="board-bridge بيعرض تجربة لتحويل كروت Trello لـIssues في Linear، وينفّذها بعد موافقتك"></figure>
+        <p data-ar="بتربط Trello (المنتج والتصميم) بـLinear (التطوير). الكارت اللي يوصل Ready for Dev يبقى Issue، والحالة والأسئلة بترجع للكارت.">Connects Trello (product and design) to Linear (engineering). A card that reaches Ready for Dev becomes an issue, and status and questions flow back to the card.</p>
         <a class="lk mono" href="https://github.com/Khatab11/designer-kit/tree/main/skills/board-bridge" target="_blank" rel="noopener">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a>
       </article>
       <article class="own">
         <span class="tag" data-ar="عاملينها إحنا">Made by us</span>
         <b class="code">kit-learn</b><span class="ty mono" data-ar="سكيل">Skill</span>
-        <figure class="dkt" data-term="learn" role="img" aria-label="kit-learn turns a correction into one rule and saves it to lessons.md after a yes"></figure>
+        <figure class="dkt" data-term="learn" role="img" aria-label="kit-learn turns a correction into one rule and saves it to lessons.md after a yes" data-ar-label="kit-learn بيحوّل التصحيح لقاعدة واحدة، ويحفظها في lessons.md بعد موافقتك"></figure>
         <p data-ar="كل ما تصحّح حاجة، بتحوّلها لقاعدة في lessons.md، عشان نفس الغلطة ما تتكررش.">Every time you correct something, it turns it into a rule in lessons.md, so the same mistake doesn't happen twice.</p>
         <a class="lk mono" href="https://github.com/Khatab11/designer-kit/tree/main/skills/kit-learn" target="_blank" rel="noopener">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a>
       </article>
@@ -394,14 +396,14 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
   </section>
 
   <!-- 2. From others -->
-  <section class="box" aria-label="From others">
+  <section class="box" aria-label="From others" data-ar-label="من ناس تانية">
     <div class="bar"><h2 data-ar="من ناس تانية">From others</h2><span class="mono" data-ar="ريبوز مفتوحة">Open repos</span></div>
     <div class="repos">
-      <a class="repo" href="https://github.com/phuryn/pm-skills" target="_blank" rel="noopener"><span class="who mono">phuryn</span><b class="code">pm-skills</b><span class="ty mono" data-ar="بلجنز">Plugins</span><p data-ar="Discovery واستراتيجية وبحث سوق وتنفيذ: مقابلات، وفرص، وPRD، وأولويات.">Discovery, strategy, market research and execution: interviews, opportunities, PRDs and priorities.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
+      <a class="repo" href="https://github.com/phuryn/pm-skills" target="_blank" rel="noopener"><span class="who mono">phuryn</span><b class="code">pm-skills</b><span class="ty mono" data-ar="إضافات">Plugins</span><p data-ar="Discovery واستراتيجية وبحث سوق وتنفيذ: مقابلات، وفرص، وPRD، وأولويات.">Discovery, strategy, market research and execution: interviews, opportunities, PRDs and priorities.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/github/spec-kit" target="_blank" rel="noopener"><span class="who mono">github</span><b class="code">spec-kit</b><span class="ty mono" data-ar="CLI وسكيلز">CLI &amp; skills</span><p data-ar="من السبيك لخطة لتاسكات، لما الفيتشر تتقرر وتروح للتطوير.">From spec to plan to tasks, when a feature is decided and goes to engineering.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener"><span class="who mono">nextlevelbuilder</span><b class="code">ui-ux-pro-max</b><span class="ty mono" data-ar="سكيل">Skill</span><p data-ar="قواعد UI/UX وستايلات وباليتات وأنت بتصمم الشاشات.">UI/UX rules, styles and palettes while you design screens.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener"><span class="who mono">pbakaus</span><b class="code">impeccable</b><span class="ty mono" data-ar="سكيل">Skill</span><p data-ar="بيراجع أي شاشة قبل التسليم: critique وaudit وpolish.">Reviews any screen before handoff: critique, audit and polish.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
-      <a class="repo" href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener"><span class="who mono">Leonxlnx</span><b class="code">taste-skill</b><span class="ty mono" data-ar="سكيل">Skill</span><p data-ar="توجيه فني وذوق، لما تحتاج اتجاه بصري جديد أو صفحة لاندنج.">Art direction and taste, for a new visual direction or a landing page.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
+      <a class="repo" href="https://github.com/Leonxlnx/taste-skill" target="_blank" rel="noopener"><span class="who mono">Leonxlnx</span><b class="code">taste-skill</b><span class="ty mono" data-ar="سكيل">Skill</span><p data-ar="توجيه فني وذوق، لما تحتاج اتجاه بصري جديد أو صفحة هبوط.">Art direction and taste, for a new visual direction or a landing page.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/mvanhorn/last30days-skill" target="_blank" rel="noopener"><span class="who mono">mvanhorn</span><b class="code">last30days</b><span class="ty mono" data-ar="سكيل">Skill</span><p data-ar="الناس بتقول إيه آخر 30 يوم على Reddit وX وYouTube وHN.">What people said in the last 30 days on Reddit, X, YouTube and HN.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"><span class="who mono">firecrawl</span><b class="code">Firecrawl</b><span class="ty mono">MCP</span><p data-ar="بيسحب أي موقع: الصفحات والأسعار والمحتوى. للمنافسين ولموقعك.">Reads any website: pages, prices and content. For competitors and your own site.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
       <a class="repo" href="https://github.com/microsoft/playwright-mcp" target="_blank" rel="noopener"><span class="who mono">microsoft</span><b class="code">Playwright MCP</b><span class="ty mono">MCP</span><p data-ar="براوزر بيلف على المنتج ويصوّر كل خطوة في الفلو.">A browser that walks your product and screenshots every step of a flow.</p><span class="lk mono">GitHub<svg class="i" aria-hidden="true"><use href="#i-arrow-ne"/></svg></span></a>
@@ -410,7 +412,7 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
   </section>
 
   <!-- 3. Help -->
-  <section class="box help" aria-label="Get help">
+  <section class="box help" aria-label="Get help" data-ar-label="مساعدة">
     <div class="pad">
       <p class="kick" data-ar="عايز مساعدة تركّب الكيت على مشروعك؟">Want help setting it up for your project?</p>
       <a class="btn" href="book-call.html"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span data-ar="احجز مكالمة">Book a call</span></a>
@@ -442,15 +444,15 @@ document.querySelectorAll('[data-ar],[data-ar-html]').forEach(e=>{e.dataset.en=e
 function applyLang(l){const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
   document.querySelectorAll('[data-ar]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.ar:e.dataset.en});
   document.querySelectorAll('[data-ar-html]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.arHtml:e.dataset.en});
+  document.querySelectorAll('[data-ar-label]').forEach(e=>{e.dataset.enLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',l==='ar'?e.dataset.arLabel:e.dataset.enLabel)});h.classList.remove('lx');
   const lb=document.getElementById('lang');lb.textContent=l==='ar'?'EN':'عربي';lb.setAttribute('aria-label',l==='ar'?'Read in English':'اقرأ بالعربي');
-  document.title=l==='ar'?'كيت المصمم · إنسان يستخدم الـAI':'Designer Kit · Khattab | Human Using AI';showLine()}
+  document.title=l==='ar'?'كيت المصمم · Human Using AI':'Designer Kit · Khattab | Human Using AI';showLine()}
 let LANG;document.getElementById('lang').onclick=()=>{LANG=document.documentElement.lang==='ar'?'en':'ar';applyLang(LANG);try{localStorage.setItem('hua-lang',LANG)}catch(e){}};
-const AR_ON=false; // Arabic off for now: English only
-{let l=new URLSearchParams(location.search).get('lang');if(!l)try{l=localStorage.getItem('hua-lang')}catch(e){}applyLang(AR_ON&&l==='ar'?'ar':'en')}
+applyLang(window.HUA_LANG||'en'); // picked in the head, see BOOT in tools/head.py
 </script>
-<script src="dk-term.js?v=2" defer></script>
-<script src="biz-pop.js?v=1" defer></script>
+<script src="dk-term.js?v=3" defer></script>
+<script src="biz-pop.js?v=2" defer></script>
 <script>
-document.querySelectorAll('.inst .cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('code').textContent,l=b.querySelector('span'),o=l.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){l.textContent='Copied'},function(){l.textContent='Select it'}).finally(function(){setTimeout(function(){l.textContent=o},1600)})})});
+document.querySelectorAll('.inst .cp').forEach(function(b){b.addEventListener('click',function(){var t=b.parentNode.querySelector('code').textContent,l=b.querySelector('span'),o=l.textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){l.textContent=document.documentElement.lang==='ar'?'اتنسخ':'Copied'},function(){l.textContent=document.documentElement.lang==='ar'?'حدّده وانسخه':'Select it'}).finally(function(){setTimeout(function(){l.textContent=o},1600)})})});
 </script>
 </body></html>

@@ -106,11 +106,14 @@
     } },
   };
 
+  // the terminal itself stays English, like a real one; only its label follows the page language
+  const EX = () => document.documentElement.lang === 'ar' ? 'مثال مكتوب' : 'Written example';
+  new MutationObserver(() => document.querySelectorAll('.dkt-bar em').forEach(e => e.textContent = EX())).observe(document.documentElement, { attributeFilter: ['lang'] });
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const all = [];
   document.querySelectorAll('figure.dkt[data-term]').forEach(fig => {
     const S = SHOTS[fig.dataset.term]; if (!S) return;
-    fig.innerHTML = `<div class="dkt-stage" aria-hidden="true"><canvas width="960" height="540"></canvas><div class="dkt-win"><div class="dkt-bar"><i></i><i></i><i></i><b>${S.title}</b><em>Written example</em></div><div class="dkt-body${S.lg ? ' lg' : ''}"></div></div></div>`;
+    fig.innerHTML = `<div class="dkt-stage" aria-hidden="true"><canvas width="960" height="540"></canvas><div class="dkt-win"><div class="dkt-bar"><i></i><i></i><i></i><b>${S.title}</b><em>${EX()}</em></div><div class="dkt-body${S.lg ? ' lg' : ''}"></div></div></div>`;
     const stage = fig.firstChild, cv = stage.querySelector('canvas'), x = cv.getContext('2d'), img = x.createImageData(960, 540), buf = new Uint32Array(img.data.buffer);
     const win = stage.querySelector('.dkt-win'), body = stage.querySelector('.dkt-body');
     const mc = document.createElement('canvas'); mc.width = mc.height = 12; const mx = mc.getContext('2d'), mi = mx.createImageData(12, 12), mb = new Uint32Array(mi.data.buffer);

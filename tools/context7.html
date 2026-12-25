@@ -3,6 +3,11 @@
 <script>if(top!==self){document.documentElement.style.display="none";try{top.location.replace(location.href)}catch(e){}}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Context7: set it up and write the first prompt · Human Using AI</title>
 <!--HEAD-->
+<script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
+if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
+l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
+if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='/fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="Gives your agent up-to-date docs for any library, so the code it writes uses today’s version and not one from its training.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -50,11 +55,11 @@
   --ink:#f4f4f1;--paper:#0b0b0b;--g2:#3d3d3a;--g3:#b8b8b3;--g4:#d2d2cd;
   --glass:rgba(12,12,12,.6);--blur:blur(4px) contrast(.9);--static-base:#1d1d1c;--bar:rgba(244,244,241,.93);--bar-sub:#5a5a55;
   --line:2px solid var(--ink);--thick:3px solid var(--ink);--sh:6px 6px 0 var(--ink);--sh-sm:4px 4px 0 var(--ink);
-  --disp:"Chakra Petch",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
+  --disp:"Chakra Petch","Changa",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0;border-radius:0!important}
 html{min-height:100%}
 body{background:var(--static-base);color:var(--ink);font:400 16px/1.5 var(--disp);min-height:100vh}
-html[lang=ar] body{font-family:"Changa","Chakra Petch",sans-serif}
+html[lang=ar] body{font-family:var(--disp)}   /* English words and digits stay in Chakra Petch, only Arabic letters fall to Changa */
 html[lang=ar] *{letter-spacing:0!important}
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
@@ -72,20 +77,18 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .hua,.tb,.tlang{height:56px;border:var(--thick);box-shadow:var(--sh);background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);text-decoration:none;
   transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .hua{display:inline-flex;align-items:center;gap:12px;padding:0 16px;margin-inline-end:auto;direction:ltr}
-html[lang=ar] .hua{direction:rtl}
 .hua .mk{width:30px;height:30px;background:#3a3a37;position:relative;overflow:hidden;flex:none}
 .hua .mk canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .hua .t{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .hua .w{font:700 16px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
 .hua .by{font:500 9px/1 var(--disp);letter-spacing:.26em;text-transform:uppercase;opacity:.6;white-space:nowrap}
-html[lang=ar] .hua .w{font-family:"Changa";text-transform:none;font-size:17px}
-html[lang=ar] .hua .by{font-family:"Changa";font-size:11px}
 .tb{display:inline-flex;align-items:center;gap:10px;padding:0 20px;font:700 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .tlang{width:56px;display:grid;place-items:center;font:600 16px/1 "Changa",var(--disp);cursor:pointer}
 html[lang=ar] .tlang{font-family:var(--disp);font-size:15px}
 .tb:hover,.tlang:hover{background:var(--ink);color:var(--paper);transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
 .tb:active,.tlang:active{transform:translate(6px,6px);box-shadow:none}
-html[lang=ar] .tb .i{transform:scaleX(-1)}
+.hua{direction:ltr}html[dir=rtl] .hua{margin-left:auto;margin-right:0}
+html[dir=rtl] .i:has(>use[href="#i-arrow-left"]),html[dir=rtl] .i:has(>use[href="#i-arrow-right"]),html[dir=rtl] .i:has(>use[href="#i-arrow-ne"]),html[dir=rtl] .fx{transform:scaleX(-1)}   /* arrows follow the reading direction */
 
 /* layout */
 .wrap{max-width:1180px;margin:28px auto 0;padding:0 20px 60px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
@@ -104,7 +107,7 @@ html[lang=ar] .stk{transform:rotate(3deg)}
 .hero .pad{container-type:inline-size}
 .line{font:700 min(8.4cqi,76px)/.98 var(--disp);text-transform:uppercase;letter-spacing:-.01em}
 .line span{display:block;white-space:nowrap}
-html[lang=ar] .line{font-family:"Changa";font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
+html[lang=ar] .line{font-family:var(--disp);font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
 .sub{margin-top:16px;max-width:56ch;color:var(--g4);font-size:17px;font-weight:300}
 .sub b{color:var(--ink);font-weight:600}
 .pick{margin-top:22px;display:inline-flex;align-items:center;border:2px dashed var(--g3);color:var(--g3)}
@@ -146,7 +149,7 @@ html[lang=ar] .pick .i{transform:scaleX(-1)}
 .type{border:var(--thick);background:transparent;padding:18px 16px;text-align:start;cursor:pointer;display:grid;gap:8px;align-content:start;box-shadow:var(--sh-sm);transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .type .i{width:28px;height:28px}
 .type b{font:700 18px/1.1 var(--disp);text-transform:uppercase}
-html[lang=ar] .type b{font-family:"Changa";text-transform:none;font-size:19px}
+html[lang=ar] .type b{font-family:var(--disp);text-transform:none;font-size:19px}
 .type span{font-size:14px;font-weight:300;color:var(--g3);line-height:1.4}
 .type:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .type[aria-checked=true]{background:var(--ink);color:var(--paper);transform:translate(4px,4px);box-shadow:none}
@@ -163,7 +166,7 @@ html[dir=rtl] .ctx{padding:4px 14px 4px 0}
 .ctx b{color:var(--ink)}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .opts button{border:var(--line);background:transparent;padding:8px 12px;cursor:pointer;font:600 13px/1 var(--disp);letter-spacing:.05em;text-transform:uppercase}
-html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14px}
+html[lang=ar] .opts button{font-family:var(--disp);text-transform:none;font-size:14px}
 .opts button:hover{background:rgba(244,244,241,.12)}
 .opts button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .f .bad{border-color:#ff5a4f;box-shadow:4px 4px 0 #ff5a4f}
@@ -226,7 +229,7 @@ html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14
       Everything else keeps its normal size. JS sizes the line so its widest row fills the box. ── */
 html.xl .wrap>.hero{grid-column:1/-1}
 html.xl .line{line-height:.8;letter-spacing:-.035em}
-html.xl[lang=ar] .line{line-height:1.12;letter-spacing:0;padding-top:.08em}
+html.xl[lang=ar] .line{line-height:1.22;letter-spacing:0;padding:.04em 0 .22em}
 html.xl .line span{width:max-content;max-width:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .mk{width:38px;height:38px;background:var(--ink);color:var(--paper);display:grid;place-items:center;font:700 14px var(--mono)}
@@ -235,12 +238,15 @@ html.xl .line span{width:max-content;max-width:none}
 /* ── Work page ── */
 .wrap.work{grid-template-columns:minmax(0,1fr)}
 .mk.l{background:transparent;color:var(--ink)}
-.mk{width:56px;height:56px;font-size:20px}
+.mk{width:64px;height:64px;font-size:22px}
+/* Company logos (2026-12-23): the official mark on its own colour, in a square tile */
+.mk.logo{border:var(--line);padding:9px}.mk.logo.tight{padding:4px}.mk.logo.full{padding:0}.mk.logo.full img{object-fit:cover}
+.mks{display:flex;gap:8px}
 .proj{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
 .pi{padding:28px 26px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;border-inline-end:var(--thick)}
 .no{color:var(--g3)}
 .pn{font:700 clamp(36px,4.4vw,60px)/.9 var(--disp);text-transform:uppercase;letter-spacing:-.02em;margin-top:6px}
-html[lang=ar] .pn{font-family:"Changa";text-transform:none;line-height:1.05}
+html[lang=ar] .pn{font-family:var(--disp);text-transform:none;line-height:1.05}
 .pr{font-weight:600;font-size:16px}
 .pl{color:var(--g4);font-weight:300;font-size:15px;max-width:46ch;margin-top:4px}
 .pf{background:#0a0a0a;min-height:100%;aspect-ratio:16/9;align-self:stretch;width:100%;min-width:0}/* launch fix: stop the film overflowing its column at ~1024 */
@@ -250,16 +256,14 @@ html[lang=ar] .pn{font-family:"Changa";text-transform:none;line-height:1.05}
 .mini:nth-child(odd){border-inline-start:0}
 .mini:nth-child(-n+2){border-top:0}
 .mini h3{font:700 22px/1 var(--disp);text-transform:uppercase}
-html[lang=ar] .mini h3{font-family:"Changa";text-transform:none}
+html[lang=ar] .mini h3{font-family:var(--disp);text-transform:none}
 .mini .pr{margin-top:6px;font-size:14px}
 .mini .pl{font-size:14px}
 .help .pad{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .help .kick{font:700 22px/1.15 var(--disp);text-transform:uppercase}
-html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
+html[lang=ar] .help .kick{font-family:var(--disp);text-transform:none}
 @media (max-width:900px){.proj{grid-template-columns:1fr}.pi{border-inline-end:0;border-bottom:var(--thick)}.pf{min-height:0}}
-@media (max-width:640px){.minis{grid-template-columns:1fr}.mini{border-inline-start:0;border-top:var(--line);padding:18px 16px}.mini:first-child{border-top:0}.mini:nth-child(2){border-top:var(--line)}.pi{padding:22px 16px}.mk{width:46px;height:46px}}
-/* Arabic is switched off for now (his call 2026-12-22): English only. To bring it back: AR_ON=true and delete the .tlang rule. */
-.tlang{display:none!important}
+@media (max-width:640px){.minis{grid-template-columns:1fr}.mini{border-inline-start:0;border-top:var(--line);padding:18px 16px}.mini:first-child{border-top:0}.mini:nth-child(2){border-top:var(--line)}.pi{padding:22px 16px}.mk{width:56px;height:56px}}
 </style><style>
 /* ── Tool pages (2026-12-22): one page per tool, replaces the pop-up ── */
 .wrap.tool{grid-template-columns:minmax(0,1fr) 340px}
@@ -331,8 +335,8 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
 .vg.pair figure+figure figcaption{background:#3A66F5;color:#fff}
 .yt{position:relative;display:block;text-decoration:none;max-width:880px}
 .yt .play{position:absolute;left:16px;bottom:16px}
-.yt .play span{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);border:var(--thick);box-shadow:var(--sh);padding:14px 20px;font:700 15px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;transition:transform var(--t-press),box-shadow var(--t-press)}
-.yt:hover .play span{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.yt .play>span{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);border:var(--thick);box-shadow:var(--sh);padding:14px 20px;font:700 15px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;transition:transform var(--t-press),box-shadow var(--t-press)}
+.yt:hover .play>span{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
 .vid{max-width:880px}
 .vg.phones{gap:14px}.vg.phones img{aspect-ratio:390/844;object-fit:cover}
 .chat{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px;align-items:start}
@@ -343,6 +347,10 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
 .chat pre{margin:0;white-space:pre-wrap;font:500 13px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#f4f4f1}
 @media (max-width:640px){.vg.phones{grid-template-columns:repeat(2,minmax(0,1fr))}.chat{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.vg{grid-template-columns:minmax(0,1fr)}.see .pad{padding:18px 16px}}
+/* Arabic: commands and the tool's own output stay left to right; a prompt line takes the direction of its first word */
+html[dir=rtl] .code:not(.pr),html[dir=rtl] .chat .got pre{direction:ltr;text-align:left}
+html[dir=rtl] .code.pr>span{display:block;unicode-bidi:plaintext;text-align:start}
+html[dir=rtl] .line span{direction:ltr}
 </style><script src="/hit.js" defer></script>
 <script src="/fav.js" defer></script>
 <script src="/fc.js" defer></script>
@@ -351,25 +359,25 @@ html[lang=ar] .help .kick{font-family:"Changa";text-transform:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none"><path d="M20 12H4" stroke-width="2" stroke="currentColor"/><path d="M11 5L4 12L11 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none"><path d="M4 12H20" stroke-width="2" stroke="currentColor"/><path d="M13 5L20 12L13 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-map-pin" viewBox="0 0 24 24" fill="none"><path d="M12 22L5 14V7L9 3H15L19 7V14L12 22Z" stroke-width="2" stroke="currentColor"/><path d="M14.5 9.5C14.5 10.8807 13.3807 12 12 12C10.6193 12 9.5 10.8807 9.5 9.5C9.5 8.11929 10.6193 7 12 7C13.3807 7 14.5 8.11929 14.5 9.5Z" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-width="2" stroke="currentColor"/><path d="M2 12H22" stroke-width="2" stroke="currentColor"/><path d="M10.2 2.2L8 7V17L10.2 21.8" stroke-width="2" stroke="currentColor"/><path d="M13.8 2.2L16 7V17L13.8 21.8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none"><path d="M21.5 12C21.5 17.2467 17.2467 21.5 12 21.5C6.75329 21.5 2.5 17.2467 2.5 12C2.5 6.75329 6.75329 2.5 12 2.5C17.2467 2.5 21.5 6.75329 21.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 7V12L15 14" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V18L18 21H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 10H21" stroke-width="2" stroke="currentColor"/><path d="M8 2V7" stroke-width="2" stroke="currentColor"/><path d="M16 2V7" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9 17.5L20 6.5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-copy" viewBox="0 0 24 24" fill="none"><path d="M8 8H21V18L18 21H8V8Z" stroke-width="2" stroke="currentColor"/><path d="M16 8V3H3V16H8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V17L18 20H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 5L12 12L21 5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-note" viewBox="0 0 24 24" fill="none"><path d="M5 3H19V18L16 21H5V3Z" stroke-width="2" stroke="currentColor"/><path d="M9 8H15" stroke-width="2" stroke="currentColor"/><path d="M9 12H15" stroke-width="2" stroke="currentColor"/><path d="M9 16H12" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none"><path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke-width="2" stroke="currentColor"/><path d="M16.5 12C16.5 14.4853 14.4853 16.5 12 16.5C9.51472 16.5 7.5 14.4853 7.5 12C7.5 9.51472 9.51472 7.5 12 7.5C14.4853 7.5 16.5 9.51472 16.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 11V13" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24" fill="none"><path d="M12 15L9 12L11 8L15 4L22 2L20 9L16 13L12 15Z" stroke-width="2" stroke="currentColor"/><path d="M9 12H4L6 8H11" stroke-width="2" stroke="currentColor"/><path d="M12 15V20L16 18V13" stroke-width="2" stroke="currentColor"/><path d="M4.5 16.5L2.5 21.5L7.5 19.5L8.5 18L6 15.5L4.5 16.5Z" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-arrow-ne" viewBox="0 0 24 24" fill="none"><g transform="rotate(-45 12 12)"><path d="M4 12H20" stroke-width="2" stroke="currentColor"/><path d="M13 5L20 12L13 19" stroke-width="2" stroke="currentColor"/></g></symbol></svg>
 
 <header class="top" id="topbar"><div class="in">
-  <a class="hua" href="/" aria-label="Human Using AI, back to the profile"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w" data-ar="إنسان يستخدم الـAI">Human using AI</span><span class="by" data-ar="من خطّاب">by Khattab</span></span></a>
-  <a class="tb" href="/book-call.html" aria-label="Book a call"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span class="tx" data-ar="احجز مكالمة">Book a call</span></a>
-  <a class="tb" href="/" aria-label="Profile"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
+  <a class="hua" href="/" aria-label="Human Using AI, back to the profile" data-ar-label="Human Using AI، ارجع للبروفايل"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a>
+  <a class="tb" href="/book-call.html" aria-label="Book a call" data-ar-label="احجز مكالمة"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><span class="tx" data-ar="احجز مكالمة">Book a call</span></a>
+  <a class="tb" href="/" aria-label="Profile" data-ar-label="البروفايل"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
   <button class="tlang" type="button" id="lang" aria-label="اقرأ بالعربي">عربي</button>
 </div></header>
 
 <div class="wrap tool">
   <section class="box hero full" aria-label="Context7">
-    <div class="bar"><h2 class="crumb mono" style="font-size:12px;letter-spacing:.08em"><a href="/#recommend">Tools I recommend</a><span aria-hidden="true">/</span><span>Research</span></h2><span class="mono">9 of 9</span></div>
+    <div class="bar"><h2 class="crumb mono" style="font-size:12px;letter-spacing:.08em"><a href="/#recommend" data-ar="أدوات AI بحب أستخدمها">AI tools I love to use</a><span aria-hidden="true">/</span><span data-ar="البحث">Research</span></h2><span class="mono" data-ar="9 من 9">9 of 9</span></div>
     <div class="pad">
-      <div class="tid"><span class="tlg" style="--lb:#F4F4F1"><img src="/img/tools/context7.svg" alt="" width="84" height="84"></span><span class="tg">MCP</span></div>
+      <div class="tid"><span class="tlg" style="--lb:#F4F4F1"><img src="/img/tools/context7.svg" alt="" width="84" height="84"></span><span class="tg" data-ar="MCP">MCP</span></div>
       <h1 class="line" id="line" data-en-rows="Context7" data-ar-rows="Context7"></h1>
-      <p class="sub">Gives your agent up-to-date docs for any library, so the code it writes uses today’s version and not one from its training.</p>
-      <div class="go"><a class="btn" href="#setup"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg><span>Set it up</span></a><a class="btn o" href="https://github.com/upstash/context7" target="_blank" rel="noopener"><span>Open on GitHub</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7H17V16"/></svg></a></div>
+      <p class="sub" data-ar="بيدّي الإيجنت دوكيومنتيشن محدّثة لأي مكتبة، علشان الكود اللي بيكتبه يبقى على نسخة النهارده، مش نسخة من وقت تدريبه.">Gives your agent up-to-date docs for any library, so the code it writes uses today’s version and not one from its training.</p>
+      <div class="go"><a class="btn" href="#setup"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg><span data-ar="ركّبها">Set it up</span></a><a class="btn o" href="https://github.com/upstash/context7" target="_blank" rel="noopener"><span data-ar="افتحها على GitHub">Open on GitHub</span><svg class="i fx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7H17V16"/></svg></a></div>
     </div>
   </section>
-  <section class="box see" aria-label="See it">
-    <div class="bar"><h2>See it</h2><a class="mono" href="https://context7.com/websites/nextjs" target="_blank" rel="noopener">From a real run, Dec 2026</a></div>
-    <div class="pad"><p class="note">A real Context7 lookup: the current Next.js docs it hands your agent before it writes a line, each part with its source. Shortened here.</p><div class="chat"><div class="ask"><span class="mono">The question</span><p>Next.js: how do I cache a component with the use cache directive?</p></div><div class="got"><span class="mono">Context7 gives your agent</span><pre>### Mark a component as cacheable with &#x27;use cache&#x27;
+  <section class="box see" aria-label="See it" data-ar-label="شوفها">
+    <div class="bar"><h2 data-ar="شوفها بنفسك">See it</h2><a class="mono" href="https://context7.com/websites/nextjs" target="_blank" rel="noopener" data-ar="من تجربة حقيقية، ديسمبر 2026">From a real run, Dec 2026</a></div>
+    <div class="pad"><p class="note" data-ar="بحث حقيقي بـContext7: دوكيومنتيشن Next.js الحالية اللي بيدّيها للإيجنت قبل ما يكتب سطر، وجنب كل جزء مصدره. متقصّرة هنا.">A real Context7 lookup: the current Next.js docs it hands your agent before it writes a line, each part with its source. Shortened here.</p><div class="chat"><div class="ask"><span class="mono" data-ar="السؤال">The question</span><p data-ar="Next.js: إزاي أعمل cache لكومبوننت بالـuse cache directive؟">Next.js: how do I cache a component with the use cache directive?</p></div><div class="got"><span class="mono" data-ar="اللي Context7 بيدّيه للإيجنت">Context7 gives your agent</span><pre>### Mark a component as cacheable with &#x27;use cache&#x27;
 Source: nextjs.org/docs/app/guides/public-static-pages
 
 Use the &#x27;use cache&#x27; directive inside an async component to cache its output.
@@ -386,31 +394,33 @@ Source: nextjs.org/docs/app/api-reference/directives/use-cache
 The directive must be the first statement inside the function.</pre></div></div></div>
   </section>
   <div class="main">
-    <section class="box sec" id="about" aria-label="About">
-      <div class="bar"><h2><span class="step">1</span>About</h2></div>
-      <div class="pad"><h3>Use it when</h3><ul class="ticks"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12.5L9 17.5L20 6.5"/></svg><span>Building with a library that changes often, like Next.js or Tailwind.</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12.5L9 17.5L20 6.5"/></svg><span>The agent keeps writing code that no longer works.</span></li></ul></div>
+    <section class="box sec" id="about" aria-label="About" data-ar-label="نبذة">
+      <div class="bar"><h2><span class="step">1</span><span data-ar="نبذة">About</span></h2></div>
+      <div class="pad"><h3 data-ar="استخدمها لما">Use it when</h3><ul class="ticks"><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12.5L9 17.5L20 6.5"/></svg><span data-ar="بتبني بمكتبة بتتغيّر كتير، زي Next.js أو Tailwind.">Building with a library that changes often, like Next.js or Tailwind.</span></li><li><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12.5L9 17.5L20 6.5"/></svg><span data-ar="الإيجنت كل شوية يكتب كود ما بقاش شغّال.">The agent keeps writing code that no longer works.</span></li></ul></div>
     </section>
-    <section class="box sec" id="setup" aria-label="Set up">
-      <div class="bar"><h2><span class="step">2</span>Set up</h2><span class="mono">2 steps</span></div>
-      <div class="pad"><div class="st"><b>1.</b><div><p>You need Node 22.13 or newer. In your terminal, run:</p><div class="code">npx ctx7 setup --claude<button type="button" class="cp" data-copy="npx ctx7 setup --claude"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8H20V20H8Z"/><path d="M16 8V4H4V16H8"/></svg><span>Copy</span></button></div></div></div><div class="st"><b>2.</b><div><p>It signs you in, makes a free key, and installs the skill. Change --claude to --cursor or --opencode for those tools.</p></div></div></div>
+    <section class="box sec" id="setup" aria-label="Set up" data-ar-label="التركيب">
+      <div class="bar"><h2><span class="step">2</span><span data-ar="التركيب">Set up</span></h2><span class="mono" data-ar="خطوتين">2 steps</span></div>
+      <div class="pad"><div class="st"><b>1.</b><div><p data-ar="محتاج Node 22.13 أو أحدث. في الـterminal، شغّل:">You need Node 22.13 or newer. In your terminal, run:</p><div class="code"><span>npx ctx7 setup --claude</span><button type="button" class="cp" data-copy="npx ctx7 setup --claude"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8H20V20H8Z"/><path d="M16 8V4H4V16H8"/></svg><span data-ar="انسخ">Copy</span></button></div></div></div><div class="st"><b>2.</b><div><p data-ar="بيسجّل دخولك، ويعمل مفتاح مجاني، ويركّب السكيل. غيّر &lt;bdi dir=&quot;ltr&quot;&gt;--claude&lt;/bdi&gt; لـ&lt;bdi dir=&quot;ltr&quot;&gt;--cursor&lt;/bdi&gt; أو &lt;bdi dir=&quot;ltr&quot;&gt;--opencode&lt;/bdi&gt; لو بتستخدمهم.">It signs you in, makes a free key, and installs the skill. Change --claude to --cursor or --opencode for those tools.</p></div></div></div>
     </section>
-    <section class="box sec" id="prompt" aria-label="First prompt">
-      <div class="bar"><h2><span class="step">3</span>First prompt</h2></div>
-      <div class="pad"><p style="margin-bottom:14px">Copy it, paste it in your agent, and change the parts in [brackets].</p><div class="code pr">Build [the feature] with [library and version]. use context7
-Check the current docs before you write any code, and tell me which docs you used.<button type="button" class="cp" data-copy="Build [the feature] with [library and version]. use context7
-Check the current docs before you write any code, and tell me which docs you used."><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8H20V20H8Z"/><path d="M16 8V4H4V16H8"/></svg><span>Copy</span></button></div><div class="tip"><b>Tip.</b> Add “use context7” to any prompt to make sure it checks the docs.</div></div>
+    <section class="box sec" id="prompt" aria-label="First prompt" data-ar-label="أول طلب">
+      <div class="bar"><h2><span class="step">3</span><span data-ar="أول طلب">First prompt</span></h2></div>
+      <div class="pad"><p style="margin-bottom:14px" data-ar="انسخه، والصقه عند الإيجنت، وغيّر اللي بين [الأقواس].">Copy it, paste it in your agent, and change the parts in [brackets].</p><div class="code pr"><span data-ar="ابني [الخاصية] بـ[المكتبة ورقم النسخة]. use context7
+راجع الدوكيومنتيشن الحالية قبل ما تكتب أي كود، وقولّي استخدمت أنهي صفحات.">Build [the feature] with [library and version]. use context7
+Check the current docs before you write any code, and tell me which docs you used.</span><button type="button" class="cp" data-copy="Build [the feature] with [library and version]. use context7
+Check the current docs before you write any code, and tell me which docs you used." data-copy-ar="ابني [الخاصية] بـ[المكتبة ورقم النسخة]. use context7
+راجع الدوكيومنتيشن الحالية قبل ما تكتب أي كود، وقولّي استخدمت أنهي صفحات."><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 8H20V20H8Z"/><path d="M16 8V4H4V16H8"/></svg><span data-ar="انسخ">Copy</span></button></div><div class="tip"><b data-ar="نصيحة.">Tip.</b> <span data-ar="ضيف «use context7» لأي طلب، علشان تتأكد إنه هيراجع الدوكيومنتيشن.">Add “use context7” to any prompt to make sure it checks the docs.</span></div></div>
     </section>
   </div>
   <aside class="aside">
-    <section class="box facts-box" aria-label="Facts">
-      <div class="bar"><h2>Facts</h2><span class="mono">Checked Dec 2026</span></div>
-      <ul class="kv"><li><span>By</span><b>Upstash</b></li><li><span>Type</span><b>MCP or skill</b></li><li><span>GitHub stars</span><b>★ 67k</b></li><li><span>Licence</span><b>MIT</b></li><li><span>Price</span><b>Free</b></li></ul>
-      <div class="go"><a class="btn o" href="https://github.com/upstash/context7" target="_blank" rel="noopener"><span>Open on GitHub</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7H17V16"/></svg></a></div>
+    <section class="box facts-box" aria-label="Facts" data-ar-label="معلومات">
+      <div class="bar"><h2 data-ar="معلومات">Facts</h2><span class="mono" data-ar="آخر مراجعة: ديسمبر 2026">Checked Dec 2026</span></div>
+      <ul class="kv"><li><span data-ar="من">By</span><b>Upstash</b></li><li><span data-ar="النوع">Type</span><b data-ar="MCP أو سكيل">MCP or skill</b></li><li><span data-ar="نجوم GitHub">GitHub stars</span><b>★ 67k</b></li><li><span data-ar="الرخصة">Licence</span><b>MIT</b></li><li><span data-ar="السعر">Price</span><b data-ar="مجاني">Free</b></li></ul>
+      <div class="go"><a class="btn o" href="https://github.com/upstash/context7" target="_blank" rel="noopener"><span data-ar="افتحها على GitHub">Open on GitHub</span><svg class="i fx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7H17V16"/></svg></a></div>
     </section>
   </aside>
-  <section class="box more" aria-label="More tools">
-    <div class="bar"><h2>More tools</h2><a class="mono" href="/#recommend">All 9 tools</a></div>
-    <div class="pnav"><a class="pn2 prv" href="/tools/playwright-mcp"><span class="pl2 mono"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Previous tool</span></span><span class="pt"><span class="tlg" style="--lb:#F4F4F1"><img src="/img/tools/playwright.svg" alt="" width="84" height="84"></span><span><b>Playwright MCP</b><span class="tg">MCP</span></span></span><span class="pd">A real browser that walks your flows and screenshots them.</span></a><a class="pn2 nxt" href="/tools/ui-ux-pro-max"><span class="pl2 mono"><span>Next tool</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></span><span class="pt"><span class="tlg full" style="--lb:#161616"><img src="/img/tools/ui-ux-pro-max.webp" alt="" width="84" height="84"></span><span><b>UI UX Pro Max</b><span class="tg">Skill</span></span></span><span class="pd">Styles, palettes and font pairs, so your agent stops guessing.</span></a></div>
+  <section class="box more" aria-label="More tools" data-ar-label="أدوات تانية">
+    <div class="bar"><h2 data-ar="أدوات تانية">More tools</h2><a class="mono" href="/#recommend" data-ar="كل الأدوات (9)">All 9 tools</a></div>
+    <div class="pnav"><a class="pn2 prv" href="/tools/playwright-mcp"><span class="pl2 mono"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span data-ar="الأداة اللي فاتت">Previous tool</span></span><span class="pt"><span class="tlg" style="--lb:#F4F4F1"><img src="/img/tools/playwright.svg" alt="" width="84" height="84"></span><span><b>Playwright MCP</b><span class="tg" data-ar="MCP">MCP</span></span></span><span class="pd" data-ar="براوزر حقيقي بيمشي في الفلو ويصوّر كل خطوة.">A real browser that walks your flows and screenshots them.</span></a><a class="pn2 nxt" href="/tools/ui-ux-pro-max"><span class="pl2 mono"><span data-ar="الأداة اللي بعدها">Next tool</span><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg></span><span class="pt"><span class="tlg full" style="--lb:#161616"><img src="/img/tools/ui-ux-pro-max.webp" alt="" width="84" height="84"></span><span><b>UI UX Pro Max</b><span class="tg" data-ar="سكيل">Skill</span></span></span><span class="pd" data-ar="ستايلات وألوان وخطوط متناسقة، بدل ما الإيجنت يخمّن.">Styles, palettes and font pairs, so your agent stops guessing.</span></a></div>
   </section>
 </div>
 
@@ -438,20 +448,20 @@ document.querySelectorAll('[data-ar],[data-ar-html]').forEach(e=>{e.dataset.en=e
 function applyLang(l){const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
   document.querySelectorAll('[data-ar]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.ar:e.dataset.en});
   document.querySelectorAll('[data-ar-html]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.arHtml:e.dataset.en});
+  document.querySelectorAll('[data-ar-label]').forEach(e=>{e.dataset.enLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',l==='ar'?e.dataset.arLabel:e.dataset.enLabel)});h.classList.remove('lx');
   const lb=document.getElementById('lang');lb.textContent=l==='ar'?'EN':'عربي';lb.setAttribute('aria-label',l==='ar'?'Read in English':'اقرأ بالعربي');
-  document.title=l==='ar'?'Context7: set it up and write the first prompt · Human Using AI':'Context7: set it up and write the first prompt · Human Using AI';showLine()}
+  document.title=l==='ar'?'Context7: ركّبها واكتب أول طلب · Human Using AI':'Context7: set it up and write the first prompt · Human Using AI';showLine()}
 let LANG;document.getElementById('lang').onclick=()=>{LANG=document.documentElement.lang==='ar'?'en':'ar';applyLang(LANG);try{localStorage.setItem('hua-lang',LANG)}catch(e){}};
-const AR_ON=false; // Arabic off for now: English only
-{let l=new URLSearchParams(location.search).get('lang');if(!l)try{l=localStorage.getItem('hua-lang')}catch(e){}applyLang(AR_ON&&l==='ar'?'ar':'en')}
+applyLang(window.HUA_LANG||'en'); // picked in the head, see BOOT in tools/head.py
 </script>
 <script>
-document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{const t=b.dataset.copy,s=b.lastElementChild,
-  done=()=>{s.textContent='Copied';setTimeout(()=>{s.textContent='Copy'},1600)},
+document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{const ar=document.documentElement.lang==='ar',t=ar&&b.dataset.copyAr||b.dataset.copy,s=b.lastElementChild,
+  done=()=>{s.textContent=ar?'اتنسخ':'Copied';setTimeout(()=>{s.textContent=document.documentElement.lang==='ar'?'انسخ':'Copy'},1600)},
   old=()=>{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(x){}a.remove();done()};
   if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,old);else old()});
 // the demo video plays (silent, looped) only while on screen; with reduced motion it waits for a click
 document.querySelectorAll('.see video').forEach(v=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.controls=true;v.preload='metadata';return}
   new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{rootMargin:'80px'}).observe(v)});
 </script>
-<script src="/biz-pop.js?v=1" defer></script>
+<script src="/biz-pop.js?v=2" defer></script>
 </body></html>

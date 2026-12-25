@@ -3,6 +3,11 @@
 <script>if(top!==self){document.documentElement.style.display="none";try{top.location.replace(location.href)}catch(e){}}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Book a call · Khattab | Human Using AI</title>
 <!--HEAD-->
+<script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
+if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
+l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
+if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="Book a call with Khattab: learn how to work with AI, get a product or AI consultation for your business, or hire him as a product designer.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -49,11 +54,11 @@
   --ink:#f4f4f1;--paper:#0b0b0b;--g2:#3d3d3a;--g3:#b8b8b3;--g4:#d2d2cd;
   --glass:rgba(12,12,12,.6);--blur:blur(4px) contrast(.9);--static-base:#1d1d1c;--bar:rgba(244,244,241,.93);--bar-sub:#5a5a55;
   --line:2px solid var(--ink);--thick:3px solid var(--ink);--sh:6px 6px 0 var(--ink);--sh-sm:4px 4px 0 var(--ink);
-  --disp:"Chakra Petch",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
+  --disp:"Chakra Petch","Changa",system-ui,sans-serif;--t-press:80ms linear;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0;border-radius:0!important}
 html{min-height:100%}
 body{background:var(--static-base);color:var(--ink);font:400 16px/1.5 var(--disp);min-height:100vh}
-html[lang=ar] body{font-family:"Changa","Chakra Petch",sans-serif}
+html[lang=ar] body{font-family:var(--disp)}   /* English words and digits stay in Chakra Petch, only Arabic letters fall to Changa */
 html[lang=ar] *{letter-spacing:0!important}
 a{color:inherit}
 button,input,textarea{font:inherit;color:inherit}
@@ -71,20 +76,18 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 .hua,.tb,.tlang{height:56px;border:var(--thick);box-shadow:var(--sh);background:var(--glass);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);text-decoration:none;
   transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .hua{display:inline-flex;align-items:center;gap:12px;padding:0 16px;margin-inline-end:auto;direction:ltr}
-html[lang=ar] .hua{direction:rtl}
 .hua .mk{width:30px;height:30px;background:#3a3a37;position:relative;overflow:hidden;flex:none}
 .hua .mk canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .hua .t{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .hua .w{font:700 16px/1 var(--disp);letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
 .hua .by{font:500 9px/1 var(--disp);letter-spacing:.26em;text-transform:uppercase;opacity:.6;white-space:nowrap}
-html[lang=ar] .hua .w{font-family:"Changa";text-transform:none;font-size:17px}
-html[lang=ar] .hua .by{font-family:"Changa";font-size:11px}
 .tb{display:inline-flex;align-items:center;gap:10px;padding:0 20px;font:700 13px/1 var(--disp);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
 .tlang{width:56px;display:grid;place-items:center;font:600 16px/1 "Changa",var(--disp);cursor:pointer}
 html[lang=ar] .tlang{font-family:var(--disp);font-size:15px}
 .tb:hover,.tlang:hover{background:var(--ink);color:var(--paper);transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
 .tb:active,.tlang:active{transform:translate(6px,6px);box-shadow:none}
-html[lang=ar] .tb .i{transform:scaleX(-1)}
+.hua{direction:ltr}html[dir=rtl] .hua{margin-left:auto;margin-right:0}
+html[dir=rtl] .i:has(>use[href="#i-arrow-left"]),html[dir=rtl] .i:has(>use[href="#i-arrow-right"]),html[dir=rtl] .i:has(>use[href="#i-arrow-ne"]),html[dir=rtl] .fx{transform:scaleX(-1)}   /* arrows follow the reading direction */
 
 /* layout */
 .wrap{max-width:1180px;margin:28px auto 0;padding:0 20px 60px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
@@ -103,7 +106,7 @@ html[lang=ar] .stk{transform:rotate(3deg)}
 .hero .pad{container-type:inline-size}
 .line{font:700 min(8.4cqi,76px)/.98 var(--disp);text-transform:uppercase;letter-spacing:-.01em}
 .line span{display:block;white-space:nowrap}
-html[lang=ar] .line{font-family:"Changa";font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
+html[lang=ar] .line{font-family:var(--disp);font-size:min(11.5cqi,76px);line-height:1.15;text-transform:none}
 .sub{margin-top:16px;max-width:56ch;color:var(--g4);font-size:17px;font-weight:300}
 .sub b{color:var(--ink);font-weight:600}
 .pick{margin-top:22px;display:inline-flex;align-items:center;border:2px dashed var(--g3);color:var(--g3)}
@@ -145,7 +148,7 @@ html[lang=ar] .pick .i{transform:scaleX(-1)}
 .type{border:var(--thick);background:transparent;padding:18px 16px;text-align:start;cursor:pointer;display:grid;gap:8px;align-content:start;box-shadow:var(--sh-sm);transition:transform var(--t-press),box-shadow var(--t-press),background-color var(--t-press),color var(--t-press)}
 .type .i{width:28px;height:28px}
 .type b{font:700 18px/1.1 var(--disp);text-transform:uppercase}
-html[lang=ar] .type b{font-family:"Changa";text-transform:none;font-size:19px}
+html[lang=ar] .type b{font-family:var(--disp);text-transform:none;font-size:19px}
 .type span{font-size:14px;font-weight:300;color:var(--g3);line-height:1.4}
 .type:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .type[aria-checked=true]{background:var(--ink);color:var(--paper);transform:translate(4px,4px);box-shadow:none}
@@ -162,7 +165,7 @@ html[dir=rtl] .ctx{padding:4px 14px 4px 0}
 .ctx b{color:var(--ink)}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .opts button{border:var(--line);background:transparent;padding:8px 12px;cursor:pointer;font:600 13px/1 var(--disp);letter-spacing:.05em;text-transform:uppercase}
-html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14px}
+html[lang=ar] .opts button{font-family:var(--disp);text-transform:none;font-size:14px}
 .opts button:hover{background:rgba(244,244,241,.12)}
 .opts button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .f .bad{border-color:#ff5a4f;box-shadow:4px 4px 0 #ff5a4f}
@@ -225,11 +228,9 @@ html[lang=ar] .opts button{font-family:"Changa";text-transform:none;font-size:14
       Everything else keeps its normal size. JS sizes the line so its widest row fills the box. ── */
 html.xl .wrap>.hero{grid-column:1/-1}
 html.xl .line{line-height:.8;letter-spacing:-.035em}
-html.xl[lang=ar] .line{line-height:1.12;letter-spacing:0;padding-top:.08em}
+html.xl[lang=ar] .line{line-height:1.22;letter-spacing:0;padding:.04em 0 .22em}
 html.xl .line span{width:max-content;max-width:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-/* Arabic is switched off for now (his call 2026-12-22): English only. To bring it back: AR_ON=true and delete the .tlang rule. */
-.tlang{display:none!important}
 </style><script src="/hit.js" defer></script>
 <script src="/fav.js" defer></script>
 </head><body>
@@ -237,8 +238,8 @@ html.xl .line span{width:max-content;max-width:none}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none"><path d="M20 12H4" stroke-width="2" stroke="currentColor"/><path d="M11 5L4 12L11 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none"><path d="M4 12H20" stroke-width="2" stroke="currentColor"/><path d="M13 5L20 12L13 19" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-map-pin" viewBox="0 0 24 24" fill="none"><path d="M12 22L5 14V7L9 3H15L19 7V14L12 22Z" stroke-width="2" stroke="currentColor"/><path d="M14.5 9.5C14.5 10.8807 13.3807 12 12 12C10.6193 12 9.5 10.8807 9.5 9.5C9.5 8.11929 10.6193 7 12 7C13.3807 7 14.5 8.11929 14.5 9.5Z" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-width="2" stroke="currentColor"/><path d="M2 12H22" stroke-width="2" stroke="currentColor"/><path d="M10.2 2.2L8 7V17L10.2 21.8" stroke-width="2" stroke="currentColor"/><path d="M13.8 2.2L16 7V17L13.8 21.8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none"><path d="M21.5 12C21.5 17.2467 17.2467 21.5 12 21.5C6.75329 21.5 2.5 17.2467 2.5 12C2.5 6.75329 6.75329 2.5 12 2.5C17.2467 2.5 21.5 6.75329 21.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 7V12L15 14" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V18L18 21H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 10H21" stroke-width="2" stroke="currentColor"/><path d="M8 2V7" stroke-width="2" stroke="currentColor"/><path d="M16 2V7" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none"><path d="M4 12.5L9 17.5L20 6.5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-copy" viewBox="0 0 24 24" fill="none"><path d="M8 8H21V18L18 21H8V8Z" stroke-width="2" stroke="currentColor"/><path d="M16 8V3H3V16H8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none"><path d="M3 5H21V17L18 20H3V5Z" stroke-width="2" stroke="currentColor"/><path d="M3 5L12 12L21 5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-note" viewBox="0 0 24 24" fill="none"><path d="M5 3H19V18L16 21H5V3Z" stroke-width="2" stroke="currentColor"/><path d="M9 8H15" stroke-width="2" stroke="currentColor"/><path d="M9 12H15" stroke-width="2" stroke="currentColor"/><path d="M9 16H12" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none"><path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke-width="2" stroke="currentColor"/><path d="M16.5 12C16.5 14.4853 14.4853 16.5 12 16.5C9.51472 16.5 7.5 14.4853 7.5 12C7.5 9.51472 9.51472 7.5 12 7.5C14.4853 7.5 16.5 9.51472 16.5 12Z" stroke-width="2" stroke="currentColor"/><path d="M12 11V13" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-rocket" viewBox="0 0 24 24" fill="none"><path d="M12 15L9 12L11 8L15 4L22 2L20 9L16 13L12 15Z" stroke-width="2" stroke="currentColor"/><path d="M9 12H4L6 8H11" stroke-width="2" stroke="currentColor"/><path d="M12 15V20L16 18V13" stroke-width="2" stroke="currentColor"/><path d="M4.5 16.5L2.5 21.5L7.5 19.5L8.5 18L6 15.5L4.5 16.5Z" stroke-width="2" stroke="currentColor"/></symbol></svg>
 
 <header class="top" id="topbar"><div class="in">
-  <a class="hua" href="./" aria-label="Human Using AI, back to the profile"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w" data-ar="إنسان يستخدم الـAI">Human using AI</span><span class="by" data-ar="من خطّاب">by Khattab</span></span></a>
-  <a class="tb" href="./" aria-label="Profile"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
+  <a class="hua" href="./" aria-label="Human Using AI, back to the profile" data-ar-label="Human Using AI، ارجع للبروفايل"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a>
+  <a class="tb" href="./" aria-label="Profile" data-ar-label="البروفايل"><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg><span class="tx" data-ar="البروفايل">Profile</span></a>
   <button class="tlang" type="button" id="lang" aria-label="اقرأ بالعربي">عربي</button>
 </div></header>
 
@@ -246,24 +247,24 @@ html.xl .line span{width:max-content;max-width:none}
 <main class="main">
 
   <!-- 1. The line + who you'll talk to -->
-  <section class="box hero" aria-label="Book a call">
-    <div class="bar"><h2 data-ar="احجز مكالمة">Book a call</h2><span class="mono" data-ar="30 دقيقة · فيديو · ببلاش">30 min · video · free</span></div>
+  <section class="box hero" aria-label="Book a call" data-ar-label="احجز مكالمة">
+    <div class="bar"><h2 data-ar="احجز مكالمة">Book a call</h2><span class="mono" data-ar="30 دقيقة · فيديو · مجانًا">30 min · video · free</span></div>
     <div class="pad">
       <h1 class="line" id="line"></h1>
       <!-- line picker: only while he chooses the phrasing; delete after his pick -->
-      <p class="sub" data-ar-html="مكالمة فيديو <b>30 دقيقة ببلاش</b>. قولّي بتبني إيه، ونخرج منها بخطوة جاية واضحة: فكرة تتجرّب، شاشة تتعمل، أو بروتوتايب شغّال.">A <b>free 30‑minute video call</b>. Tell me what you're building and we'll leave with a clear next step: an idea to test, a screen to design, or a working prototype.</p>
+      <p class="sub" data-ar-html="مكالمة فيديو <b>30 دقيقة مجانًا</b>. قولّي بتبني إيه، ونخرج منها بخطوة جاية واضحة: فكرة تتجرّب، شاشة تتعمل، أو بروتوتايب شغّال.">A <b>free 30‑minute video call</b>. Tell me what you're building and we'll leave with a clear next step: an idea to test, a screen to design, or a working prototype.</p>
       <div class="me">
-        <video src="media/me.mp4?v=3" poster="media/me-poster.webp?v=3" autoplay muted loop playsinline aria-label="Ahmed Khattab"></video>
-        <div><b data-ar="خطّاب">Khattab</b><p data-ar="مصمم منتجات بيبني بالـAI. شريك مؤسس ورئيس المنتج في OHA. 15+ سنة تصميم، و6 دفعات درّستهم.">Product Designer who builds with AI. Co‑Founder &amp; Head of Product at OHA. 15+ years designing, 6 cohorts taught.</p>
+        <video src="media/me.mp4?v=3" poster="media/me-poster.webp?v=3" autoplay muted loop playsinline aria-label="Ahmed Khattab" data-ar-label="أحمد خطّاب"></video>
+        <div><b data-ar="خطّاب">Khattab</b><p data-ar="مصمم منتجات بيبني بالـAI. شريك مؤسس ورئيس المنتج في OHA. أكتر من 15 سنة تصميم، وأكتر من 5 كورسات درّستها.">Product Designer who builds with AI. Co‑Founder &amp; Head of Product at OHA. 15+ years designing, 5+ courses taught.</p>
           <div class="facts"><span class="fact"><svg class="i" aria-hidden="true"><use href="#i-map-pin"/></svg><span data-ar="بورصة، تركيا · GMT+3">Bursa, Türkiye · GMT+3</span></span><span class="fact"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg><span data-ar="عربي · إنجليزي · تركي">Arabic · English · Turkish</span></span><span class="fact"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span data-ar="بيرد خلال 24 ساعة">Replies in 24h</span></span></div></div>
       </div>
     </div>
   </section>
 
   <!-- 1. What the call is about: required, it decides the form in step 3 -->
-  <section class="box" id="kind" aria-label="What is the call about">
+  <section class="box" id="kind" aria-label="What is the call about" data-ar-label="المكالمة عن إيه">
     <div class="bar"><h2><span class="step">1</span><span data-ar="المكالمة عن إيه؟">What's the call about?</span></h2><span class="mono" data-ar="اختار واحدة">Pick one</span></div>
-    <div class="pad"><div class="types" role="radiogroup" aria-label="Call type">
+    <div class="pad"><div class="types" role="radiogroup" aria-label="Call type" data-ar-label="نوع المكالمة">
       <button class="type" type="button" role="radio" aria-checked="false" data-k="learn"><svg class="i" aria-hidden="true"><use href="#i-note"/></svg><b data-ar="عايز أتعلّم">I want to learn</b><span data-ar="طالب أو لسه بتبدأ. اسألني عن التصميم والـAI والكورس.">Student or just starting. Ask me about design, AI and the course.</span></button>
       <button class="type" type="button" role="radio" aria-checked="false" data-k="consult"><svg class="i" aria-hidden="true"><use href="#i-target"/></svg><b data-ar="استشارة لمشروع">Project consultation</b><span data-ar="عندك منتج أو فكرة. احكيلي الكونتكست الأول، وبعدين نتكلم.">You have a product or an idea. Tell me the context first, then we talk.</span></button>
       <button class="type" type="button" role="radio" aria-checked="false" data-k="hire"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg><b data-ar="عايز تشغّلني">Hire me</b><span data-ar="وظيفة أو عقد أو مشروع لفريقك.">A role, a contract or a project for your team.</span></button>
@@ -271,17 +272,17 @@ html.xl .line span{width:max-content;max-width:none}
   </section>
 
   <!-- 2. Pick a day and an open slot -->
-  <section class="box locked" id="when" aria-label="Pick a time">
+  <section class="box locked" id="when" aria-label="Pick a time" data-ar-label="اختار معاد">
     <div class="bar"><h2><span class="step">2</span><span data-ar="اختار معاد">Pick a time</span></h2><span class="mono" id="openN"></span></div>
     <div class="pad">
-      <div class="days" id="days" role="group" aria-label="Day"></div>
+      <div class="days" id="days" role="group" aria-label="Day" data-ar-label="اليوم"></div>
       <div class="tz mono"><svg class="i" aria-hidden="true"><use href="#i-globe"/></svg><span id="tzTxt"></span></div>
-      <div class="slots" id="slots" role="group" aria-label="Time"></div>
+      <div class="slots" id="slots" role="group" aria-label="Time" data-ar-label="الوقت"></div>
     </div>
   </section>
 
   <!-- 3. Your details -->
-  <section class="box locked" id="you" aria-label="Your details">
+  <section class="box locked" id="you" aria-label="Your details" data-ar-label="بياناتك">
     <div class="bar"><h2><span class="step">3</span><span data-ar="عرّفني بيك">Tell me about you</span></h2><span class="mono" data-ar="دقيقة واحدة">1 minute</span></div>
     <div class="pad">
       <div class="sum"><svg class="i" aria-hidden="true" style="width:24px;height:24px"><use href="#i-calendar"/></svg><b id="sumWhen">—</b><span class="kd" id="sumKind"></span><span class="mono" id="sumIst"></span><button class="chg" type="button" id="chg" data-ar="غيّر">Change</button></div>
@@ -319,7 +320,7 @@ html.xl .line span{width:max-content;max-width:none}
 </main>
 
 <aside class="aside">
-  <section class="box mail" aria-label="Email">
+  <section class="box mail" aria-label="Email" data-ar-label="الإيميل">
     <span class="stk" data-ar="بتحب تكتب؟">Rather write?</span>
     <div class="pad">
       <div class="addr">contact@<wbr>humanusingai.com</div>
@@ -327,7 +328,7 @@ html.xl .line span{width:max-content;max-width:none}
     </div>
   </section>
   <!-- Business consultation: replaces "Good to talk about" (his call, 2026-12-22) -->
-  <section class="box biz" aria-label="Business consultation">
+  <section class="box biz" aria-label="Business consultation" data-ar-label="استشارة للبيزنس">
     <div class="bar"><h2 data-ar="استشارة للبيزنس">Business consultation</h2></div>
     <div class="pad">
       <p class="kick" data-ar="هلاقي معاك فين الـAI بيوفّر وقت بجد.">I'll find where AI really saves time.</p>
@@ -389,7 +390,7 @@ const days=[];{const now=new Date();let d=new Date(now);d.setHours(12,0,0,0);whi
 function slotsFor(day,i){return OPEN.map((hm,k)=>({at:istDate(day.getFullYear(),day.getMonth(),day.getDate(),hm),taken:((i*3+k*5)%7)===0||((i+k)%9)===4}))}
 let DAY=0,PICK=null,KIND=null;
 const KINDS={learn:['I want to learn','عايز أتعلّم'],consult:['Project consultation','استشارة لمشروع'],hire:['Hire me','عايز تشغّلني']};
-const fmt=(d,o,tz)=>new Intl.DateTimeFormat(LANG==='ar'?'ar-EG':'en-GB',{timeZone:tz||userTZ,...o}).format(d);
+const fmt=(d,o,tz)=>new Intl.DateTimeFormat(LANG==='ar'?'ar-EG-u-nu-latn':'en-GB',{timeZone:tz||userTZ,...o}).format(d);
 function renderDays(){const el=document.getElementById('days');el.innerHTML='';
   days.forEach((d,i)=>{const free=slotsFor(d,i).filter(s=>!s.taken).length,b=document.createElement('button');b.type='button';b.className='day';b.setAttribute('aria-pressed',i===DAY);
     b.innerHTML=`<span class="dn">${fmt(d,{weekday:'short'})}</span><span class="dd">${fmt(d,{day:'numeric'})}</span><span class="dm">${fmt(d,{month:'short'})}</span><span class="df">${free} ${LANG==='ar'?'فاضي':'open'}</span>`;
@@ -424,12 +425,20 @@ document.getElementById('book').onclick=()=>{if(PICK===null||!KIND)return;const 
   need.forEach(e=>{const bad=e===f.email?!/^\S+@\S+\.\S+$/.test(e.value.trim()):!e.value.trim();e.classList.toggle('bad',bad);if(bad&&!miss)miss=e});
   if(miss){miss.focus();return}
   const name=f.name.value.trim(),mail=f.email.value.trim(),v=n=>(f[n]&&f[n].value.trim())||'—';
-  const extra=KIND==='learn'?`Level: ${optVal('level')||'—'}\nWants to learn:\n${v('learn')}`
+  const ar=LANG==='ar';
+  const extraEn=()=>KIND==='learn'?`Level: ${optVal('level')||'—'}\nWants to learn:\n${v('learn')}`
     :KIND==='consult'?`PROJECT CONTEXT\nProject: ${v('project')}\nWho it's for: ${v('audience')}\nWhat it does: ${v('what')}\nStage: ${optVal('stage')||'—'}\nLinks: ${v('links')}\n\nWhat they need from the call:\n${v('need')}`
     :`Company: ${v('company')}\nRole / project: ${v('role')}\nLink: ${v('joblink')}\n\nNote:\n${v('note')}`;
+  const lab=n=>{const b=document.querySelector(`.opts[data-name=${n}] [aria-pressed=true]`);return b?b.textContent:'—'};
+  const extraAr=()=>KIND==='learn'?`المستوى: ${lab('level')}\nعايز أتعلّم:\n${v('learn')}`
+    :KIND==='consult'?`كونتكست المشروع\nالمشروع: ${v('project')}\nلمين: ${v('audience')}\nبيعمل إيه: ${v('what')}\nوصل لفين: ${lab('stage')}\nلينكات: ${v('links')}\n\nمحتاج من المكالمة:\n${v('need')}`
+    :`الشركة: ${v('company')}\nالدور أو المشروع: ${v('role')}\nاللينك: ${v('joblink')}\n\nملاحظة:\n${v('note')}`;
+  const extra=ar?extraAr():extraEn();
   const at=slotsFor(days[DAY],DAY)[PICK].at,when=fmt(at,{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit',hour12:false})+' ('+userTZ+')';
-  const body=`Hi Khattab,\n\nI'd like to book a call: ${KINDS[KIND][0]}.\n\nWhen: ${when}\nTürkiye time: ${fmt(at,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false},IST)}\nName: ${name}\nEmail: ${mail}\n\n${extra}`;
-  location.href='mailto:contact@humanusingai.com?subject='+encodeURIComponent('Book a call · '+KINDS[KIND][0]+' · '+when)+'&body='+encodeURIComponent(body);
+  const ist=fmt(at,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false},IST);
+  const body=ar?`أهلًا خطّاب،\n\nعايز أحجز مكالمة: ${KINDS[KIND][1]}.\n\nالمعاد: ${when}\nبتوقيت تركيا: ${ist}\nالاسم: ${name}\nالإيميل: ${mail}\n\n${extra}`
+    :`Hi Khattab,\n\nI'd like to book a call: ${KINDS[KIND][0]}.\n\nWhen: ${when}\nTürkiye time: ${ist}\nName: ${name}\nEmail: ${mail}\n\n${extra}`;
+  location.href='mailto:contact@humanusingai.com?subject='+encodeURIComponent((ar?'حجز مكالمة · ':'Book a call · ')+KINDS[KIND][ar?1:0]+' · '+when)+'&body='+encodeURIComponent(body);
   document.getElementById('done').classList.add('on')};
 
 // copy the email
@@ -446,10 +455,10 @@ function applyLang(l){LANG=l;const h=document.documentElement;h.lang=l;h.dir=l==
   document.querySelectorAll('[data-ar]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.ar:e.dataset.en});
   document.querySelectorAll('[data-ar-html]').forEach(e=>{e.innerHTML=l==='ar'?e.dataset.arHtml:e.dataset.en});
   document.querySelectorAll('[data-ph-ar]').forEach(e=>{e.placeholder=l==='ar'?e.dataset.phAr:e.dataset.phEn});
+  document.querySelectorAll('[data-ar-label]').forEach(e=>{e.dataset.enLabel??=e.getAttribute('aria-label');e.setAttribute('aria-label',l==='ar'?e.dataset.arLabel:e.dataset.enLabel)});h.classList.remove('lx');
   const lb=document.getElementById('lang');lb.textContent=l==='ar'?'EN':'عربي';lb.setAttribute('aria-label',l==='ar'?'Read in English':'اقرأ بالعربي');
-  document.title=l==='ar'?'احجز مكالمة · إنسان يستخدم الـAI':'Book a call · Khattab | Human Using AI';render();showLine()}
+  document.title=l==='ar'?'احجز مكالمة · Human Using AI':'Book a call · Khattab | Human Using AI';render();showLine()}
 document.getElementById('lang').onclick=()=>{const n=LANG==='ar'?'en':'ar';applyLang(n);try{localStorage.setItem('hua-lang',n)}catch(e){}};
-const AR_ON=false; // Arabic off for now: English only
-{let l=new URLSearchParams(location.search).get('lang');if(!l)try{l=localStorage.getItem('hua-lang')}catch(e){}applyLang(AR_ON&&l==='ar'?'ar':'en')}
+applyLang(window.HUA_LANG||'en'); // picked in the head, see BOOT in tools/head.py
 </script>
 </body></html>

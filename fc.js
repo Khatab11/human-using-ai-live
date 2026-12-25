@@ -46,6 +46,7 @@ html[lang=ar] .fc{left:auto;right:24px}
 .fc-pill.away{transform:translateY(160%);opacity:0;pointer-events:none}
 .fc-pill[hidden]{display:none}
 html[lang=ar] .fc-pill{left:auto;right:24px}
+html[lang=ar] .fc-min{right:auto;left:8px}html[lang=ar] .fc-stk{left:auto;right:14px;transform:rotate(4deg)}html[lang=ar] .fc-send .fci{transform:scaleX(-1)}
 .fc .fci,.fc-pill .fci{width:16px;height:16px;flex:none}
 .fc-min{position:absolute;top:6px;right:8px;width:26px;height:26px;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center;padding:0}
 .fc-stk{position:absolute;top:-15px;left:14px;transform:rotate(-4deg);background:var(--ink);color:var(--paper);padding:6px 10px;font:700 12px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;border:2px solid var(--ink)}
@@ -63,15 +64,20 @@ html[lang=ar] .fc-pill{left:auto;right:24px}
   const s2=document.createElement('style');s2.textContent=base;document.head.appendChild(s2);
   const MAIL='contact@humanusingai.com';
   const fc=document.createElement('div');fc.className='fc';fc.id='contact';fc.setAttribute('role','complementary');fc.setAttribute('aria-label','Contact');
-  fc.innerHTML=`<button class="fc-min" type="button" aria-label="Hide">${ic('minus')}</button><span class="fc-stk">Inbox open</span>
-<span class="fc-addr">${MAIL}</span><button class="fc-copy" type="button">${ic('copy','c')}<span>Copy</span></button>
-<a class="fc-send" href="${root}book-call.html">Book a call${ic('ne')}</a>`;
-  const pill=document.createElement('button');pill.className='fc-pill';pill.type='button';pill.hidden=true;pill.innerHTML=ic('cal')+'Book a call';
+  fc.innerHTML=`<button class="fc-min" type="button" aria-label="Hide">${ic('minus')}</button><span class="fc-stk" data-w="stk"></span>
+<span class="fc-addr">${MAIL}</span><button class="fc-copy" type="button">${ic('copy','c')}<span data-w="copy"></span></button>
+<a class="fc-send" href="${root}book-call.html"><span data-w="book"></span>${ic('ne')}</a>`;
+  const pill=document.createElement('button');pill.className='fc-pill';pill.type='button';pill.hidden=true;pill.innerHTML=ic('cal')+'<span data-w="book"></span>';
   document.body.append(fc,pill);
+  // words follow the page language (html lang), also when the visitor switches it
+  const W={en:{stk:'Inbox open',copy:'Copy',ok:'Copied',book:'Book a call',hide:'Hide',card:'Contact'},ar:{stk:'مستني رسالتك',copy:'انسخ',ok:'اتنسخ',book:'احجز مكالمة',hide:'إخفاء',card:'تواصل'}};
+  const w=k=>W[document.documentElement.lang==='ar'?'ar':'en'][k];
+  const words=()=>{[fc,pill].forEach(b=>b.querySelectorAll('[data-w]').forEach(e=>e.textContent=w(e.dataset.w)));fc.setAttribute('aria-label',w('card'));fc.querySelector('.fc-min').setAttribute('aria-label',w('hide'))};
+  words();new MutationObserver(words).observe(document.documentElement,{attributeFilter:['lang']});
   const cp=fc.querySelector('.fc-copy');
   cp.onclick=async()=>{try{await navigator.clipboard.writeText(MAIL)}catch(e){const t=document.createElement('textarea');t.value=MAIL;document.body.append(t);t.select();document.execCommand('copy');t.remove()}
-    cp.querySelector('span').textContent='Copied';cp.querySelector('.c').innerHTML=I.check;cp.classList.add('ok');clearTimeout(cp._t);
-    cp._t=setTimeout(()=>{cp.querySelector('span').textContent='Copy';cp.querySelector('.c').innerHTML=I.copy;cp.classList.remove('ok')},1800)};
+    cp.querySelector('span').textContent=w('ok');cp.querySelector('.c').innerHTML=I.check;cp.classList.add('ok');clearTimeout(cp._t);
+    cp._t=setTimeout(()=>{cp.querySelector('span').textContent=w('copy');cp.querySelector('.c').innerHTML=I.copy;cp.classList.remove('ok')},1800)};
   fc.querySelector('.fc-min').onclick=()=>{fc.classList.add('hide');pill.hidden=false;enter(pill)};
   pill.onclick=()=>{fc.classList.remove('hide');pill.hidden=true;enter(fc)};
   if(matchMedia('(max-width:640px)').matches){fc.classList.add('hide');pill.hidden=false}

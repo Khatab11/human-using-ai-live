@@ -19,7 +19,7 @@
     go:'Book a consultation',no:'Not now',x:'Close'};
   var AR={h:'استشارة للبيزنس',kick:'هلاقي معاك فين الـAI بيوفّر وقت بجد.',
     lead:'بتدخّل الـAI في شركتك أو منتجك؟ نصمم المنتج حواليه ونطلع أول نسخة شغّالة.',
-    t:['مراجعة شغل الفريق: فين الـAI يفرق','استراتيجية المنتج والـUX','بروتوتايب في أيام مش شهور','تدريب فريقك على Claude'],
+    t:['مراجعة شغل الفريق: فين الـAI يفرق','استراتيجية المنتج والـUX','بروتوتايب في أيام، مش شهور','تدريب فريقك على Claude'],
     go:'احجز استشارة',no:'مش دلوقتي',x:'اقفل'};
 
   var I={check:'<path d="M4 12.5L9 17.5L20 6.5"/>',
@@ -34,7 +34,7 @@
   '.bp-bar{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;background:var(--bar);color:var(--paper);padding:12px 12px 12px 26px}'+
   'html[dir=rtl] .bp-bar{padding:12px 26px 12px 12px}'+
   '.bp-bar h2{font:700 30px/.95 var(--disp);text-transform:uppercase;margin:0;padding-top:4px}'+
-  'html[lang=ar] .bp-bar h2{font-family:Changa,var(--disp);line-height:1.2;text-transform:none}'+
+  'html[lang=ar] .bp-bar h2{font-family:var(--disp);line-height:1.2;text-transform:none}'+
   '.bp-x{flex:none;width:40px;height:40px;display:grid;place-items:center;background:var(--paper);color:var(--ink);border:2px solid var(--paper);cursor:pointer;padding:0}'+
   '.bp-x:hover{background:transparent;color:var(--paper)}'+
   '.bp-x svg,.bp li svg,.bp-go svg{width:20px;height:20px;flex:none}'+
@@ -67,7 +67,7 @@
       '<a class="bp-go" href="'+BASE+'book-call.html?type=consult">'+ic('cal')+'<span>'+L.go+'</span></a>'+
       '<button class="bp-no" type="button">'+L.no+'</button></div></div>';
     document.body.appendChild(w);
-    var sc=document.createElement('script');sc.src=BASE+'biz-strip.js?v=1';
+    var sc=document.createElement('script');sc.src=BASE+'biz-strip.js?v=2';
     sc.onload=function(){try{BizStrip.mount(w.querySelector('.bp-bar'),{media:BASE+'media/'})}catch(e){}};
     document.head.appendChild(sc);
     var last=document.activeElement;

@@ -3,6 +3,11 @@
 <script>if(top!==self){document.documentElement.style.display="none";try{top.location.replace(location.href)}catch(e){}}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الـAI في الشغل · كورس مجاني | Human Using AI</title>
 <!--HEAD-->
+<script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
+if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
+l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
+if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="كورس عملي مجاني بالعربي: 3 حلقات و33 فيديو قصير عن استخدام الذكاء الاصطناعي في شغلك اليومي صح وبأمان. من غير تسجيل.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -197,6 +202,16 @@ details.box .in2{border-top:var(--line);padding:20px 26px 24px}
 .les .qz{grid-template-columns:minmax(0,1fr) auto}
 .split .quiz{margin-top:0}
 
+/* language */
+.tlang{padding:0 14px;min-width:56px;justify-content:center}#back{margin-inline-start:auto}
+.ptop .tlang{min-width:44px}
+html[lang=ar] .en{display:none!important}
+.vnote{margin:-10px 0 16px}
+html[dir=ltr] .srcs a,html[dir=ltr] .score{text-align:left}
+html[dir=ltr] .i:has(>use[href="#i-arrow-left"]),html[dir=ltr] .i:has(>use[href="#i-arrow-right"]){transform:scaleX(-1)}   /* arrows follow the reading direction */
+html[lang=en] .hero h1,html[lang=en] .bar h2,html[lang=en] .btn,html[lang=en] .tb:not(.tlang){text-transform:uppercase}
+html[lang=en] .hero h1{line-height:.98}
+
 /* lesson, wide screens: the screen is two panes. Right = lessons and controls, left = the lesson. Each one scrolls alone. */
 .ptop,.pctl{display:none}
 @media (min-width:981px){
@@ -215,11 +230,12 @@ details.box .in2{border-top:var(--line);padding:20px 26px 24px}
   .split #pane{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;align-content:start;padding:24px 30px 60px 24px}
   .split #pane>*{width:100%;max-width:1240px;margin-inline:auto}
   .split .stage.w{width:100%;max-height:calc(100dvh - 170px)}.split .stage.v{max-height:calc(100dvh - 170px)}
-  .split .lh{padding:14px 26px 20px}.split .lh h1{margin-bottom:0}
+  .split .lh{padding:14px 26px 20px}.split .lh h1{margin-bottom:0}.split .vnote{margin:6px 0 0}
 }
 @media (min-width:981px) and (max-width:1300px){.split .ptop{padding-inline:14px;gap:8px}.split .ptop .hua .w{font-size:12px}.split .ptop .hua .by{font-size:7px}.split .ptop .btn{font-size:14px;padding:6px 9px 8px;gap:7px}}
 @media (max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}.aside{position:static}.side{max-height:none}.hero .pad{grid-template-columns:minmax(0,1fr)}.hero .tease{order:-1}}
 @media (max-width:640px){
+  #back{width:50px;padding:0;justify-content:center}#back span{display:none}.top .in{gap:10px}.top .tlang{min-width:50px;padding:0}
   body{font-size:16.5px}
   .top{padding:12px 12px 0}.hua,.tb{height:50px;box-shadow:var(--sh-sm)}.hua{gap:10px;padding:0 12px}.hua .mk{width:26px;height:26px}.hua .w{font-size:13px}.hua .by{font-size:8px}.tb{padding:0 14px}
   .wrap{padding:0 12px 40px;margin-top:22px;gap:20px}.main,.aside{gap:20px}.pad,.hero .pad{padding:20px 16px 24px}.hero .pad{gap:20px}.bar{padding:6px 16px 8px}.bar h2{font-size:20px}.hero .go{width:100%}.tease .btn.o{padding:4px 10px 6px;font-size:14px;right:8px;bottom:8px;box-shadow:none}
@@ -253,130 +269,141 @@ details.box .in2{border-top:var(--line);padding:20px 26px 24px}
 
 <header class="top" id="topbar"><div class="in">
   <a class="hua" href="./" aria-label="Human Using AI"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a>
-  <a class="tb" href="./" id="back"><span>الموقع</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+  <a class="tb" href="./" id="back"><span data-en="Site">الموقع</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+  <button class="tb tlang" type="button" data-lang></button>
 </div></header>
 
 <!-- ════ View 1: the course home ════ -->
 <div class="wrap" id="home">
-  <section class="box hero" aria-label="الكورس">
+  <section class="box hero" aria-label="الكورس" data-en-label="The course">
     <div class="pad">
       <div>
-        <div class="chips"><span class="chip">كورس مجاني</span><span class="chip">من غير تسجيل</span></div>
-        <h1>الـAI<br>في الشغل</h1>
-        <p>كورس عملي بالعربي: تستخدم أدوات الذكاء الاصطناعي في شغلك اليومي صح وبأمان، وتعرف إمتى تصدّق النتيجة وإمتى تراجعها.</p>
-        <a class="btn go" href="#e1-00-intro"><span>ابدأ الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+        <div class="chips"><span class="chip" data-en="Free course">كورس مجاني</span><span class="chip" data-en="No sign-up">من غير تسجيل</span><span class="chip en">Videos in Arabic</span></div>
+        <h1 data-en="AI<br>at Work">الـAI<br>في الشغل</h1>
+        <p data-en="A hands-on course: use AI tools in your daily work the right way and safely, and know when to trust the result and when to check it.">كورس عملي بالعربي: تستخدم أدوات الذكاء الاصطناعي في شغلك اليومي صح وبأمان، وتعرف إمتى تصدّق النتيجة وإمتى تراجعها.</p>
+        <a class="btn go" href="#e1-00-intro"><span data-en="Start the course">ابدأ الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
       </div>
-      <div class="tease"><video id="tz" src="course/teaser-w.mp4" poster="course/img/teaser.jpg" muted loop playsinline preload="metadata" aria-label="الفيديو التشويقي للكورس"><track kind="subtitles" srclang="ar" label="العربية" src="course/sub/w/teaser.vtt"></video>
-        <button class="btn o" type="button" id="tzGo"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span>شغّل بالصوت</span></button></div>
+      <div class="tease"><video id="tz" src="course/teaser-w.mp4" poster="course/img/teaser.jpg" muted loop playsinline preload="metadata" aria-label="الفيديو التشويقي للكورس" data-en-label="Course teaser"><track kind="subtitles" srclang="ar" label="العربية" src="course/sub/w/teaser.vtt"></video>
+        <button class="btn o" type="button" id="tzGo"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span data-en="Play with sound">شغّل بالصوت</span></button></div>
     </div>
   </section>
 
   <main class="main">
-    <section class="box" aria-label="المقدمة">
-      <div class="bar"><h2>المقدمة</h2><span class="sm">3 دقايق</span></div>
+    <section class="box" aria-label="المقدمة" data-en-label="Introduction">
+      <div class="bar"><h2 data-en="Introduction">المقدمة</h2><span class="sm" data-en="3 minutes">3 دقايق</span></div>
       <div class="pad introrow">
-        <a class="thumb" href="#e1-00-intro" aria-label="شغّل المقدمة"><img src="course/img/e1-00-intro.jpg" alt="" width="960" height="540"><span class="pl"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>شغّل المقدمة</span></a>
-        <div><h3>الكورس ده لأي حد بيشتغل على كمبيوتر.</h3><p>بتكتب إيميلات أو تقارير، بتحضّر عروض، أو بتنظّم بيانات؟ المقدمة بتقول لك هتتعلّم إيه، ومش هتتعلّم إيه، والكورس ماشي إزاي.</p></div>
+        <a class="thumb" href="#e1-00-intro" aria-label="شغّل المقدمة" data-en-label="Play the introduction"><img src="course/img/e1-00-intro.jpg" alt="" width="960" height="540"><span class="pl"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg><span data-en="Play the introduction">شغّل المقدمة</span></span></a>
+        <div><h3 data-en="This course is for anyone who works on a computer.">الكورس ده لأي حد بيشتغل على كمبيوتر.</h3><p data-en="Do you write emails or reports, prepare presentations, or organise data? The introduction tells you what you will learn, what you won’t, and how the course works.">بتكتب إيميلات أو تقارير، بتحضّر عروض، أو بتنظّم بيانات؟ المقدمة بتقول لك هتتعلّم إيه، ومش هتتعلّم إيه، والكورس ماشي إزاي.</p></div>
       </div>
     </section>
 
-    <section class="box" aria-label="هتتعلّم إيه">
-      <div class="bar"><h2>في آخر الكورس، هتقدر</h2></div>
+    <section class="box" aria-label="هتتعلّم إيه" data-en-label="What you will learn">
+      <div class="bar"><h2 data-en="By the end, you will be able to">في آخر الكورس، هتقدر</h2></div>
       <div class="pad" style="padding-block:12px"><ul class="can" id="can"></ul></div>
     </section>
     <div class="main" id="eps"></div>
   </main>
 
   <aside class="aside">
-    <section class="box pad prog" aria-label="تقدّمك">
+    <section class="box pad prog" aria-label="تقدّمك" data-en-label="Your progress">
       <h3 id="pgT">33 فيديو قصير</h3>
       <div><b class="n" id="pgN">0</b> <span class="sm" id="pgS"></span></div>
       <div class="pbar"><i id="pgB"></i></div>
-      <a class="btn go" href="#e1-00-intro"><span>ابدأ الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+      <a class="btn go" href="#e1-00-intro"><span data-en="Start the course">ابدأ الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
     </section>
-    <section class="box pad" aria-label="محتاج إيه">
-      <h3>محتاج إيه علشان تبدأ؟</h3>
+    <section class="box pad" aria-label="محتاج إيه" data-en-label="What you need">
+      <h3 data-en="What do you need to start?">محتاج إيه علشان تبدأ؟</h3>
       <ul class="need">
-        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>حساب مجاني على ChatGPT أو Claude أو Gemini</span></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>مهمة حقيقية من شغلك تجرّب عليها</span></li>
-        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>مش محتاج برمجة ولا خلفية تقنية</span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-en="A free account on ChatGPT, Claude or Gemini">حساب مجاني على ChatGPT أو Claude أو Gemini</span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-en="A real task from your work to try things on">مهمة حقيقية من شغلك تجرّب عليها</span></li>
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-en="No coding and no technical background">مش محتاج برمجة ولا خلفية تقنية</span></li>
       </ul>
     </section>
-    <section class="box pad" aria-label="عن خطّاب">
-      <div class="me"><img src="media/me-poster.webp?v=3" alt="خطّاب" width="72" height="72" loading="lazy"><div><b>خطّاب</b><span>مصمم منتجات بيبني بالـAI، وعامل الكورس ده.</span></div></div>
+    <section class="box pad" aria-label="عن خطّاب" data-en-label="About Khattab">
+      <div class="me"><img src="media/me-poster.webp?v=3" alt="خطّاب" width="72" height="72" loading="lazy"><div><b data-en="Khattab">خطّاب</b><span data-en="Product designer who builds with AI, and the maker of this course.">مصمم منتجات بيبني بالـAI، وعامل الكورس ده.</span></div></div>
     </section>
-    <p class="box pad note">الصوت والصور الفوتوغرافية في الكورس متولّدين بالذكاء الاصطناعي. وكل رقم بيتقال، مصدره موجود تحت الدرس.</p>
+    <p class="box pad note" data-en="The voice and the photos in the course are AI-generated. Every number you hear has its source under the lesson.">الصوت والصور الفوتوغرافية في الكورس متولّدين بالذكاء الاصطناعي. وكل رقم بيتقال، مصدره موجود تحت الدرس.</p>
   </aside>
 </div>
 
 <!-- ════ View 2: the lesson ════ -->
 <div class="wrap" id="lesson" hidden>
   <main class="main" id="pane">
-    <section class="box quiz" id="qzB" aria-label="الامتحان" hidden><div class="bar"><h2 id="qzT" tabindex="-1"></h2><span class="sm" id="qzN"></span></div><div class="qbar" id="qzP" aria-hidden="true"></div><div class="pad" id="qz"></div></section>
+    <section class="box quiz" id="qzB" aria-label="الامتحان" data-en-label="Quiz" hidden><div class="bar"><h2 id="qzT" tabindex="-1"></h2><span class="sm" id="qzN"></span></div><div class="qbar" id="qzP" aria-hidden="true"></div><div class="pad" id="qz"></div></section>
     <div id="ctlQ"></div>
-    <section class="box" aria-label="الدرس">
+    <section class="box" aria-label="الدرس" data-en-label="Lesson">
       <div class="stage" id="stage"></div>
       <div class="lh"><span class="sm" id="lEp"></span><h1 id="lT" tabindex="-1"></h1>
-        <div id="ctlM"><div class="ctl" id="ctl"><a class="btn o" id="prev"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg><span>اللي فات</span></a><a class="btn o" id="next"><span>اللي بعده</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a><button class="btn o sp" type="button" id="shape"></button></div></div>
+        <p class="sm en vnote">The video is in Arabic for now. An English version is planned.</p>
+        <div id="ctlM"><div class="ctl" id="ctl"><a class="btn o" id="prev"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg><span data-en="Previous">اللي فات</span></a><a class="btn o" id="next"><span data-en="Next">اللي بعده</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a><button class="btn o sp" type="button" id="shape"></button></div></div>
       </div>
     </section>
-    <section class="box" id="takeB" aria-label="الخلاصة"><div class="bar"><h2>الخلاصة</h2></div><div class="pad"><ul class="take" id="take"></ul></div></section>
-    <details class="box" id="trB"><summary>النص الكامل<svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><div class="in2 tr" id="tr"></div></details>
-    <section class="box exbox" id="exB" aria-label="التمرين" hidden><div class="bar"><h2>التمرين</h2></div><div class="pad" id="ex"></div></section>
+    <section class="box" id="takeB" aria-label="الخلاصة" data-en-label="Takeaway"><div class="bar"><h2 data-en="Takeaway">الخلاصة</h2></div><div class="pad"><ul class="take" id="take"></ul></div></section>
+    <details class="box" id="trB"><summary><span data-en="Full transcript (in Arabic)">النص الكامل</span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><div class="in2 tr" id="tr" lang="ar" dir="rtl"></div></details>
+    <section class="box exbox" id="exB" aria-label="التمرين" data-en-label="Exercise" hidden><div class="bar"><h2 data-en="Exercise">التمرين</h2></div><div class="pad" id="ex"></div></section>
     <details class="box" id="srB"><summary><span id="srT"></span><svg class="i" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary><div class="in2"><ul class="srcs" id="srcs"></ul></div></details>
   </main>
   <aside class="aside panel">
-    <div class="ptop"><a class="hua" href="./" aria-label="Human Using AI"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a><a class="btn o" href="#"><span>صفحة الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a></div>
-    <nav class="box side" id="side" aria-label="دروس الكورس"><div class="hd"><b>الكورس</b><span class="sm" id="sdN"></span></div><div class="pbar"><i id="sdB"></i></div><div class="list" id="list"></div></nav>
+    <div class="ptop"><a class="hua" href="./" aria-label="Human Using AI"><i class="mk" aria-hidden="true"><canvas class="tvc"></canvas></i><span class="t"><span class="w">Human using AI</span><span class="by">by Khattab</span></span></a><a class="btn o" href="#"><span data-en="Course page">صفحة الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a><button class="btn o tlang" type="button" data-lang></button></div>
+    <nav class="box side" id="side" aria-label="دروس الكورس" data-en-label="Course lessons"><div class="hd"><b data-en="The course">الكورس</b><span class="sm" id="sdN"></span></div><div class="pbar"><i id="sdB"></i></div><div class="list" id="list"></div></nav>
     <div class="pctl" id="ctlS"></div>
   </aside>
 </div>
 
-<footer class="foot"><div class="row"><span>© 2026 أحمد خطّاب</span><span>معمول بإيد إنسان، بيستخدم الـAI</span></div></footer>
+<footer class="foot"><div class="row"><span data-en="© 2026 Ahmed Khattab">© 2026 أحمد خطّاب</span><span data-en="Made by a human, using AI">معمول بإيد إنسان، بيستخدم الـAI</span></div></footer>
 
 <script src="course/data.js"></script>
 <script src="course/quiz.js"></script>
+<script src="course/en.js"></script>
 <script>
 // ── Where the lesson videos live (public repo Khatab11/hua-course-media). One line to change if they move:
 //    MEDIA + 'w/<id>.mp4' = landscape, MEDIA + 'v/<id>.mp4' = portrait (phones). ──
 const MEDIA='https://khatab11.github.io/hua-course-media/';
+
+// ── Language: Arabic is written in the page and in data.js / quiz.js, English in data-en and course/en.js. W(ar,en) picks one.
+//    The videos, subtitles and PDFs are Arabic only until the English version is made. ──
+let LANG=window.HUA_LANG||'ar';const en=()=>LANG==='en',W=(a,e)=>en()?e:a,EN=window.COURSE_EN;
+const lt=l=>W(l.t,EN.l[l.id][0]),ls=l=>W(l.s,EN.l[l.id][1]),et=e=>W(e.t,EN.e[e.n].t),ed=e=>W(e.de,EN.e[e.n].de),ex=e=>W(e.ex,EN.e[e.n].ex),qq=(z,i)=>en()?{...z.q[i],...EN.q[z.e.n][i]}:z.q[i];
+const qt=e=>W(`امتحان الحلقة ${e.n}`,`Episode ${e.n} quiz`),eh=e=>W(`الحلقة ${e.n}: `,`Episode ${e.n}: `)+et(e),NAME=()=>W('الـAI في الشغل','AI at Work');
 
 const $=q=>document.querySelector(q),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ic=n=>`<svg class="i" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const mm=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
 const EPS=window.COURSE,ALL=EPS.flatMap(e=>e.l.map(l=>Object.assign(l,{e})));
-const QZ=EPS.map(e=>({id:'quiz-'+e.n,t:`امتحان الحلقة ${e.n}`,e,q:QUIZ[e.n]})),SEQ=EPS.flatMap((e,i)=>[...e.l,QZ[i]]); // the quiz follows the last lesson of its episode
+const QZ=EPS.map(e=>({id:'quiz-'+e.n,e,q:QUIZ[e.n]})),SEQ=EPS.flatMap((e,i)=>[...e.l,QZ[i]]); // the quiz follows the last lesson of its episode
 const count=(n,one,two,few,many)=>n===1?one:n===2?two:n<=10?`${n} ${few}`:`${n} ${many}`;
-const mins=s=>count(Math.round(s/60),'دقيقة','دقيقتين','دقايق','دقيقة'),lessons=n=>count(n,'درس واحد','درسين','دروس','درس');
+const mins=s=>en()?`${Math.round(s/60)} min`:count(Math.round(s/60),'دقيقة','دقيقتين','دقايق','دقيقة'),lessons=n=>en()?`${n} lesson${n===1?'':'s'}`:count(n,'درس واحد','درسين','دروس','درس');
 
 // progress: this browser only. {d:{id:1}, p:{id:seconds}, q:{episode:best score}, last:id, shape:'w'|'v'}
-const best=n=>S.q[n]==null?'5 أسئلة':`${S.q[n]}/5`;
+const best=n=>S.q[n]==null?W('5 أسئلة','5 questions'):`${S.q[n]}/5`;
 let S={d:{},p:{},q:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem('hua-course')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('hua-course',JSON.stringify(S))}catch(e){}};
 const doneN=()=>ALL.filter(l=>S.d[l.id]).length;
 const resume=()=>{const l=ALL.find(l=>l.id===S.last);if(l&&!S.d[l.id])return l;const i=l?ALL.indexOf(l):-1;return ALL.slice(i+1).find(x=>!S.d[x.id])||ALL.find(x=>!S.d[x.id])||ALL[0]};
 
-$('#can').innerHTML=['تفهم الـAI بيشتغل إزاي، وليه بيغلط بثقة','تعرف الموديل بيشوف إيه من كلامك، وبيقوى فين وبيضعف فين','تعرف إيه اللي ينفع تحطّه فيه، وتظبط الخصوصية','تكتب طلب واضح يطلّع نتيجة صح من أول مرة','تنظّم شغلك المتكرر بالمشاريع والتعليمات والمهارات','تراجع أي ناتج، وتمسك غلطه قبل ما تسلّمه','تسلّم مهمة كاملة لوكيل ذكي بحدود وصلاحيات واضحة','تستخدم الصور والفيديو المتولّدين صح، وتقول إنهم متولّدين','تقيس: الـAI وفّر لك وقت فعلًا ولا لأ؟'].map(t=>`<li>${ic('check')}<span>${t}</span></li>`).join('');
+const CAN=['تفهم الـAI بيشتغل إزاي، وليه بيغلط بثقة','تعرف الموديل بيشوف إيه من كلامك، وبيقوى فين وبيضعف فين','تعرف إيه اللي ينفع تحطّه فيه، وتظبط الخصوصية','تكتب طلب واضح يطلّع نتيجة صح من أول مرة','تنظّم شغلك المتكرر بالمشاريع والتعليمات والمهارات','تراجع أي ناتج، وتمسك غلطه قبل ما تسلّمه','تسلّم مهمة كاملة لوكيل ذكي بحدود وصلاحيات واضحة','تستخدم الصور والفيديو المتولّدين صح، وتقول إنهم متولّدين','تقيس: الـAI وفّر لك وقت فعلًا ولا لأ؟'],CAN_EN=['Understand how AI works, and why it is wrong with confidence','Know what the model sees of your words, and where it is strong or weak','Know what is safe to put in it, and set your privacy','Write a clear request that gets the right result the first time','Organise repeated work with projects, instructions and skills','Check any result and catch its mistakes before you hand it in','Hand a whole task to an AI agent with clear limits and permissions','Use generated images and video properly, and say they are generated','Measure it: did AI really save you time or not?'];
 
 function home(){
-  $('#eps').innerHTML=EPS.map(e=>{const L=e.l.filter(l=>l.id!=='e1-00-intro');return `<section class="box ep" aria-label="الحلقة ${e.n}"><div class="bar"><h2>الحلقة ${e.n}: ${e.t}</h2><span class="sm">${lessons(L.length)} · ${mins(L.reduce((a,l)=>a+l.d,0))}</span></div><p class="de">${e.de}</p><ol class="les">${L.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}"><img src="course/img/${l.id}.jpg" alt="" loading="lazy" width="104" height="72"><span><b>${esc(l.t)}</b>${l.s.length?`<small>${esc(l.s[0])}</small>`:''}</span><span class="d">${mm(l.d)}<i class="ck">${ic('check')}</i></span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="qz ${S.q[e.n]!=null?'done':''}"><span><b>امتحان الحلقة ${e.n}</b><small>اختيارات، والنتيجة والشرح على طول</small></span><span class="d"><span dir="auto">${best(e.n)}</span><i class="ck">${ic('check')}</i></span></a></li></ol><div class="epf"><div><b>ملف الحلقة:</b> <span>الملخص والصيغ الجاهزة والتمرين</span></div><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>نزّل الـPDF</span></a></div></section>`}).join('');
+  $('#can').innerHTML=W(CAN,CAN_EN).map(t=>`<li>${ic('check')}<span>${t}</span></li>`).join('');
+  $('#eps').innerHTML=EPS.map(e=>{const L=e.l.filter(l=>l.id!=='e1-00-intro');return `<section class="box ep" aria-label="${W('الحلقة','Episode')} ${e.n}"><div class="bar"><h2>${eh(e)}</h2><span class="sm">${lessons(L.length)} · ${mins(L.reduce((a,l)=>a+l.d,0))}</span></div><p class="de">${ed(e)}</p><ol class="les">${L.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}"><img src="course/img/${l.id}.jpg" alt="" loading="lazy" width="104" height="72"><span><b>${esc(lt(l))}</b>${l.s.length?`<small>${esc(ls(l)[0])}</small>`:''}</span><span class="d">${mm(l.d)}<i class="ck">${ic('check')}</i></span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="qz ${S.q[e.n]!=null?'done':''}"><span><b>${qt(e)}</b><small>${W('اختيارات، والنتيجة والشرح على طول','Multiple choice, with the answer explained at once')}</small></span><span class="d"><span dir="auto">${best(e.n)}</span><i class="ck">${ic('check')}</i></span></a></li></ol><div class="epf"><div><b>${W('ملف الحلقة:','Episode file:')}</b> <span>${W('الملخص والصيغ الجاهزة والتمرين','the summary, ready-made prompts and the exercise, in Arabic')}</span></div><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>${W('نزّل الـPDF','Download the PDF')}</span></a></div></section>`}).join('');
   const n=doneN(),r=resume(),started=n>0||S.last;
-  $('#pgT').textContent=n===ALL.length?'خلّصت الكورس. برافو عليك.':started?'تقدّمك':'الكورس كله';
-  $('#pgN').textContent=started?`${n}/${ALL.length}`:ALL.length;$('#pgS').textContent=started?'فيديو خلص':`فيديو قصير · ${mins(ALL.reduce((a,l)=>a+l.d,0))}`;$('#pgB').style.width=100*n/ALL.length+'%';
-  document.querySelectorAll('.go').forEach(a=>{a.href='#'+(started&&n<ALL.length?r.id:ALL[0].id);a.querySelector('span').textContent=n===ALL.length?'عيده من الأول':started?'كمّل من مكانك':'ابدأ الكورس'})}
+  $('#pgT').textContent=n===ALL.length?W('خلّصت الكورس. برافو عليك.','You finished the course. Well done.'):started?W('تقدّمك','Your progress'):W('الكورس كله','The whole course');
+  $('#pgN').textContent=started?`${n}/${ALL.length}`:ALL.length;$('#pgS').textContent=started?W('فيديو خلص','videos done'):`${W('فيديو قصير','short videos')} · ${mins(ALL.reduce((a,l)=>a+l.d,0))}`;$('#pgB').style.width=100*n/ALL.length+'%';
+  document.querySelectorAll('.go').forEach(a=>{a.href='#'+(started&&n<ALL.length?r.id:ALL[0].id);a.querySelector('span').textContent=n===ALL.length?W('عيده من الأول','Start again'):started?W('كمّل من مكانك','Continue where you left off'):W('ابدأ الكورس','Start the course')})}
 
 // ── lesson ──
 let cur=null,vid=null,cues=[],timer=0;
 const phone=()=>innerWidth<=640,shape=()=>S.shape||(phone()?'v':'w');
 function count2(){const n=doneN();$('#sdN').textContent=`${n}/${ALL.length}`;$('#sdB').style.width=100*n/ALL.length+'%'}
-function side(){count2();$('#list').innerHTML=EPS.map(e=>`<details ${e===cur.e?'open':''}><summary><span>${e.n}. ${e.t}</span>${ic('chevron-down')}</summary><ol>${e.l.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}" ${l===cur?'aria-current="true"':''}><i class="ck">${ic('check')}</i><span>${esc(l.t)}</span><span class="d">${mm(l.d)}</span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="${S.q[e.n]!=null?'done':''}" ${cur.q&&cur.e===e?'aria-current="true"':''}><i class="ck">${ic('check')}</i><b>امتحان الحلقة ${e.n}</b><span class="d" dir="auto">${best(e.n)}</span></a></li></ol></details>`).join('');
+function side(){count2();$('#list').innerHTML=EPS.map(e=>`<details ${e===cur.e?'open':''}><summary><span>${e.n}. ${et(e)}</span>${ic('chevron-down')}</summary><ol>${e.l.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}" ${l===cur?'aria-current="true"':''}><i class="ck">${ic('check')}</i><span>${esc(lt(l))}</span><span class="d">${mm(l.d)}</span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="${S.q[e.n]!=null?'done':''}" ${cur.q&&cur.e===e?'aria-current="true"':''}><i class="ck">${ic('check')}</i><b>${qt(e)}</b><span class="d" dir="auto">${best(e.n)}</span></a></li></ol></details>`).join('');
   center()}
 function center(){const b=$('#list'),a=b.querySelector('[aria-current]');if(wide.matches&&a)b.scrollTop+=a.getBoundingClientRect().top-b.getBoundingClientRect().top-b.clientHeight/2}
 document.fonts.ready.then(center);
 const mark=l=>{if(!S.d[l.id]){S.d[l.id]=1;save();count2();const a=document.querySelector(`#list a[href="#${l.id}"]`);if(a)a.classList.add('done')}};
 // controls sit in the right pane on wide screens, under the video on small ones
 const wide=matchMedia('(min-width:981px)'),place=()=>$(wide.matches?'#ctlS':cur&&cur.q?'#ctlQ':'#ctlM').append($('#ctl'));wide.addEventListener('change',place);place();
+const shapeWord=()=>{$('#shape').innerHTML=`<span>${shape()==='w'?W('فيديو بالطول','Portrait video'):W('فيديو بالعرض','Landscape video')}</span>`};
 function player(play,at){clearInterval(timer);const l=cur,s=shape(),st=$('#stage');st.className='stage '+s;
   st.innerHTML=`<video controls playsinline preload="metadata" poster="course/img/${l.id}.jpg" src="${MEDIA}${s}/${l.id}.mp4"><track kind="subtitles" srclang="ar" label="العربية" src="course/sub/${s}/${l.id}.vtt"></video>`;
   const v=vid=st.querySelector('video');let last=0;
@@ -384,9 +411,9 @@ function player(play,at){clearInterval(timer);const l=cur,s=shape(),st=$('#stage
   v.addEventListener('timeupdate',()=>{if(v!==vid||!v.readyState)return;const t=v.currentTime;/* a player being closed reports 0 */if(Math.abs(t-last)>4){last=t;S.p[l.id]=Math.round(t);save()}if(v.duration&&t>v.duration*.92)mark(l);
     let k=-1;cues.forEach((c,i)=>{if(t>=c[0])k=i});document.querySelectorAll('#tr button').forEach((b,i)=>b.classList.toggle('on',i===k))});
   v.addEventListener('ended',()=>{mark(l);delete S.p[l.id];save();ended()});
-  v.addEventListener('error',()=>{st.insertAdjacentHTML('beforeend','<div class="over"><b>الفيديو ما اشتغلش.</b><button class="btn" type="button">جرّب تاني</button></div>');st.querySelector('.over button').onclick=()=>player(true)});
+  v.addEventListener('error',()=>{st.insertAdjacentHTML('beforeend','<div class="over"><b>'+W('الفيديو ما اشتغلش.','The video didn’t load.')+'</b><button class="btn" type="button">'+W('جرّب تاني','Try again')+'</button></div>');st.querySelector('.over button').onclick=()=>player(true)});
   if(play)v.play().catch(()=>{});
-  $('#shape').innerHTML=`<span>${s==='w'?'فيديو بالطول':'فيديو بالعرض'}</span>`;
+  shapeWord();
   cues=[];$('#tr').textContent='';const id=l.id;fetch(`course/sub/${s}/${l.id}.vtt`).then(r=>r.ok?r.text():'').then(t=>{if(cur.id!==id)return;
     const sec=x=>x.split(':').reduce((a,b)=>a*60+ +b,0);
     cues=t.split(/\n\s*\n/).map(b=>b.trim().split('\n')).map(b=>{const i=b.findIndex(x=>x.includes('-->'));return i<0?null:[sec(b[i].split(' --> ')[0]),b.slice(i+1).join(' ')]}).filter(Boolean);
@@ -395,8 +422,8 @@ $('#tr').onclick=e=>{const b=e.target.closest('button');if(b&&vid){vid.currentTi
 $('#shape').onclick=()=>{const t=vid&&vid.duration?vid.currentTime/vid.duration:0,p=vid&&!vid.paused;S.shape=shape()==='w'?'v':'w';save();player(p,t*cur.d)};
 function ended(){const i=ALL.indexOf(cur),n=ALL[i+1],st=$('#stage');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
   const o=document.createElement('div');o.className='over';
-  if(!n||n.e!==cur.e)o.innerHTML=`<b>${n?`خلّصت دروس الحلقة ${cur.e.n}.`:'خلّصت دروس الكورس. برافو عليك.'}</b><div class="row"><a class="btn" href="#quiz-${cur.e.n}"><span>ابدأ الامتحان</span>${ic('arrow-left')}</a><a class="btn o" href="#exB" data-ex>${n?'شوف التمرين':'شوف خطة الـ90 يوم'}</a></div>`;
-  else{let k=5;o.innerHTML=`<span class="sm">الدرس الجاي بعد <span id="cd">5</span></span><b>${esc(n.t)}</b><div class="row"><a class="btn" href="#${n.id}"><span>شغّله دلوقتي</span>${ic('arrow-left')}</a><button class="btn o" type="button">استنى</button></div>`;
+  if(!n||n.e!==cur.e)o.innerHTML=`<b>${n?W(`خلّصت دروس الحلقة ${cur.e.n}.`,`You finished the lessons of episode ${cur.e.n}.`):W('خلّصت دروس الكورس. برافو عليك.','You finished every lesson. Well done.')}</b><div class="row"><a class="btn" href="#quiz-${cur.e.n}"><span>${W('ابدأ الامتحان','Start the quiz')}</span>${ic('arrow-left')}</a><a class="btn o" href="#exB" data-ex>${n?W('شوف التمرين','See the exercise'):W('شوف خطة الـ90 يوم','See the 90-day plan')}</a></div>`;
+  else{let k=5;o.innerHTML=`<span class="sm">${W('الدرس الجاي بعد','Next lesson in')} <span id="cd">5</span></span><b>${esc(lt(n))}</b><div class="row"><a class="btn" href="#${n.id}"><span>${W('شغّله دلوقتي','Play it now')}</span>${ic('arrow-left')}</a><button class="btn o" type="button">${W('استنى','Wait')}</button></div>`;
     timer=setInterval(()=>{if(--k<=0){clearInterval(timer);location.hash=n.id}else{const c=$('#cd');c?c.textContent=k:clearInterval(timer)}},1000);
     o.querySelector('button').onclick=()=>{clearInterval(timer);o.remove()}}
   st.append(o);const x=o.querySelector('[data-ex]');if(x)x.onclick=e=>{e.preventDefault();o.remove();$('#exB').scrollIntoView({behavior:still?'auto':'smooth'})}}
@@ -405,38 +432,50 @@ function around(l){const i=SEQ.indexOf(l);for(const [q,x] of [['#prev',SEQ[i-1]]
   const z=!!l.q;for(const c of $('#pane').children)if(c.id==='qzB')c.hidden=!z;else if(c.id!=='ctlQ')c.hidden=z;$('#shape').hidden=z;place()}
 // ── quiz: one question at a time, the answer is explained at once, only the best score is kept ──
 let run=null;
-function quiz(z){cur=z;closeVid();around(z);side();document.title=`${z.t} · الـAI في الشغل`;$('#qzT').textContent=z.t;run={i:0,r:[]};ask()}
+function quiz(z){cur=z;closeVid();around(z);side();document.title=`${qt(z.e)} · ${NAME()}`;$('#qzT').textContent=qt(z.e);run={i:0,r:[]};ask()}
 function qbar(){$('#qzP').innerHTML=cur.q.map((_,k)=>`<i class="${run.r[k]==null?(k===run.i?'now':''):run.r[k]===cur.q[k].a?'ok':'no'}"></i>`).join('')}
-function ask(focus){const Q=cur.q[run.i];$('#qzN').textContent=`سؤال ${run.i+1} من ${cur.q.length}`;qbar();
+function ask(focus){const Q=qq(cur,run.i);$('#qzN').textContent=W(`سؤال ${run.i+1} من ${cur.q.length}`,`Question ${run.i+1} of ${cur.q.length}`);qbar();
   $('#qz').innerHTML=`<h3 tabindex="-1" id="qzQ">${esc(Q.q)}</h3><div class="opts">${Q.o.map((o,k)=>`<button class="opt" type="button" data-k="${k}"><span>${esc(o)}</span><span class="m"></span></button>`).join('')}</div><div id="qzW" aria-live="polite"></div>`;if(focus){$('#pane').scrollTop=0;if(!wide.matches)scrollTo(0,0);$('#qzQ').focus({preventScroll:true})}}
 $('#qz').onclick=e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.k!=null){const Q=cur.q[run.i],k=+b.dataset.k,ok=k===Q.a,last=run.i===cur.q.length-1;run.r[run.i]=k;qbar();
-    document.querySelectorAll('#qz .opt').forEach((x,j)=>{x.disabled=true;if(j===Q.a||j===k){x.classList.add(j===Q.a?'ok':'no');x.querySelector('.m').innerHTML=(j===Q.a?'الإجابة الصح':'إجابتك')+ic(j===Q.a?'check':'x')}});
-    $('#qzW').innerHTML=`<div class="why"><b>${ok?'صح.':'مش دي.'}</b><p>${esc(Q.w)}</p></div><div class="qrow"><button class="btn" type="button" id="qzGo"><span>${last?'شوف نتيجتك':'السؤال اللي بعده'}</span>${ic('arrow-left')}</button></div>`;
+  if(b.dataset.k!=null){const Q=qq(cur,run.i),k=+b.dataset.k,ok=k===Q.a,last=run.i===cur.q.length-1;run.r[run.i]=k;qbar();
+    document.querySelectorAll('#qz .opt').forEach((x,j)=>{x.disabled=true;if(j===Q.a||j===k){x.classList.add(j===Q.a?'ok':'no');x.querySelector('.m').innerHTML=(j===Q.a?W('الإجابة الصح','Right answer'):W('إجابتك','Your answer'))+ic(j===Q.a?'check':'x')}});
+    $('#qzW').innerHTML=`<div class="why"><b>${ok?W('صح.','Right.'):W('مش دي.','Not this one.')}</b><p>${esc(Q.w)}</p></div><div class="qrow"><button class="btn" type="button" id="qzGo"><span>${last?W('شوف نتيجتك','See your score'):W('السؤال اللي بعده','Next question')}</span>${ic('arrow-left')}</button></div>`;
     $('#qzGo').focus({preventScroll:true});$('#qzGo').scrollIntoView({behavior:still?'auto':'smooth',block:'nearest'})}
   else if(b.id==='qzGo'){if(++run.i<cur.q.length)ask(true);else result()}
   else if(b.id==='qzRe'){run={i:0,r:[]};ask(true)}};
-function result(){const z=cur,n=z.q.filter((Q,k)=>run.r[k]===Q.a).length,e=EPS[EPS.indexOf(z.e)+1];S.q[z.e.n]=Math.max(S.q[z.e.n]??0,n);save();side();qbar();$('#qzN').textContent='النتيجة';
-  $('#qz').innerHTML=`<div class="score" dir="ltr">${n}/5</div><h3 tabindex="-1" id="qzQ">${n===5?'كلها صح. برافو عليك.':n>=3?'كويس. راجع اللي فاتك من الدروس دي.':'ارجع للدروس دي، وبعدها جرّب تاني.'}</h3><ul class="res">${z.q.map((Q,k)=>{const ok=run.r[k]===Q.a;return `<li class="${ok?'ok':'no'}">${ic(ok?'check':'x')}<span>${esc(Q.q)}</span>${ok?'':`<a href="#${Q.l}">ارجع للدرس</a>`}</li>`}).join('')}</ul><div class="qrow">${e?`<a class="btn" href="#${e.l[0].id}"><span>ابدأ الحلقة ${e.n}</span>${ic('arrow-left')}</a>`:`<a class="btn" href="#"><span>صفحة الكورس</span>${ic('arrow-left')}</a>`}<button class="btn o" type="button" id="qzRe">عيد الامتحان</button></div>`;
+function result(){const z=cur,n=z.q.filter((Q,k)=>run.r[k]===Q.a).length,e=EPS[EPS.indexOf(z.e)+1];S.q[z.e.n]=Math.max(S.q[z.e.n]??0,n);save();side();qbar();$('#qzN').textContent=W('النتيجة','Score');
+  $('#qz').innerHTML=`<div class="score" dir="ltr">${n}/5</div><h3 tabindex="-1" id="qzQ">${n===5?W('كلها صح. برافو عليك.','All right. Well done.'):n>=3?W('كويس. راجع اللي فاتك من الدروس دي.','Good. Go over what you missed in these lessons.'):W('ارجع للدروس دي، وبعدها جرّب تاني.','Go back to these lessons, then try again.')}</h3><ul class="res">${z.q.map((Q,k)=>{const ok=run.r[k]===Q.a;return `<li class="${ok?'ok':'no'}">${ic(ok?'check':'x')}<span>${esc(qq(z,k).q)}</span>${ok?'':`<a href="#${Q.l}">${W('ارجع للدرس','Back to the lesson')}</a>`}</li>`}).join('')}</ul><div class="qrow">${e?`<a class="btn" href="#${e.l[0].id}"><span>${W('ابدأ الحلقة','Start episode')} ${e.n}</span>${ic('arrow-left')}</a>`:`<a class="btn" href="#"><span>${W('صفحة الكورس','Course page')}</span>${ic('arrow-left')}</a>`}<button class="btn o" type="button" id="qzRe">${W('عيد الامتحان','Take the quiz again')}</button></div>`;
   $('#pane').scrollTop=0;if(!wide.matches)scrollTo(0,0);$('#qzQ').focus({preventScroll:true})}
-function show(l,play){cur=l;S.last=l.id;save();const k=l.e.l.indexOf(l);around(l);
-  $('#lEp').textContent=`الحلقة ${l.e.n}: ${l.e.t}`;$('#lT').textContent=l.t;document.title=`${l.t} · الـAI في الشغل`;
-  $('#takeB').hidden=!l.s.length;$('#take').innerHTML=l.s.map(s=>`<li>${esc(s)}</li>`).join('');
-  $('#srB').hidden=!l.src.length;$('#srB').open=$('#trB').open=false;$('#srT').textContent=`المصادر (${l.src.length})`;$('#srcs').innerHTML=l.src.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
-  const end=k===l.e.l.length-1,e=l.e;$('#exB').hidden=!end;if(end)$('#ex').innerHTML=`<h3>${esc(e.ex[0])}</h3><ol class="exl">${e.ex[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ol><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>نزّل ملف الحلقة PDF</span></a>`;
-  side();player(play)}
+function show(l,play){cur=l;S.last=l.id;save();around(l);words();side();player(play)}
+// everything on the lesson screen except the player, so switching the language does not restart the video
+function words(){const l=cur,k=l.e.l.indexOf(l);
+  $('#lEp').textContent=eh(l.e);$('#lT').textContent=lt(l);document.title=`${lt(l)} · ${NAME()}`;
+  $('#takeB').hidden=!l.s.length;$('#take').innerHTML=ls(l).map(s=>`<li>${esc(s)}</li>`).join('');
+  $('#srB').hidden=!l.src.length;$('#srB').open=$('#trB').open=false;$('#srT').textContent=`${W('المصادر','Sources')} (${l.src.length})`;$('#srcs').innerHTML=l.src.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
+  const end=k===l.e.l.length-1,e=l.e;$('#exB').hidden=!end;if(end)$('#ex').innerHTML=`<h3>${esc(ex(e)[0])}</h3><ol class="exl">${ex(e)[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ol><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>${W('نزّل ملف الحلقة PDF','Download the episode PDF (Arabic)')}</span></a>`}
 
 let first=true;
+const backWord=()=>{const b=$('#back'),t=$('#lesson').hidden?W('الموقع','Site'):W('صفحة الكورس','Course page');b.querySelector('span').textContent=t;b.setAttribute('aria-label',t)};
 function route(){clearInterval(timer);const l=SEQ.find(l=>'#'+l.id===location.hash);
-  document.documentElement.classList.toggle('split',!!l);$('#home').hidden=!!l;$('#lesson').hidden=!l;const b=$('#back');b.href=l?'#':'./';b.querySelector('span').textContent=l?'صفحة الكورس':'الموقع';
+  document.documentElement.classList.toggle('split',!!l);$('#home').hidden=!!l;$('#lesson').hidden=!l;const b=$('#back');b.href=l?'#':'./';backWord();
   if(l){$('#tz').pause();l.q?quiz(l):show(l,!first);scrollTo(0,0);$('#pane').scrollTop=0;if(!first)$(l.q?'#qzT':'#lT').focus({preventScroll:true})}
-  else{closeVid();document.title=TITLE;home();if(!first)scrollTo(0,0);if(!still&&$('#tz').muted)$('#tz').play().catch(()=>{})}
+  else{closeVid();document.title=TITLE();home();if(!first)scrollTo(0,0);if(!still&&$('#tz').muted)$('#tz').play().catch(()=>{})}
   $('#topbar').classList.remove('up');first=false}
-const TITLE=document.title;addEventListener('hashchange',route);route();
+const TITLE_AR=document.title,TITLE=()=>W(TITLE_AR,'AI at Work · Free course | Human Using AI');
+document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.ar=e.innerHTML});document.querySelectorAll('[data-en-label]').forEach(e=>{e.dataset.arLabel=e.getAttribute('aria-label')});
+function applyLang(l){LANG=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-en]').forEach(e=>{e.innerHTML=en()?e.dataset.en:e.dataset.ar});
+  document.querySelectorAll('[data-en-label]').forEach(e=>{e.setAttribute('aria-label',en()?e.dataset.enLabel:e.dataset.arLabel)});
+  document.querySelectorAll('[data-lang]').forEach(b=>{b.textContent=en()?'عربي':'EN';b.lang=en()?'ar':'en';b.setAttribute('aria-label',en()?'اقرأ بالعربي':'Read in English')});h.classList.remove('lx')}
+applyLang(LANG);
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{applyLang(en()?'ar':'en');backWord();try{localStorage.setItem('hua-lang',LANG)}catch(e){}
+  if(!$('#lesson').hidden){if(cur.q){const r=run;quiz(cur);if(r.r.length>=cur.q.length&&r.i>=cur.q.length){run=r;result()}else{run={i:Math.min(r.r.length,cur.q.length-1),r:r.r.slice(0,cur.q.length-1)};ask()}}else{words();shapeWord();side();const o=$('#stage .over');if(o&&vid&&vid.ended){clearInterval(timer);o.remove();ended()}}}
+  else{document.title=TITLE();home()}});
+addEventListener('hashchange',route);route();
 
 // teaser: plays silently, one press restarts it with sound
 $('#tzGo').onclick=()=>{const v=$('#tz');v.muted=false;v.loop=false;v.controls=true;v.currentTime=0;v.play();$('#tzGo').hidden=true};
-$('#tz').addEventListener('ended',()=>{const v=$('#tz');v.controls=false;$('#tzGo').hidden=false;$('#tzGo span').textContent='شغّله تاني'});
+$('#tz').addEventListener('ended',()=>{const v=$('#tz');v.controls=false;$('#tzGo').hidden=false;$('#tzGo span').textContent=W('شغّله تاني','Play again')});
 
 // background static + logo square (same as the other pages), nav hides on scroll down
 (()=>{const tv=document.createElement('canvas');tv.id='tv';document.body.prepend(tv);const x=tv.getContext('2d');let img,b;
