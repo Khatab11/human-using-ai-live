@@ -1,0 +1,437 @@
+{
+ "stops": {
+  "u_qibla": {
+   "n": "A night without a qiblah",
+   "t": "On a journey · place unknown",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_abaa": {
+   "n": "Boasting about fathers",
+   "t": "The Hajj season",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_aws": {
+   "n": "War almost returned",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_isha": {
+   "n": "A delayed prayer",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_layl": {
+   "n": "A night of weeping",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_najashi": {
+   "n": "A prayer for the Negus",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_nisa": {
+   "n": "A question about women's migration",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_zubayr": {
+   "n": "A dispute over water",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_hubb": {
+   "n": "Fear of parting",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_hirasa": {
+   "n": "The guards left",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_salman": {
+   "n": "Salman asks about his companions",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_ashr": {
+   "n": "One day for ten",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_abbas": {
+   "n": "The ransom of Al-Abbas",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_irth": {
+   "n": "Inheritance between brothers",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_jadd": {
+   "n": "The excuse of Al-Jadd ibn Qays",
+   "t": "Before Tabuk",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_khawd": {
+   "n": "Joking in the wrong place",
+   "t": "Tabuk",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_julas": {
+   "n": "Umayr tells the truth",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_bakka": {
+   "n": "Al-Irbad ibn Sariyah",
+   "t": "Before Tabuk",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_sawari": {
+   "n": "Men at the pillars of the mosque",
+   "t": "After Tabuk",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_dirar": {
+   "n": "A mosque not built for Allah",
+   "t": "After Tabuk · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_jabr": {
+   "n": "A false accusation",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_husna": {
+   "n": "The argument of Ibn az-Ziba'ra",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_udhin": {
+   "n": "The first verse about fighting",
+   "t": "The time of the Hijrah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_juu": {
+   "n": "Abu Sufyan asks for mercy",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_silah": {
+   "n": "When will we sleep in safety?",
+   "t": "The start of the Hijrah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_mafatih": {
+   "n": "The keys of the houses",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_jumla": {
+   "n": "Why did it not come down all at once?",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_ashara": {
+   "n": "Rifa'ah and his companions",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_umm": {
+   "n": "The mother of Sa'd",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_zayd": {
+   "n": "Zayd returns to his father's name",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_athar": {
+   "n": "Footsteps recorded",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_qurba": {
+   "n": "Kinship among Quraysh",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_salam": {
+   "n": "A witness from the Children of Israel",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_sulh": {
+   "n": "A quarrel that ended in peace",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_alqab": {
+   "n": "Names that upset people",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_dhikra": {
+   "n": "And their hearts were at ease",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_matar": {
+   "n": "A rainy morning",
+   "t": "Time and place not known",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_najwa": {
+   "n": "Charity before the question",
+   "t": "Madinah",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "u_asma": {
+   "n": "A mother visits her daughter",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  }
+ },
+ "b": {
+  "u_qibla-1": {
+   "n": "It is narrated that the companions were out on a dark night and did not know the direction of the qiblah. Each man prayed in a direction. In the morning they told the Prophet ﷺ.",
+   "say": "It is narrated that the companions were out on a dark night and did not know the direction of the qiblah. Each man prayed in a direction. In the morning they told the Prophet, peace and blessings be upon him."
+  },
+  "u_abaa-1": {
+   "n": "Before Islam, people used to stand during the Hajj season and boast about what their fathers had done.",
+   "say": "Before Islam, people used to stand during the Hajj season and boast about what their fathers had done."
+  },
+  "u_aws-1": {
+   "n": "Al-Aws and Al-Khazraj were talking, then they grew angry and took up their weapons. The Quran came down reminding them of their brotherhood.",
+   "say": "Al-Aws and Al-Khazraj were talking, then they grew angry and took up their weapons. The Quran came down reminding them of their brotherhood."
+  },
+  "u_isha-1": {
+   "n": "It is narrated that the Prophet ﷺ delayed the night prayer one night. Then he came out and found the people waiting for the prayer.",
+   "say": "It is narrated that the Prophet, peace and blessings be upon him, delayed the night prayer one night. Then he came out and found the people waiting for the prayer."
+  },
+  "u_layl-1": {
+   "n": "It is narrated from Aishah that the Prophet ﷺ stood one night praying and weeping. Bilal came to tell him of the prayer, and asked him why he was weeping. He mentioned a verse that had come down that night.",
+   "say": "It is narrated from Aishah that the Prophet, peace and blessings be upon him, stood one night praying and weeping. Bilal came to tell him of the prayer, and asked him why he was weeping. He mentioned a verse that had come down that night."
+  },
+  "u_najashi-1": {
+   "n": "News came of the death of the Negus, king of Abyssinia. The Prophet ﷺ asked his companions to pray for him, and some of them were surprised.",
+   "say": "News came of the death of the Negus, king of Abyssinia. The Prophet, peace and blessings be upon him, asked his companions to pray for him, and some of them were surprised."
+  },
+  "u_nisa-1": {
+   "n": "Umm Salamah said to the Prophet ﷺ that she did not hear women mentioned in the migration. Then the answer came down.",
+   "say": "Umm Salamah said to the Prophet, peace and blessings be upon him, that she did not hear women mentioned in the migration. Then the answer came down."
+  },
+  "u_zubayr-1": {
+   "n": "Az-Zubayr and a man of the Ansar disagreed over water for their palms. The Prophet ﷺ judged between them, and the man was angry. Az-Zubayr said that he thought the verse came down about that.",
+   "say": "Az-Zubayr and a man of the Ansar disagreed over water for their palms. The Prophet, peace and blessings be upon him, judged between them, and the man was angry. Az-Zubayr said that he thought the verse came down about that."
+  },
+  "u_hubb-1": {
+   "n": "It is narrated that a man told the Prophet ﷺ that he loved him more than himself and his family, and feared that he would not see him in Paradise.",
+   "say": "It is narrated that a man told the Prophet, peace and blessings be upon him, that he loved him more than himself and his family, and feared that he would not see him in Paradise."
+  },
+  "u_hirasa-1": {
+   "n": "It is narrated that the Prophet ﷺ had guards. When this verse came down, he asked them to leave.",
+   "say": "It is narrated that the Prophet, peace and blessings be upon him, had guards. When this verse came down, he asked them to leave."
+  },
+  "u_salman-1": {
+   "n": "Salman al-Farisi asked about the Christians, then got up in sorrow. When the verses came down, the Prophet ﷺ told him that they were about his companions.",
+   "say": "Salman al-Farisi asked about the Christians, then got up in sorrow. When the verses came down, the Prophet, peace and blessings be upon him, told him that they were about his companions."
+  },
+  "u_ashr-1": {
+   "n": "The Prophet ﷺ said that fasting three days of every month is like fasting all the time. The Quran came down confirming that.",
+   "say": "The Prophet, peace and blessings be upon him, said that fasting three days of every month is like fasting all the time. The Quran came down confirming that."
+  },
+  "u_abbas-1": {
+   "n": "It is narrated that Al-Abbas was captured on the day of Badr and paid a large ransom in gold. Later he said that Allah had given him more than he paid.",
+   "say": "It is narrated that Al-Abbas was captured on the day of Badr and paid a large ransom in gold. Later he said that Allah had given him more than he paid."
+  },
+  "u_irth-1": {
+   "n": "It is narrated that after the Prophet ﷺ made the Muhajirun and the Ansar brothers, they thought they would inherit from one another. Then inheritance went back to relatives.",
+   "say": "It is narrated that after the Prophet, peace and blessings be upon him, made the Muhajirun and the Ansar brothers, they thought they would inherit from one another. Then inheritance went back to relatives."
+  },
+  "u_jadd-1": {
+   "n": "The Prophet ﷺ called on Al-Jadd ibn Qays to go out to fight the Romans. He excused himself, saying that he feared being tempted by their women.",
+   "say": "The Prophet, peace and blessings be upon him, called on Al-Jadd ibn Qays to go out to fight the Romans. He excused himself, saying that he feared being tempted by their women."
+  },
+  "u_khawd-1": {
+   "n": "It is narrated that a man mocked the reciters of the Quran on the expedition of Tabuk. When his words reached the Prophet ﷺ, he made the excuse that they had only been playing.",
+   "say": "It is narrated that a man mocked the reciters of the Quran on the expedition of Tabuk. When his words reached the Prophet, peace and blessings be upon him, he made the excuse that they had only been playing."
+  },
+  "u_julas-1": {
+   "n": "It is narrated that Al-Julas said something bad about the Prophet ﷺ, and Umayr ibn Sa'd, who loved Al-Julas, heard him. Umayr reported what he had heard, and Al-Julas swore that he had not said it.",
+   "say": "It is narrated that Al-Julas said something bad about the Prophet, peace and blessings be upon him, and Umayr ibn Sa'd, who loved Al-Julas, heard him. Umayr reported what he had heard, and Al-Julas swore that he had not said it."
+  },
+  "u_bakka-1": {
+   "n": "Al-Irbad ibn Sariyah was one of those about whom this verse came down. They came so that the Prophet ﷺ would give them mounts for the expedition.",
+   "say": "Al-Irbad ibn Sariyah was one of those about whom this verse came down. They came so that the Prophet, peace and blessings be upon him, would give them mounts for the expedition."
+  },
+  "u_sawari-1": {
+   "n": "It is narrated that some men stayed behind from Tabuk and regretted it. Seven of them tied themselves to the pillars of the mosque. Then the verse came down, and the Prophet ﷺ released them.",
+   "say": "It is narrated that some men stayed behind from Tabuk and regretted it. Seven of them tied themselves to the pillars of the mosque. Then the verse came down, and the Prophet, peace and blessings be upon him, released them."
+  },
+  "u_dirar-1": {
+   "n": "It is narrated that some people built a mosque and asked the Prophet ﷺ to pray in it. They were waiting for a man who would bring an army from the Romans. The Quran came down exposing them.",
+   "say": "It is narrated that some people built a mosque and asked the Prophet, peace and blessings be upon him, to pray in it. They were waiting for a man who would bring an army from the Romans. The Quran came down exposing them."
+  },
+  "u_jabr-1": {
+   "n": "In Makkah there were two young Christian men who used to read a book of theirs, and the Prophet ﷺ would sometimes stop by them. The polytheists said that he was learning from them.",
+   "say": "In Makkah there were two young Christian men who used to read a book of theirs, and the Prophet, peace and blessings be upon him, would sometimes stop by them. The polytheists said that he was learning from them."
+  },
+  "u_husna-1": {
+   "n": "Ibn az-Ziba'ra argued with the Prophet ﷺ: If everything worshipped besides Allah is in the Fire, then what about Jesus, Ezra, and the angels?",
+   "say": "Ibn az-Ziba'ra argued with the Prophet, peace and blessings be upon him: If everything worshipped besides Allah is in the Fire, then what about Jesus, Ezra, and the angels?"
+  },
+  "u_udhin-1": {
+   "n": "When the Prophet ﷺ was driven out of Makkah, Abu Bakr was saddened. When this verse came down, he knew that there would be fighting. Ibn Abbas said that it was the first verse to come down about fighting.",
+   "say": "When the Prophet, peace and blessings be upon him, was driven out of Makkah, Abu Bakr was saddened. When this verse came down, he knew that there would be fighting. Ibn Abbas said that it was the first verse to come down about fighting."
+  },
+  "u_juu-1": {
+   "n": "Severe hunger struck Quraysh. Abu Sufyan came to the Prophet ﷺ, appealing to him by Allah and by the kinship between them.",
+   "say": "Severe hunger struck Quraysh. Abu Sufyan came to the Prophet, peace and blessings be upon him, appealing to him by Allah and by the kinship between them."
+  },
+  "u_silah-1": {
+   "n": "It is narrated that at the start of the Hijrah, the Muslims used to sleep and wake with their weapons beside them. They wished they could spend a night in safety.",
+   "say": "It is narrated that at the start of the Hijrah, the Muslims used to sleep and wake with their weapons beside them. They wished they could spend a night in safety."
+  },
+  "u_mafatih-1": {
+   "n": "When the Muslims went out on an expedition, they left the keys of their houses with those who stayed, and gave them permission to eat. But they felt uneasy about eating.",
+   "say": "When the Muslims went out on an expedition, they left the keys of their houses with those who stayed, and gave them permission to eat. But they felt uneasy about eating."
+  },
+  "u_jumla-1": {
+   "n": "It is narrated that the polytheists asked: Why does the Quran not come down all at once? It comes down a verse, or two verses, or a surah.",
+   "say": "It is narrated that the polytheists asked: Why does the Quran not come down all at once? It comes down a verse, or two verses, or a surah."
+  },
+  "u_ashara-1": {
+   "n": "Rifa'ah al-Qurazi said that this verse came down about ten people, and he was one of them.",
+   "say": "Rifa'ah al-Qurazi said that this verse came down about ten people, and he was one of them."
+  },
+  "u_umm-1": {
+   "n": "The mother of Sa'd ibn Abi Waqqas swore that she would not speak to him, eat, or drink until he left his religion. She stayed that way for three days.",
+   "say": "The mother of Sa'd ibn Abi Waqqas swore that she would not speak to him, eat, or drink until he left his religion. She stayed that way for three days."
+  },
+  "u_zayd-1": {
+   "n": "They used to call Zayd ibn Harithah: Zayd, son of Muhammad, until this verse came down.",
+   "say": "They used to call Zayd ibn Harithah: Zayd, son of Muhammad, until this verse came down."
+  },
+  "u_athar-1": {
+   "n": "Banu Salimah lived far away and wanted to move close to the mosque. The Prophet ﷺ told them that their footsteps were being recorded, so they stayed where they were.",
+   "say": "Banu Salimah lived far away and wanted to move close to the mosque. The Prophet, peace and blessings be upon him, told them that their footsteps were being recorded, so they stayed where they were."
+  },
+  "u_qurba-1": {
+   "n": "Ibn Abbas said that the Prophet ﷺ had kinship in every branch of Quraysh. He asked them to honour this kinship.",
+   "say": "Ibn Abbas said that the Prophet, peace and blessings be upon him, had kinship in every branch of Quraysh. He asked them to honour this kinship."
+  },
+  "u_salam-1": {
+   "n": "Sa'd ibn Abi Waqqas said that this verse came down about Abdullah ibn Salam.",
+   "say": "Sa'd ibn Abi Waqqas said that this verse came down about Abdullah ibn Salam."
+  },
+  "u_sulh-1": {
+   "n": "The Prophet ﷺ went to Abdullah ibn Ubayy, who said something bad. Some people grew angry for one side and some for the other, until they came to blows.",
+   "say": "The Prophet, peace and blessings be upon him, went to Abdullah ibn Ubayy, who said something bad. Some people grew angry for one side and some for the other, until they came to blows."
+  },
+  "u_alqab-1": {
+   "n": "A man in Madinah would have two or three names, and some would get angry if they were called by one of them.",
+   "say": "A man in Madinah would have two or three names, and some would get angry if they were called by one of them."
+  },
+  "u_dhikra-1": {
+   "n": "Ali said that a verse came down and the companions were greatly afraid. Then the verse after it came down, and they were reassured.",
+   "say": "Ali said that a verse came down and the companions were greatly afraid. Then the verse after it came down, and they were reassured."
+  },
+  "u_matar-1": {
+   "n": "Rain fell. Some people said: This is the mercy of Allah. And others said that it was because of a certain star.",
+   "say": "Rain fell. Some people said: This is the mercy of Allah. And others said that it was because of a certain star."
+  },
+  "u_najwa-1": {
+   "n": "It is narrated that the Muslims asked so many questions that it was hard on the Prophet ﷺ. They were commanded to give charity before asking. Then it was lightened for them.",
+   "say": "It is narrated that the Muslims asked so many questions that it was hard on the Prophet, peace and blessings be upon him. They were commanded to give charity before asking. Then it was lightened for them."
+  },
+  "u_asma-1": {
+   "n": "The mother of Asma bint Abi Bakr came to visit her, and she was not a Muslim. Asma asked the Prophet ﷺ: Should she keep ties with her? He gave her permission.",
+   "say": "The mother of Asma bint Abi Bakr came to visit her, and she was not a Muslim. Asma asked the Prophet, peace and blessings be upon him: Should she keep ties with her? He gave her permission."
+  }
+ },
+ "finds": {},
+ "n": "More stories"
+}

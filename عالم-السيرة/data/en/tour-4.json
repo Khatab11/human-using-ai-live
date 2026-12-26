@@ -1,0 +1,408 @@
+{
+ "stops": {
+  "najm": {
+   "n": "Surah An-Najm",
+   "t": "Makkan period",
+   "h": [
+    "The opening of Surah An-Najm"
+   ]
+  },
+  "dhahab": {
+   "n": "If As-Safa turned to gold",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "maytah": {
+   "n": "That over which Allah's name was mentioned",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "isa": {
+   "n": "An argument about Jesus",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "habasha": {
+   "n": "A land where no one is wronged",
+   "t": "After the fifth year of the mission, as is widely held",
+   "h": []
+  },
+  "jiwar": {
+   "n": "The best of neighbours",
+   "t": "After the fifth year of the mission, as is widely held",
+   "h": []
+  },
+  "jafar": {
+   "n": "Ja'far speaks",
+   "t": "After the fifth year of the mission, as is widely held",
+   "h": [
+    "The opening of Surah Maryam"
+   ]
+  },
+  "suyum": {
+   "n": "Go, for you are safe",
+   "t": "The next day",
+   "h": []
+  },
+  "izz": {
+   "n": "A prayer to strengthen Islam",
+   "t": "Before Umar accepted Islam",
+   "h": []
+  },
+  "umar": {
+   "n": "Umar accepts Islam",
+   "t": "The sixth or seventh year of the mission",
+   "h": []
+  },
+  "qadar": {
+   "n": "All things by decree",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "yukadhib": {
+   "n": "We do not call you a liar",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "dughunna": {
+   "n": "Abu Bakr leaves, then returns",
+   "t": "The days of hardship in Makkah",
+   "h": []
+  },
+  "taqnatu": {
+   "n": "Can we make up for what we did?",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation",
+    "The occasion of its revelation"
+   ]
+  },
+  "muqataa": {
+   "n": "The boycott",
+   "t": "From the seventh year, according to the scholars of seerah",
+   "h": []
+  },
+  "tazurana": {
+   "n": "Will you not visit us more?",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "kuffu": {
+   "n": "Hold back your hands",
+   "t": "Between Makkah and Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "qamar": {
+   "n": "The splitting of the moon",
+   "t": "Before the Hijrah, year uncertain",
+   "h": [
+    "The opening of Surah Al-Qamar"
+   ]
+  }
+ },
+ "b": {
+  "najm-1": {
+   "n": "The Prophet ﷺ recited Surah An-Najm in Makkah, with Muslims and polytheists around him.",
+   "say": "The Prophet, peace and blessings be upon him, recited Surah An-Najm in Makkah, with Muslims and polytheists around him."
+  },
+  "najm-3": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "He prostrated at it, and not one of the people remained without prostrating.",
+   "say": "Ibn Mas'ud, may Allah be pleased with him, said: He prostrated at it, and not one of the people remained without prostrating."
+  },
+  "najm-4": {
+   "n": "They all prostrated except one man, who took a handful of dust, raised it to his face, and said: This is enough for me.",
+   "say": "They all prostrated except one man, who took a handful of dust, raised it to his face, and said: This is enough for me."
+  },
+  "najm-5": {
+   "n": "The Quran moved them in that hour. But Quraysh did not stop harming the Muslims.",
+   "say": "The Quran moved them in that hour. But Quraysh did not stop harming the Muslims."
+  },
+  "dhahab-1": {
+   "n": "Quraysh asked the Prophet ﷺ that Mount As-Safa become gold, and that the mountains move away so they could farm. If they were given that and then disbelieved, they would be destroyed. So he chose that they be given time.",
+   "say": "Quraysh asked the Prophet, peace and blessings be upon him, that Mount As-Safa become gold, and that the mountains move away so they could farm. If they were given that and then disbelieved, they would be destroyed. So he chose that they be given time."
+  },
+  "maytah-1": {
+   "w": "Some of those who argued",
+   "q": "Do we eat what we kill, and not eat what Allah kills?",
+   "say": "Muslims do not eat animals found dead. Some people came to the Prophet, peace and blessings be upon him, and said: Do we eat what we kill, and not eat what Allah kills?"
+  },
+  "isa-1": {
+   "n": "The Prophet ﷺ told Quraysh that there is no good in anyone worshipped besides Allah. They argued with him using Jesus, peace be upon him, because the Christians worship him, and he was a prophet and a righteous servant.",
+   "say": "The Prophet, peace and blessings be upon him, told Quraysh that there is no good in anyone worshipped besides Allah. They argued with him using Jesus, peace be upon him, because the Christians worship him, and he was a prophet and a righteous servant."
+  },
+  "habasha-1": {
+   "n": "When the harm grew severe, the Prophet ﷺ directed his companions to a safe place across the sea.",
+   "say": "When the harm grew severe, the Prophet, peace and blessings be upon him, directed his companions to a safe place across the sea."
+  },
+  "habasha-2": {
+   "w": "The Prophet ﷺ",
+   "q": "In the land of Abyssinia there is a king in whose presence no one is wronged. Go to his land, until Allah gives you relief and a way out of what you are in.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: In the land of Abyssinia there is a king in whose presence no one is wronged. Go to his land, until Allah gives you relief and a way out of what you are in."
+  },
+  "habasha-3": {
+   "n": "They left Makkah for the coast and took to the sea. This line shows only the direction, because their exact route is not known.",
+   "say": "They left Makkah for the coast and took to the sea. This line shows only the direction, because their exact route is not known."
+  },
+  "jiwar-1": {
+   "n": "Then a larger number left for Abyssinia. They are said to have been eighty-two men, not counting women and children.",
+   "say": "Then a larger number left for Abyssinia. They are said to have been eighty-two men, not counting women and children."
+  },
+  "jiwar-2": {
+   "w": "Umm Salamah, may Allah be pleased with her",
+   "q": "When we settled in the land of Abyssinia, we had the best of neighbours there, the Negus. We were safe in our religion. We worshipped Allah without being harmed, and heard nothing we disliked.",
+   "say": "Umm Salamah, may Allah be pleased with her, said: When we settled in the land of Abyssinia, we had the best of neighbours there, the Negus. We were safe in our religion. We worshipped Allah without being harmed, and heard nothing we disliked."
+  },
+  "jiwar-3": {
+   "n": "Then Quraysh sent two men with gifts to the Negus, so that he would send them back to Makkah. One of them was Amr ibn al-As, before he accepted Islam.",
+   "say": "Then Quraysh sent two men with gifts to the Negus, so that he would send them back to Makkah. One of them was Amr ibn al-As, before he accepted Islam."
+  },
+  "jiwar-4": {
+   "n": "The Negus was angered, and refused to hand them over before he heard from them.",
+   "say": "The Negus was angered, and refused to hand them over before he heard from them."
+  },
+  "jafar-1": {
+   "w": "Ja'far ibn Abi Talib, may Allah be pleased with him",
+   "q": "O King, we were a people of ignorance. We worshipped idols, ate dead animals, committed shameful acts, cut the ties of kinship, and treated our neighbours badly. The strong among us devoured the weak.",
+   "say": "Ja'far, may Allah be pleased with him, said: O King, we were a people of ignorance. We worshipped idols, ate dead animals, committed shameful acts, cut the ties of kinship, and treated our neighbours badly. The strong among us devoured the weak."
+  },
+  "jafar-2": {
+   "w": "Ja'far ibn Abi Talib, may Allah be pleased with him",
+   "q": "We were like that until Allah sent us a messenger from among ourselves. We know his lineage, his truthfulness, his trustworthiness, and his purity.",
+   "say": "Then he said: We were like that until Allah sent us a messenger from among ourselves. We know his lineage, his truthfulness, his trustworthiness, and his purity."
+  },
+  "jafar-3": {
+   "w": "Ja'far ibn Abi Talib, may Allah be pleased with him",
+   "q": "He commanded us to speak the truth, return what is entrusted to us, keep the ties of kinship, be good to our neighbours, and stay away from what is forbidden and from bloodshed.",
+   "say": "And he said: He commanded us to speak the truth, return what is entrusted to us, keep the ties of kinship, be good to our neighbours, and stay away from what is forbidden and from bloodshed."
+  },
+  "jafar-4": {
+   "w": "Ja'far ibn Abi Talib, may Allah be pleased with him",
+   "q": "We came out to your land. We chose you over all others, we wished to be your neighbours, and we hoped that we would not be wronged in your presence, O King.",
+   "say": "Then he said: We came out to your land. We chose you over all others, we wished to be your neighbours, and we hoped that we would not be wronged in your presence, O King."
+  },
+  "jafar-5": {
+   "n": "The Negus asked him: Do you have with you anything of what he brought from Allah? Ja'far recited to him from the beginning of Surah Maryam.",
+   "say": "The Negus asked him: Do you have with you anything of what he brought from Allah? Ja'far recited to him from the beginning of Surah Maryam."
+  },
+  "jafar-7": {
+   "w": "Umm Salamah, may Allah be pleased with her",
+   "q": "By Allah, the Negus wept until his beard was wet.",
+   "say": "Umm Salamah said: By Allah, the Negus wept until his beard was wet."
+  },
+  "jafar-8": {
+   "w": "The Negus",
+   "q": "Surely this, and what Moses brought, come from one and the same lamp.",
+   "say": "The Negus said: Surely this, and what Moses brought, come from one and the same lamp."
+  },
+  "suyum-1": {
+   "n": "The next day, Amr ibn al-As came back and said to the Negus: They say something grave about Jesus, son of Mary. So he asked them about him.",
+   "say": "The next day, Amr ibn al-As came back and said to the Negus: They say something grave about Jesus, son of Mary. So he asked them about him."
+  },
+  "suyum-2": {
+   "w": "Ja'far ibn Abi Talib, may Allah be pleased with him",
+   "q": "He is the servant of Allah and His Messenger, a spirit from Him, and His word, which He gave to Mary, the devoted virgin.",
+   "say": "Ja'far, may Allah be pleased with him, said: He is the servant of Allah and His Messenger, a spirit from Him, and His word, which He gave to Mary, the devoted virgin."
+  },
+  "suyum-3": {
+   "w": "The Negus",
+   "q": "Go, for you are safe in my land.",
+   "say": "The Negus said: Go, for you are safe in my land."
+  },
+  "suyum-4": {
+   "n": "Then he returned the two men's gifts to them.",
+   "say": "Then he returned the two men's gifts to them."
+  },
+  "suyum-5": {
+   "w": "Umm Salamah, may Allah be pleased with her",
+   "q": "We stayed with him in the best of homes, with the best of neighbours.",
+   "say": "Umm Salamah said: We stayed with him in the best of homes, with the best of neighbours."
+  },
+  "suyum-6": {
+   "n": "Years later the Negus died a Muslim, and the Prophet ﷺ prayed the funeral prayer for him.",
+   "say": "Years later the Negus died a Muslim, and the Prophet, peace and blessings be upon him, prayed the funeral prayer for him."
+  },
+  "suyum-7": {
+   "w": "The Prophet ﷺ",
+   "q": "Today a righteous man has died. So rise and pray for your brother As-hamah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Today a righteous man has died. So rise and pray for your brother As-hamah."
+  },
+  "izz-1": {
+   "n": "We return to Makkah. There was a strong man there who was harsh on the Muslims. His name was Umar ibn al-Khattab.",
+   "say": "We return to Makkah. There was a strong man there who was harsh on the Muslims. His name was Umar ibn al-Khattab."
+  },
+  "izz-2": {
+   "w": "Sa'id ibn Zayd, may Allah be pleased with him",
+   "q": "I remember when Umar had me tied up because of Islam, before Umar accepted Islam.",
+   "say": "Sa'id ibn Zayd, may Allah be pleased with him, said: I remember when Umar had me tied up because of Islam, before Umar accepted Islam."
+  },
+  "izz-3": {
+   "n": "Umar used to tie him up because he had become a Muslim.",
+   "say": "Umar used to tie him up because he had become a Muslim."
+  },
+  "izz-4": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, strengthen Islam with whichever of these two men is dearer to You: Abu Jahl, or Umar ibn al-Khattab.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O Allah, strengthen Islam with whichever of these two men is dearer to You: Abu Jahl, or Umar ibn al-Khattab."
+  },
+  "izz-5": {
+   "w": "Abdullah ibn Umar, may Allah be pleased with them both",
+   "q": "The dearer of the two to Him was Umar.",
+   "say": "Ibn Umar, may Allah be pleased with them both, said: The dearer of the two to Him was Umar."
+  },
+  "umar-1": {
+   "n": "Then Umar accepted Islam. This is established. As for the story of him hearing the Quran in his sister's house, it is well known, but no authentic connected chain is known for it.",
+   "say": "Then Umar accepted Islam. This is established. As for the story of him hearing the Quran in his sister's house, it is well known, but no authentic connected chain is known for it."
+  },
+  "umar-2": {
+   "w": "Abdullah ibn Umar, may Allah be pleased with them both",
+   "q": "When Umar accepted Islam, people gathered at his house and said: Umar has left his religion! I was a boy, on the roof of my house.",
+   "say": "Ibn Umar, may Allah be pleased with them both, said: When Umar accepted Islam, people gathered at his house and said: Umar has left his religion! I was a boy, on the roof of my house."
+  },
+  "umar-3": {
+   "n": "Then Al-As ibn Wa'il came and told the people that Umar was under his protection, so they left him.",
+   "say": "Then Al-As ibn Wa'il came and told the people that Umar was under his protection, so they left him."
+  },
+  "umar-4": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "We have been strong ever since Umar accepted Islam.",
+   "say": "Ibn Mas'ud, may Allah be pleased with him, said: We have been strong ever since Umar accepted Islam."
+  },
+  "qadar-1": {
+   "n": "The polytheists of Quraysh came to argue with the Prophet ﷺ about the divine decree.",
+   "say": "The polytheists of Quraysh came to argue with the Prophet, peace and blessings be upon him, about the divine decree."
+  },
+  "yukadhib-1": {
+   "w": "Abu Jahl",
+   "q": "We do not call you a liar, but we deny what you have brought.",
+   "say": "It is narrated that Abu Jahl said to the Prophet, peace and blessings be upon him: We do not call you a liar, but we deny what you have brought."
+  },
+  "dughunna-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "When the Muslims were tested, Abu Bakr set out to migrate toward the land of Abyssinia.",
+   "say": "Aishah, may Allah be pleased with her, said: When the Muslims were tested, Abu Bakr set out to migrate toward the land of Abyssinia."
+  },
+  "dughunna-2": {
+   "n": "On the way he met Ibn ad-Daghinah, chief of the tribe of Al-Qarah. When he learned that his people had driven him out, he refused to let him leave.",
+   "say": "On the way he met Ibn ad-Daghinah, chief of the tribe of Al-Qarah. When he learned that his people had driven him out, he refused to let him leave."
+  },
+  "dughunna-3": {
+   "w": "Ibn ad-Daghinah",
+   "q": "A man like you, Abu Bakr, does not leave and is not driven out. You give to those who have nothing, you keep the ties of kinship, you carry the burdens of the weak, you honour the guest, and you help when true hardship strikes.",
+   "say": "Ibn ad-Daghinah said: A man like you, Abu Bakr, does not leave and is not driven out. You give to those who have nothing, you keep the ties of kinship, you carry the burdens of the weak, you honour the guest, and you help when true hardship strikes."
+  },
+  "dughunna-4": {
+   "n": "So Abu Bakr returned under his protection, and Quraysh set the condition that he worship his Lord inside his house. Then he built a place of prayer in its courtyard, and women and children would gather to hear him.",
+   "say": "So Abu Bakr returned under his protection, and Quraysh set the condition that he worship his Lord inside his house. Then he built a place of prayer in its courtyard, and women and children would gather to hear him."
+  },
+  "dughunna-5": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Abu Bakr was a man who wept much. He could not hold back his eyes when he recited the Quran.",
+   "say": "Aishah said: Abu Bakr was a man who wept much. He could not hold back his eyes when he recited the Quran."
+  },
+  "dughunna-6": {
+   "n": "Quraysh feared that their families would be moved by the Quran. So they gave him a choice: hide his recitation, or give up the protection of Ibn ad-Daghinah.",
+   "say": "Quraysh feared that their families would be moved by the Quran. So they gave him a choice: hide his recitation, or give up the protection of Ibn ad-Daghinah."
+  },
+  "dughunna-7": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "I give your protection back to you, and I am content with the protection of Allah, Mighty and Majestic.",
+   "say": "Abu Bakr said: I give your protection back to you, and I am content with the protection of Allah, Mighty and Majestic."
+  },
+  "taqnatu-1": {
+   "w": "Some of the polytheists",
+   "q": "What you say and call to is good. If only you would tell us that there is something to make up for what we have done.",
+   "say": "Some of the polytheists had killed much and committed much adultery. They came to the Prophet, peace and blessings be upon him, and said: What you say and call to is good. If only you would tell us that there is something to make up for what we have done."
+  },
+  "muqataa-1": {
+   "n": "Then Quraysh agreed on something harsher: to boycott the whole family of the Prophet ﷺ.",
+   "say": "Then Quraysh agreed on something harsher: to boycott the whole family of the Prophet, peace and blessings be upon him."
+  },
+  "muqataa-2": {
+   "w": "Al-Bukhari, from the hadith of Abu Hurayrah, may Allah be pleased with him",
+   "q": "Quraysh and Kinanah made a pact against Banu Hashim and Banu Abd al-Muttalib, or Banu al-Muttalib, that they would not marry them or trade with them until they handed the Prophet over to them.",
+   "say": "It is reported in Sahih al-Bukhari: Quraysh and Kinanah made a pact against Banu Hashim and Banu Abd al-Muttalib, or Banu al-Muttalib, that they would not marry them or trade with them until they handed the Prophet over to them."
+  },
+  "muqataa-3": {
+   "n": "No marriage, no selling, and no buying. So Banu Hashim and Banu al-Muttalib withdrew to the valley of Abu Talib.",
+   "say": "No marriage, no selling, and no buying. So Banu Hashim and Banu al-Muttalib withdrew to the valley of Abu Talib."
+  },
+  "muqataa-4": {
+   "n": "The boycott itself is established. But its length, the details of hunger in the valley, and the story of the termites that ate the document come from reports with incomplete chains.",
+   "say": "The boycott itself is established. But its length, the details of hunger in the valley, and the story of the termites that ate the document come from reports with incomplete chains."
+  },
+  "tazurana-1": {
+   "w": "The Prophet ﷺ",
+   "q": "O Jibril, what keeps you from visiting us more often than you do?",
+   "say": "The Prophet, peace and blessings be upon him, said to Jibril: O Jibril, what keeps you from visiting us more often than you do?"
+  },
+  "kuffu-1": {
+   "w": "The Prophet ﷺ",
+   "q": "I have been commanded to pardon, so do not fight.",
+   "say": "Abd ar-Rahman ibn Awf and some of his companions complained that they had become humiliated after being strong. The Prophet, peace and blessings be upon him, said: I have been commanded to pardon, so do not fight."
+  },
+  "kuffu-2": {
+   "n": "When they migrated and were commanded to fight, some of them held back. So the verse came down in Madinah.",
+   "say": "When they migrated and were commanded to fight, some of them held back. So the verse came down in Madinah."
+  },
+  "qamar-1": {
+   "n": "The people of Makkah asked the Prophet ﷺ for a sign to show that he was truthful.",
+   "say": "The people of Makkah asked the Prophet, peace and blessings be upon him, for a sign to show that he was truthful."
+  },
+  "qamar-2": {
+   "w": "Anas ibn Malik, may Allah be pleased with him",
+   "q": "He showed them the moon in two parts, until they saw Hira between them.",
+   "say": "Anas, may Allah be pleased with him, said: He showed them the moon in two parts, until they saw Hira between them."
+  },
+  "qamar-3": {
+   "w": "The Prophet ﷺ",
+   "q": "Bear witness.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Bear witness."
+  },
+  "qamar-5": {
+   "n": "This is Mount Hira, and this is Makkah. We did not draw the splitting of the moon. What the companions narrated is enough.",
+   "say": "This is Mount Hira, and this is Makkah. We did not draw the splitting of the moon. What the companions narrated is enough."
+  },
+  "qamar-6": {
+   "n": "They saw the sign, and many of them did not change. In the next episode: the Prophet loses his uncle and his wife, and then comes a night like no other.",
+   "say": "They saw the sign, and many of them did not change. In the next episode: the Prophet loses his uncle and his wife, and then comes a night like no other."
+  }
+ },
+ "finds": {
+  "sea": {
+   "n": "The Red Sea",
+   "say": "This is the Red Sea. The Muslims crossed it to Abyssinia, which lies on the other shore, beyond this map."
+  },
+  "marwa": {
+   "n": "Al-Marwah",
+   "say": "This is Al-Marwah, the end of the walk. Al-Azraqi measured the distance between it and As-Safa as seven hundred and sixty and a half cubits."
+  },
+  "abubakr": {
+   "n": "House of Abu Bakr as-Siddiq",
+   "say": "This is the house of Abu Bakr as-Siddiq, may Allah be pleased with him. You will return to it in the story of the Hijrah."
+  },
+  "shib": {
+   "n": "The Valley of Abu Talib",
+   "say": "This is the valley of Abu Talib, with the homes of Banu Hashim. Its location here is approximate."
+  },
+  "khandama": {
+   "n": "Al-Khandamah",
+   "say": "These are the mountains of Al-Khandamah, a range behind Abu Qubays to the east."
+  }
+ },
+ "n": "Steadfastness, and the migration to Abyssinia"
+}

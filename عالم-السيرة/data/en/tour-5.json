@@ -1,0 +1,305 @@
+{
+ "stops": {
+  "kalima": {
+   "n": "One phrase",
+   "t": "During the illness of Abu Talib",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "amm": {
+   "n": "The death of Abu Talib",
+   "t": "About three years before the Hijrah",
+   "h": [
+    "So this verse came down"
+   ]
+  },
+  "istighfar": {
+   "n": "As long as I am not forbidden",
+   "t": "After the death of Abu Talib",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "wada": {
+   "n": "The death of Khadijah",
+   "t": "Three years before the Hijrah",
+   "h": []
+  },
+  "taif": {
+   "n": "A day harder than Uhud",
+   "t": "After the deaths of Abu Talib and Khadijah",
+   "h": []
+  },
+  "qarn": {
+   "n": "Rather, I hope",
+   "t": "On the way back",
+   "h": []
+  },
+  "isra": {
+   "n": "The night of Al-Isra",
+   "t": "Before the Hijrah, date uncertain",
+   "h": [
+    "The verse speaks directly of Al-Isra"
+   ]
+  },
+  "khams": {
+   "n": "Five, and they are fifty",
+   "t": "The same night",
+   "h": []
+  },
+  "subh": {
+   "n": "The morning after Al-Isra",
+   "t": "The next morning",
+   "h": []
+  },
+  "mawsim": {
+   "n": "Who will support me?",
+   "t": "The Hajj seasons before the Hijrah",
+   "h": []
+  },
+  "aqaba1": {
+   "n": "The First Pledge of Al-Aqabah",
+   "t": "The Hajj season more than a year before the Hijrah",
+   "h": []
+  },
+  "aqaba2": {
+   "n": "The Second Pledge of Al-Aqabah",
+   "t": "The days of Tashriq, months before the Hijrah according to the scholars of seerah",
+   "h": []
+  }
+ },
+ "b": {
+  "kalima-1": {
+   "n": "It is narrated that Abu Talib fell ill, and Quraysh came to him to complain about the Prophet ﷺ. The Prophet called them to one phrase: there is no god but Allah. They rejected it.",
+   "say": "It is narrated that Abu Talib fell ill, and Quraysh came to him to complain about the Prophet, peace and blessings be upon him. The Prophet called them to one phrase: there is no god but Allah. They rejected it."
+  },
+  "amm-1": {
+   "n": "Abu Talib, the uncle of the Prophet ﷺ, fell ill and death was near. The Prophet came in to him, and Abu Jahl was with him.",
+   "say": "Abu Talib, the uncle of the Prophet, peace and blessings be upon him, fell ill and death was near. The Prophet came in to him, and Abu Jahl was with him."
+  },
+  "amm-2": {
+   "w": "The Prophet ﷺ",
+   "q": "O uncle, say: There is no god but Allah. A phrase with which I can plead for you before Allah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O uncle, say: There is no god but Allah. A phrase with which I can plead for you before Allah."
+  },
+  "amm-3": {
+   "n": "Abu Jahl and the one with him said: Will you leave the religion of Abd al-Muttalib? They kept speaking to him, until the last thing he said was that he was on the religion of Abd al-Muttalib.",
+   "say": "Abu Jahl and the one with him said: Will you leave the religion of Abd al-Muttalib? They kept speaking to him, until the last thing he said was that he was on the religion of Abd al-Muttalib."
+  },
+  "amm-5": {
+   "n": "And so the uncle who had protected him died.",
+   "say": "And so the uncle who had protected him died."
+  },
+  "istighfar-1": {
+   "w": "The Prophet ﷺ",
+   "q": "By Allah, I will ask forgiveness for you, as long as I am not forbidden to.",
+   "say": "When Abu Talib refused to accept Islam, the Prophet, peace and blessings be upon him, said to him: By Allah, I will ask forgiveness for you, as long as I am not forbidden to."
+  },
+  "wada-1": {
+   "n": "Three years before the Hijrah, Khadijah, may Allah be pleased with her, passed away. She was the first to stand with him.",
+   "say": "Three years before the Hijrah, Khadijah, may Allah be pleased with her, passed away. She was the first to stand with him."
+  },
+  "wada-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Give Khadijah good news of a house in Paradise made of hollow pearl, with no noise in it and no weariness.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Give Khadijah good news of a house in Paradise made of hollow pearl, with no noise in it and no weariness."
+  },
+  "wada-3": {
+   "n": "That is, a house with no clamour in it and no tiredness.",
+   "say": "That is, a house with no clamour in it and no tiredness."
+  },
+  "wada-4": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "I was never jealous of any woman as I was of Khadijah, because the Messenger of Allah ﷺ mentioned her so often.",
+   "say": "Aishah, may Allah be pleased with her, said: I was never jealous of any woman as I was of Khadijah, because the Messenger of Allah, peace and blessings be upon him, mentioned her so often."
+  },
+  "wada-5": {
+   "n": "People call this year the Year of Sorrow. The name is well known, but it does not appear in an authentic hadith.",
+   "say": "People call this year the Year of Sorrow. The name is well known, but it does not appear in an authentic hadith."
+  },
+  "taif-1": {
+   "n": "The Prophet ﷺ went out to present his call to Thaqif, the people of Taif. Years later, Aishah asked him about the hardest day he had lived through.",
+   "say": "The Prophet, peace and blessings be upon him, went out to present his call to Thaqif, the people of Taif. Years later, Aishah asked him about the hardest day he had lived through."
+  },
+  "taif-2": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Did you ever have a day harder than the day of Uhud?",
+   "say": "Aishah, may Allah be pleased with her, said: Did you ever have a day harder than the day of Uhud?"
+  },
+  "taif-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I have met from your people what I have met. And the hardest I met from them was on the day of Al-Aqabah, when I presented myself to Ibn Abd Yalil ibn Abd Kulal, and he did not answer me as I had hoped.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I have met from your people what I have met. And the hardest I met from them was on the day of Al-Aqabah, when I presented myself to Ibn Abd Yalil ibn Abd Kulal, and he did not answer me as I had hoped."
+  },
+  "taif-4": {
+   "n": "As for the famous supplication on this journey, and the story of Addas and the grapes, some hadith scholars graded them weak, so we do not tell them here.",
+   "say": "As for the famous supplication on this journey, and the story of Addas and the grapes, some hadith scholars graded them weak, so we do not tell them here."
+  },
+  "qarn-1": {
+   "w": "The Prophet ﷺ",
+   "q": "I set off, sorrowful, not knowing where I was heading, and I did not recover until I found myself at Qarn ath-Tha'alib.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I set off, sorrowful, not knowing where I was heading, and I did not recover until I found myself at Qarn ath-Tha'alib."
+  },
+  "qarn-2": {
+   "n": "Qarn ath-Tha'alib is a place a day and a night's journey from Makkah. The line here shows only the direction.",
+   "say": "Qarn ath-Tha'alib is a place a day and a night's journey from Makkah. The line here shows only the direction."
+  },
+  "qarn-3": {
+   "n": "There Jibril came to him, and with him the angel of the mountains, offering to bring the two mountains down on those who had denied him.",
+   "say": "There Jibril came to him, and with him the angel of the mountains, offering to bring the two mountains down on those who had denied him."
+  },
+  "qarn-4": {
+   "w": "The Prophet ﷺ",
+   "q": "Rather, I hope that Allah will bring from their descendants people who worship Allah alone and associate nothing with Him.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Rather, I hope that Allah will bring from their descendants people who worship Allah alone and associate nothing with Him."
+  },
+  "isra-1": {
+   "n": "Then came a night like no other. The Prophet ﷺ was taken by night from Makkah to Jerusalem.",
+   "say": "Then came a night like no other. The Prophet, peace and blessings be upon him, was taken by night from Makkah to Jerusalem."
+  },
+  "isra-3": {
+   "n": "Scholars differed about the date of this night, with more than ten opinions, so we do not fix a day for it.",
+   "say": "Scholars differed about the date of this night, with more than ten opinions, so we do not fix a day for it."
+  },
+  "isra-4": {
+   "n": "Then he was raised to the heavens. This belongs to the unseen, so we do not draw it. What came in the hadith is enough.",
+   "say": "Then he was raised to the heavens. This belongs to the unseen, so we do not draw it. What came in the hadith is enough."
+  },
+  "khams-1": {
+   "n": "On this night the prayer was made obligatory: fifty prayers every day.",
+   "say": "On this night the prayer was made obligatory: fifty prayers every day."
+  },
+  "khams-2": {
+   "n": "Moses, peace be upon him, advised him to ask his Lord to lighten it for his people. It was lightened, and lightened again, until it became five.",
+   "say": "Moses, peace be upon him, advised him to ask his Lord to lighten it for his people. It was lightened, and lightened again, until it became five."
+  },
+  "khams-3": {
+   "w": "The Prophet ﷺ",
+   "q": "They are five, and they are fifty. My word does not change.",
+   "say": "The Prophet, peace and blessings be upon him, said that Allah said: They are five, and they are fifty. My word does not change."
+  },
+  "khams-4": {
+   "n": "Five prayers that we pray, with the reward of fifty, because each good deed is multiplied by ten.",
+   "say": "Five prayers that we pray, with the reward of fifty, because each good deed is multiplied by ten."
+  },
+  "subh-1": {
+   "n": "In the morning, Abu Jahl came asking the Prophet ﷺ mockingly: Is there anything new? He told him that he had been taken by night to Jerusalem.",
+   "say": "In the morning, Abu Jahl came asking the Prophet, peace and blessings be upon him, mockingly: Is there anything new? He told him that he had been taken by night to Jerusalem."
+  },
+  "subh-2": {
+   "n": "Abu Jahl gathered the people to listen. They were amazed, and asked him to describe the mosque to them.",
+   "say": "Abu Jahl gathered the people to listen. They were amazed, and asked him to describe the mosque to them."
+  },
+  "subh-3": {
+   "w": "The Prophet ﷺ",
+   "q": "When Quraysh denied me, I stood in the Hijr, and Allah made Jerusalem clear to me. I began telling them of its features while I was looking at it.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: When Quraysh denied me, I stood in the Hijr, and Allah made Jerusalem clear to me. I began telling them of its features while I was looking at it."
+  },
+  "subh-4": {
+   "w": "People of Quraysh",
+   "q": "As for the description, by Allah, he got it right.",
+   "say": "The people said: As for the description, by Allah, he got it right."
+  },
+  "subh-5": {
+   "n": "They admitted that the description was correct.",
+   "say": "They admitted that the description was correct."
+  },
+  "mawsim-1": {
+   "n": "The Prophet ﷺ used to come to people at their camps in Mina during the Hajj season, year after year.",
+   "say": "The Prophet, peace and blessings be upon him, used to come to people at their camps in Mina during the Hajj season, year after year."
+  },
+  "mawsim-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Who will shelter me? Who will support me, so that I may convey the message of my Lord, and Paradise will be his?",
+   "say": "He used to say, as Jabir narrated: Who will shelter me? Who will support me, so that I may convey the message of my Lord, and Paradise will be his?"
+  },
+  "mawsim-3": {
+   "n": "A traveller would leave his land, and his people would tell him: Beware of the young man of Quraysh. Do not let him mislead you.",
+   "say": "A traveller would leave his land, and his people would tell him: Beware of the young man of Quraysh. Do not let him mislead you."
+  },
+  "mawsim-4": {
+   "w": "Jabir ibn Abdullah, may Allah be pleased with them both",
+   "q": "Until Allah sent us to him from Yathrib, and we sheltered him and believed him.",
+   "say": "Jabir ibn Abdullah, may Allah be pleased with them both, said: Until Allah sent us to him from Yathrib, and we sheltered him and believed him."
+  },
+  "mawsim-5": {
+   "n": "Yathrib is Madinah. From its people came the Ansar, the Helpers.",
+   "say": "Yathrib is Madinah. From its people came the Ansar, the Helpers."
+  },
+  "aqaba1-1": {
+   "w": "Ubadah ibn as-Samit, may Allah be pleased with him",
+   "q": "I was among those present at the first Aqabah. We were twelve men.",
+   "say": "Ubadah ibn as-Samit, may Allah be pleased with him, said: I was among those present at the first Aqabah. We were twelve men."
+  },
+  "aqaba1-2": {
+   "w": "Ubadah ibn as-Samit, may Allah be pleased with him",
+   "q": "That we would associate nothing with Allah, and not steal, and not commit adultery, and not kill our children.",
+   "say": "And they pledged: That we would associate nothing with Allah, and not steal, and not commit adultery, and not kill our children."
+  },
+  "aqaba1-3": {
+   "n": "Then Islam spread in Madinah, and people came from Makkah to teach its people the Quran.",
+   "say": "Then Islam spread in Madinah, and people came from Makkah to teach its people the Quran."
+  },
+  "aqaba1-4": {
+   "w": "Al-Bara ibn Azib, may Allah be pleased with them both",
+   "q": "The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum. They used to teach people to recite.",
+   "say": "Al-Bara ibn Azib, may Allah be pleased with them both, said: The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum. They used to teach people to recite."
+  },
+  "aqaba2-1": {
+   "w": "Jabir ibn Abdullah, may Allah be pleased with them both",
+   "q": "How long will we leave the Messenger of Allah ﷺ to be driven through the mountains of Makkah in fear?",
+   "say": "The Ansar said to one another: How long will we leave the Messenger of Allah, peace and blessings be upon him, to be driven through the mountains of Makkah in fear?"
+  },
+  "aqaba2-2": {
+   "n": "So seventy men and two women came from among them. They agreed to meet the Prophet here, at night, in secret.",
+   "say": "So seventy men and two women came from among them. They agreed to meet the Prophet here, at night, in secret."
+  },
+  "aqaba2-3": {
+   "w": "Ka'b ibn Malik, may Allah be pleased with him",
+   "q": "We slipped out, hidden, as sandgrouse slip away, until we gathered in the valley by Al-Aqabah.",
+   "say": "Ka'b ibn Malik, may Allah be pleased with him, said: We slipped out, hidden, as sandgrouse slip away, until we gathered in the valley by Al-Aqabah."
+  },
+  "aqaba2-4": {
+   "n": "His uncle Al-Abbas came with the Prophet. He had not yet accepted Islam, and he wanted to be sure his nephew would be safe.",
+   "say": "His uncle Al-Abbas came with the Prophet. He had not yet accepted Islam, and he wanted to be sure his nephew would be safe."
+  },
+  "aqaba2-5": {
+   "w": "The Prophet ﷺ",
+   "q": "I take your pledge that you will protect me as you protect your women and your children.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I take your pledge that you will protect me as you protect your women and your children."
+  },
+  "aqaba2-6": {
+   "n": "That is, to protect him as they would their own families.",
+   "say": "That is, to protect him as they would their own families."
+  },
+  "aqaba2-7": {
+   "w": "The Ansar",
+   "q": "By Allah, we will never abandon this pledge, and it will never be taken from us.",
+   "say": "They said: By Allah, we will never abandon this pledge, and it will never be taken from us."
+  },
+  "aqaba2-8": {
+   "n": "Now the Muslims had a place to protect them. In the next episode: the road to Madinah.",
+   "say": "Now the Muslims had a place to protect them. In the next episode: the road to Madinah."
+  }
+ },
+ "finds": {
+  "taif": {
+   "n": "Taif",
+   "say": "This is Taif, the city of Thaqif. It lies east of Makkah, high in the mountains."
+  },
+  "mina": {
+   "n": "Mina",
+   "say": "This is Mina, a narrow valley between two mountains. Pilgrims stay in it during the Hajj season."
+  },
+  "aqaba": {
+   "n": "The place of the Pledge",
+   "say": "This is the place of Al-Aqabah, at the entrance to Mina from the side of Makkah. A mosque was built here later that marks the place."
+  },
+  "arafat": {
+   "n": "Arafat and the Mount of Mercy",
+   "say": "This is Arafat, a wide plain outside the boundary of the sanctuary, far from Makkah."
+  }
+ },
+ "n": "Years of hardship and relief"
+}

@@ -1,0 +1,225 @@
+{
+ "stops": {
+  "s_fath": {
+   "n": "A surah on a night journey",
+   "t": "On the road · place approximate",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_kawthar": {
+   "n": "A smile after a light sleep",
+   "t": "Madinah",
+   "h": [
+    "The complete surah"
+   ]
+  },
+  "s_nasr": {
+   "n": "The last surah to come down complete",
+   "t": "Madinah",
+   "h": [
+    "The complete surah"
+   ]
+  },
+  "s_falaq": {
+   "n": "Two surahs in one night",
+   "t": "Madinah",
+   "h": [
+    "The complete surah",
+    "The complete surah"
+   ]
+  },
+  "s_mursalat": {
+   "n": "A surah in a cave",
+   "t": "Mina · time not known",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_jumua": {
+   "n": "If faith were at the Pleiades",
+   "t": "Madinah",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_ikhlas": {
+   "n": "A question from Quraysh about Allah",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The complete surah"
+   ]
+  },
+  "s_zalzala": {
+   "n": "A surah that made Abu Bakr weep",
+   "t": "Time and place not known",
+   "h": [
+    "The complete surah"
+   ]
+  },
+  "s_quraysh": {
+   "n": "A surah for Quraysh alone",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The complete surah"
+   ]
+  },
+  "s_ala": {
+   "n": "A surah that arrived before the Hijrah",
+   "t": "Before and around the Hijrah",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_muzzammil": {
+   "n": "A year between its start and its end",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "From the surah",
+    "From the surah"
+   ]
+  },
+  "s_rum": {
+   "n": "News about the Romans",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_yusuf": {
+   "n": "If only you would tell us stories",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation",
+    "Reported about its revelation"
+   ]
+  },
+  "s_qamar": {
+   "n": "While Aishah was playing",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Reported about its revelation"
+   ]
+  },
+  "s_hashr": {
+   "n": "The surah of Banu an-Nadir",
+   "t": "After Badr",
+   "h": [
+    "The opening of the surah"
+   ]
+  },
+  "s_tawba": {
+   "n": "A surah that kept coming down",
+   "t": "Madinah",
+   "h": [
+    "From the surah"
+   ]
+  }
+ },
+ "b": {
+  "s_fath-1": {
+   "n": "Umar was travelling with the Prophet ﷺ at night. He asked him something three times, and he did not answer. Umar feared that Quran would come down about him, until someone called him.",
+   "say": "Umar was travelling with the Prophet, peace and blessings be upon him, at night. He asked him something three times, and he did not answer. Umar feared that Quran would come down about him, until someone called him."
+  },
+  "s_fath-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Tonight a surah was sent down to me that is dearer to me than all that the sun has risen upon.",
+   "say": "Umar came and greeted him, and the Prophet, peace and blessings be upon him, said: Tonight a surah was sent down to me that is dearer to me than all that the sun has risen upon."
+  },
+  "s_kawthar-1": {
+   "n": "The Prophet ﷺ was among his companions when he dozed for a moment, then raised his head, smiling. They asked him about it. He told them that a surah had just come down to him, and he recited it.",
+   "say": "The Prophet, peace and blessings be upon him, was among his companions when he dozed for a moment, then raised his head, smiling. They asked him about it. He told them that a surah had just come down to him, and he recited it."
+  },
+  "s_nasr-1": {
+   "n": "This is the last surah to come down complete, as Ibn Abbas confirmed.",
+   "say": "This is the last surah to come down complete, as Ibn Abbas confirmed."
+  },
+  "s_nasr-3": {
+   "n": "Aishah said that the Prophet ﷺ never prayed a prayer after it without glorifying his Lord in it and asking His forgiveness.",
+   "say": "Aishah said that the Prophet, peace and blessings be upon him, never prayed a prayer after it without glorifying his Lord in it and asking His forgiveness."
+  },
+  "s_falaq-1": {
+   "n": "The Prophet ﷺ told Uqbah ibn Amir about verses that came down that night, the like of which had never been seen: Surah Al-Falaq and Surah An-Nas.",
+   "say": "The Prophet, peace and blessings be upon him, told Uqbah ibn Amir about verses that came down that night, the like of which had never been seen: Surah Al-Falaq and Surah An-Nas."
+  },
+  "s_mursalat-1": {
+   "n": "Ibn Mas'ud and some of the companions were with the Prophet ﷺ in a cave at Mina when Surah Al-Mursalat came down to him. Ibn Mas'ud learned it from him as he recited it.",
+   "say": "Ibn Mas'ud and some of the companions were with the Prophet, peace and blessings be upon him, in a cave at Mina when Surah Al-Mursalat came down to him. Ibn Mas'ud learned it from him as he recited it."
+  },
+  "s_mursalat-3": {
+   "n": "Then a snake came out at them. They rushed toward it, and it got away.",
+   "say": "Then a snake came out at them. They rushed toward it, and it got away."
+  },
+  "s_jumua-1": {
+   "n": "Abu Hurayrah was sitting with the companions around the Prophet ﷺ when Surah Al-Jumu'ah came down to him. They asked him: Who are the others who have not yet joined them?",
+   "say": "Abu Hurayrah was sitting with the companions around the Prophet, peace and blessings be upon him, when Surah Al-Jumu'ah came down to him. They asked him: Who are the others who have not yet joined them?"
+  },
+  "s_jumua-3": {
+   "w": "The Prophet ﷺ",
+   "q": "If faith were at the Pleiades, men from these people would reach it.",
+   "say": "The Prophet, peace and blessings be upon him, placed his hand on Salman al-Farisi and said: If faith were at the Pleiades, men from these people would reach it."
+  },
+  "s_ikhlas-1": {
+   "n": "It is narrated that the polytheists asked the Prophet ﷺ to tell them the lineage of his Lord. Then the answer came down.",
+   "say": "It is narrated that the polytheists asked the Prophet, peace and blessings be upon him, to tell them the lineage of his Lord. Then the answer came down."
+  },
+  "s_zalzala-1": {
+   "n": "It is narrated that Surah Az-Zalzalah came down while Abu Bakr was sitting there, and he wept when he heard it.",
+   "say": "It is narrated that Surah Az-Zalzalah came down while Abu Bakr was sitting there, and he wept when he heard it."
+  },
+  "s_quraysh-1": {
+   "n": "It is narrated that the Prophet ﷺ listed the ways Allah had favoured Quraysh. One of them is that a surah of the Quran came down about them.",
+   "say": "It is narrated that the Prophet, peace and blessings be upon him, listed the ways Allah had favoured Quraysh. One of them is that a surah of the Quran came down about them."
+  },
+  "s_ala-1": {
+   "n": "Al-Bara ibn Azib was in Madinah. By the time the Prophet ﷺ arrived there, Al-Bara had already learned to recite Surah Al-A'la, and other surahs like it.",
+   "say": "Al-Bara ibn Azib was in Madinah. By the time the Prophet, peace and blessings be upon him, arrived there, Al-Bara had already learned to recite Surah Al-A'la, and other surahs like it."
+  },
+  "s_muzzammil-1": {
+   "n": "When the beginning of Surah Al-Muzzammil came down, they used to stand in prayer at night.",
+   "say": "When the beginning of Surah Al-Muzzammil came down, they used to stand in prayer at night."
+  },
+  "s_muzzammil-3": {
+   "n": "A year later its ending came down, and with it the lightening.",
+   "say": "A year later its ending came down, and with it the lightening."
+  },
+  "s_rum-1": {
+   "n": "Persia defeated the Romans. The Muslims wanted the Romans to win, because they were People of the Book.",
+   "say": "Persia defeated the Romans. The Muslims wanted the Romans to win, because they were People of the Book."
+  },
+  "s_rum-3": {
+   "n": "Abu Bakr told Quraysh that the Romans would win, and they set a term between them. Then, years later, the Romans won.",
+   "say": "Abu Bakr told Quraysh that the Romans would win, and they set a term between them. Then, years later, the Romans won."
+  },
+  "s_yusuf-1": {
+   "n": "The Prophet ﷺ recited the Quran to his companions for some time. Then they said: If only you would tell us stories.",
+   "say": "The Prophet, peace and blessings be upon him, recited the Quran to his companions for some time. Then they said: If only you would tell us stories."
+  },
+  "s_yusuf-3": {
+   "n": "After some time they said: If only you would speak to us.",
+   "say": "After some time they said: If only you would speak to us."
+  },
+  "s_qamar-1": {
+   "n": "Aishah said that a verse of Surah Al-Qamar came down in Makkah while she was a young girl playing.",
+   "say": "Aishah said that a verse of Surah Al-Qamar came down in Makkah while she was a young girl playing."
+  },
+  "s_qamar-3": {
+   "n": "But Surah Al-Baqarah and Surah An-Nisa came down while she was with the Prophet ﷺ.",
+   "say": "But Surah Al-Baqarah and Surah An-Nisa came down while she was with the Prophet, peace and blessings be upon him."
+  },
+  "s_hashr-1": {
+   "n": "Ibn Abbas said that Surah Al-Hashr came down about Banu an-Nadir. They were besieged, and then left with what their camels could carry, except weapons.",
+   "say": "Ibn Abbas said that Surah Al-Hashr came down about Banu an-Nadir. They were besieged, and then left with what their camels could carry, except weapons."
+  },
+  "s_tawba-1": {
+   "n": "Ibn Abbas said that Surah At-Tawbah kept coming down, mentioning one kind of people after another, until they thought it would leave no one unmentioned.",
+   "say": "Ibn Abbas said that Surah At-Tawbah kept coming down, mentioning one kind of people after another, until they thought it would leave no one unmentioned."
+  },
+  "s_tawba-3": {
+   "n": "And Al-Bara said that it was the last surah to come down complete.",
+   "say": "And Al-Bara said that it was the last surah to come down complete."
+  }
+ },
+ "finds": {},
+ "n": "Surahs that came down complete"
+}

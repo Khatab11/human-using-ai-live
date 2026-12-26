@@ -1,0 +1,354 @@
+{
+ "stops": {
+  "quba7": {
+   "n": "Days in Quba",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "tahara": {
+   "n": "Men who love to purify themselves",
+   "t": "Quba",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "mirbad": {
+   "n": "This is the place",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "ayyub7": {
+   "n": "This is my house, and this is my door",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "salam": {
+   "n": "Not the face of a liar",
+   "t": "The first days in Madinah",
+   "h": []
+  },
+  "jibril": {
+   "n": "An enemy to Jibril",
+   "t": "The first days in Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "tawrah": {
+   "n": "The ruling they hid",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "bina": {
+   "n": "Building the mosque",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "akhi": {
+   "n": "Two brothers",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "kayl": {
+   "n": "Woe to those who give less",
+   "t": "The first days in Madinah",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "humma": {
+   "n": "Make Madinah beloved to us",
+   "t": "The first year of the Hijrah",
+   "h": []
+  },
+  "ruh": {
+   "n": "They ask you about the spirit",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "harf": {
+   "n": "On an edge",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "adhan": {
+   "n": "Rise, O Bilal",
+   "t": "The first year of the Hijrah, as is widely held",
+   "h": []
+  },
+  "sukut": {
+   "n": "Prayer without talking",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "marthad": {
+   "n": "Marthad carries the captives",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "qibla": {
+   "n": "Toward the Kaaba",
+   "t": "The second year of the Hijrah",
+   "h": [
+    "So Allah sent down this verse"
+   ]
+  },
+  "sufaha": {
+   "n": "What turned them from their qiblah?",
+   "t": "After the change of the qiblah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "iman": {
+   "n": "The prayers of those who passed away",
+   "t": "After the change of the qiblah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "sawm": {
+   "n": "The nights of fasting",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  }
+ },
+ "b": {
+  "quba7-1": {
+   "n": "The Prophet ﷺ stayed in Quba for fourteen nights, and there he founded the Mosque of Quba.",
+   "say": "The Prophet, peace and blessings be upon him, stayed in Quba for fourteen nights, and there he founded the Mosque of Quba."
+  },
+  "quba7-2": {
+   "w": "Abdullah ibn Umar, may Allah be pleased with them both",
+   "q": "The Prophet ﷺ used to come to the Mosque of Quba every Saturday, walking and riding.",
+   "say": "Ibn Umar, may Allah be pleased with them both, said: The Prophet, peace and blessings be upon him, used to come to the Mosque of Quba every Saturday, walking and riding."
+  },
+  "quba7-3": {
+   "n": "He never forgot this place. Then he mounted his camel and headed for the heart of Madinah, with the people walking beside him.",
+   "say": "He never forgot this place. Then he mounted his camel and headed for the heart of Madinah, with the people walking beside him."
+  },
+  "tahara-1": {
+   "n": "It is narrated that the Prophet ﷺ told the Ansar that Allah had praised them for their purity, and asked them about it. They mentioned that they clean themselves with water.",
+   "say": "It is narrated that the Prophet, peace and blessings be upon him, told the Ansar that Allah had praised them for their purity, and asked them about it. They mentioned that they clean themselves with water."
+  },
+  "mirbad-1": {
+   "n": "The camel walked on until it knelt here. The place was a yard for drying dates, owned by two orphan boys.",
+   "say": "The camel walked on until it knelt here. The place was a yard for drying dates, owned by two orphan boys."
+  },
+  "mirbad-2": {
+   "w": "The Prophet ﷺ",
+   "q": "This, if Allah wills, is the place to stay.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: This, if Allah wills, is the place to stay."
+  },
+  "mirbad-3": {
+   "n": "He asked to buy the land from the two boys, to build a mosque on it.",
+   "say": "He asked to buy the land from the two boys, to build a mosque on it."
+  },
+  "mirbad-4": {
+   "w": "Sahl and Suhayl, may Allah be pleased with them both",
+   "q": "No, we give it to you as a gift, O Messenger of Allah.",
+   "say": "The two boys said: No, we give it to you as a gift, O Messenger of Allah."
+  },
+  "mirbad-5": {
+   "n": "What you see here is the mosque as it looked after it was built.",
+   "say": "What you see here is the mosque as it looked after it was built."
+  },
+  "ayyub7-1": {
+   "w": "The Prophet ﷺ",
+   "q": "Which of our relatives' houses is nearest?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Which of our relatives' houses is nearest?"
+  },
+  "ayyub7-2": {
+   "w": "Abu Ayyub al-Ansari, may Allah be pleased with him",
+   "q": "Mine, O Prophet of Allah. This is my house, and this is my door.",
+   "say": "Abu Ayyub said: Mine, O Prophet of Allah. This is my house, and this is my door."
+  },
+  "ayyub7-3": {
+   "n": "So the Prophet stayed in the house of Abu Ayyub al-Ansari.",
+   "say": "So the Prophet stayed in the house of Abu Ayyub al-Ansari."
+  },
+  "salam-1": {
+   "n": "People hurried to see who had arrived. Among them was a scholar of the Jews called Abdullah ibn Salam.",
+   "say": "People hurried to see who had arrived. Among them was a scholar of the Jews called Abdullah ibn Salam."
+  },
+  "salam-2": {
+   "w": "Abdullah ibn Salam, may Allah be pleased with him",
+   "q": "When I saw the face of the Messenger of Allah ﷺ clearly, I knew that his face was not the face of a liar.",
+   "say": "Ibn Salam said: When I saw the face of the Messenger of Allah, peace and blessings be upon him, clearly, I knew that his face was not the face of a liar."
+  },
+  "salam-3": {
+   "n": "And this was the first thing he heard from him.",
+   "say": "And this was the first thing he heard from him."
+  },
+  "salam-4": {
+   "w": "The Prophet ﷺ",
+   "q": "O people, spread the greeting of peace, feed others, and pray while people sleep, and you will enter Paradise in peace.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O people, spread the greeting of peace, feed others, and pray while people sleep, and you will enter Paradise in peace."
+  },
+  "salam-5": {
+   "n": "So Abdullah ibn Salam accepted Islam.",
+   "say": "So Abdullah ibn Salam accepted Islam."
+  },
+  "jibril-1": {
+   "n": "Ibn Salam asked the Prophet ﷺ questions that only a prophet would know. When he told him that Jibril had brought him the answer, Ibn Salam mentioned that the Jews considered Jibril an enemy.",
+   "say": "Ibn Salam asked the Prophet, peace and blessings be upon him, questions that only a prophet would know. When he told him that Jibril had brought him the answer, Ibn Salam mentioned that the Jews considered Jibril an enemy."
+  },
+  "tawrah-1": {
+   "n": "The Prophet ﷺ asked a Jewish scholar about a punishment in the Torah. He admitted that they had changed it, because they used to let the noble go and punish the weak.",
+   "say": "The Prophet, peace and blessings be upon him, asked a Jewish scholar about a punishment in the Torah. He admitted that they had changed it, because they used to let the noble go and punish the weak."
+  },
+  "bina-1": {
+   "n": "The building began. The Prophet ﷺ carried bricks along with his companions.",
+   "say": "The building began. The Prophet, peace and blessings be upon him, carried bricks along with his companions."
+  },
+  "bina-2": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, the true reward is the reward of the Hereafter, so have mercy on the Ansar and the Muhajirun.",
+   "say": "He used to say, as the narrator reported: O Allah, the true reward is the reward of the Hereafter, so have mercy on the Ansar and the Muhajirun."
+  },
+  "bina-3": {
+   "w": "Abdullah ibn Umar, may Allah be pleased with them both",
+   "q": "In the time of the Messenger of Allah ﷺ, the mosque was built of mud brick, its roof was palm branches, and its columns were palm trunks.",
+   "say": "Ibn Umar mentioned: In the time of the Messenger of Allah, peace and blessings be upon him, the mosque was built of mud brick, its roof was palm branches, and its columns were palm trunks."
+  },
+  "bina-4": {
+   "n": "That is: walls of mud brick, a roof of palm branches, and columns of palm trunks.",
+   "say": "That is: walls of mud brick, a roof of palm branches, and columns of palm trunks."
+  },
+  "akhi-1": {
+   "n": "The Muhajirun had left their homes. So the Prophet ﷺ made men from among them brothers with men from the Ansar.",
+   "say": "The Muhajirun had left their homes. So the Prophet, peace and blessings be upon him, made men from among them brothers with men from the Ansar."
+  },
+  "akhi-2": {
+   "w": "Sa'd ibn ar-Rabi, may Allah be pleased with him",
+   "q": "I am the wealthiest of the Ansar, so I will give you half of my wealth.",
+   "say": "Sa'd ibn ar-Rabi said to his brother Abd ar-Rahman ibn Awf: I am the wealthiest of the Ansar, so I will give you half of my wealth."
+  },
+  "akhi-3": {
+   "w": "Abd ar-Rahman ibn Awf, may Allah be pleased with him",
+   "q": "May Allah bless you in your family and your wealth. Show me the way to the market.",
+   "say": "Abd ar-Rahman said: May Allah bless you in your family and your wealth. Show me the way to the market."
+  },
+  "akhi-4": {
+   "n": "He went to the market, traded, and came back with his profit.",
+   "say": "He went to the market, traded, and came back with his profit."
+  },
+  "kayl-1": {
+   "n": "It is narrated that the people of Madinah were among the worst in giving measure when the Prophet ﷺ came to them. When the surah came down, they gave full measure.",
+   "say": "It is narrated that the people of Madinah were among the worst in giving measure when the Prophet, peace and blessings be upon him, came to them. When the surah came down, they gave full measure."
+  },
+  "humma-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "When the Messenger of Allah ﷺ came to Madinah, Abu Bakr and Bilal fell ill with fever.",
+   "say": "Aishah, may Allah be pleased with her, said: When the Messenger of Allah, peace and blessings be upon him, came to Madinah, Abu Bakr and Bilal fell ill with fever."
+  },
+  "humma-2": {
+   "n": "When the fever left Bilal, he would speak of Makkah and long for it.",
+   "say": "When the fever left Bilal, he would speak of Makkah and long for it."
+  },
+  "humma-3": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, make Madinah beloved to us, as we love Makkah or more.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O Allah, make Madinah beloved to us, as we love Makkah or more."
+  },
+  "ruh-1": {
+   "n": "The Prophet ﷺ was walking through a field in Madinah, leaning on a palm branch. Some Jewish men asked him about the spirit. He stood for a while, until the revelation came down.",
+   "say": "The Prophet, peace and blessings be upon him, was walking through a field in Madinah, leaning on a palm branch. Some Jewish men asked him about the spirit. He stood for a while, until the revelation came down."
+  },
+  "harf-1": {
+   "w": "Ibn Abbas, may Allah be pleased with them both",
+   "q": "A man would come to Madinah, and if his wife bore a boy and his mares gave birth, he would say: This is a good religion. And if his wife did not give birth and his mares did not either, he would say: This is a bad religion.",
+   "say": "Ibn Abbas said: A man would come to Madinah, and if his wife bore a boy and his mares gave birth, he would say: This is a good religion. And if his wife did not give birth and his mares did not either, he would say: This is a bad religion."
+  },
+  "adhan-1": {
+   "n": "The Muslims used to gather for prayer with no one calling to it. So they consulted.",
+   "say": "The Muslims used to gather for prayer with no one calling to it. So they consulted."
+  },
+  "adhan-2": {
+   "n": "Some said: a bell like the Christians. Others said: a horn like the Jews.",
+   "say": "Some said: a bell like the Christians. Others said: a horn like the Jews."
+  },
+  "adhan-3": {
+   "w": "Umar ibn al-Khattab, may Allah be pleased with him",
+   "q": "Why not send a man to call people to prayer?",
+   "say": "Umar said: Why not send a man to call people to prayer?"
+  },
+  "adhan-4": {
+   "w": "The Prophet ﷺ",
+   "q": "O Bilal, rise and call to prayer.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O Bilal, rise and call to prayer."
+  },
+  "sukut-1": {
+   "n": "Muslims used to speak to one another during prayer about their needs. Then they were commanded to be silent.",
+   "say": "Muslims used to speak to one another during prayer about their needs. Then they were commanded to be silent."
+  },
+  "marthad-1": {
+   "n": "Marthad used to carry captives from Makkah to Madinah. He asked the Prophet ﷺ about marrying a woman in Makkah known for prostitution. He gave him no answer until the verse came down.",
+   "say": "Marthad used to carry captives from Makkah to Madinah. He asked the Prophet, peace and blessings be upon him, about marrying a woman in Makkah known for prostitution. He gave him no answer until the verse came down."
+  },
+  "qibla-1": {
+   "n": "The Prophet ﷺ prayed facing Jerusalem for sixteen or seventeen months. He used to love to face the Kaaba.",
+   "say": "The Prophet, peace and blessings be upon him, prayed facing Jerusalem for sixteen or seventeen months. He used to love to face the Kaaba."
+  },
+  "qibla-3": {
+   "w": "Abdullah ibn Umar, may Allah be pleased with them both",
+   "q": "While people were in Quba at the dawn prayer, someone came to them and said: Quran was sent down to the Messenger of Allah ﷺ tonight, and he was commanded to face the Kaaba, so face it. Their faces were toward Sham, and they turned around to the Kaaba.",
+   "say": "Ibn Umar, may Allah be pleased with them both, said: While people were in Quba at the dawn prayer, someone came to them and said: Quran was sent down to the Messenger of Allah, peace and blessings be upon him, tonight, and he was commanded to face the Kaaba, so face it. Their faces were toward Sham, and they turned around to the Kaaba."
+  },
+  "qibla-4": {
+   "n": "They turned while still in their prayer, as soon as the news reached them.",
+   "say": "They turned while still in their prayer, as soon as the news reached them."
+  },
+  "sufaha-1": {
+   "n": "Some of the Jews objected to the change of the qiblah.",
+   "say": "Some of the Jews objected to the change of the qiblah."
+  },
+  "iman-1": {
+   "n": "Some Muslim men had died before the qiblah was changed, and their companions did not know what to say about their prayers.",
+   "say": "Some Muslim men had died before the qiblah was changed, and their companions did not know what to say about their prayers."
+  },
+  "sawm-1": {
+   "n": "If a fasting person slept before breaking his fast, he would not eat until the evening of the next day. Qays ibn Sirmah came back from his work and slept. By the middle of the next day he had fainted.",
+   "say": "If a fasting person slept before breaking his fast, he would not eat until the evening of the next day. Qays ibn Sirmah came back from his work and slept. By the middle of the next day he had fainted."
+  },
+  "sawm-3": {
+   "n": "Some men tied a white thread and a black thread to their legs and looked at them. Then they learned that what was meant was night and day.",
+   "say": "Some men tied a white thread and a black thread to their legs and looked at them. Then they learned that what was meant was night and day."
+  },
+  "qibla-5": {
+   "n": "From the Cave of Hira to this mosque, you have walked with the seerah step by step. And there are still many days ahead in Madinah.",
+   "say": "From the Cave of Hira to this mosque, you have walked with the seerah step by step. And there are still many days ahead in Madinah."
+  }
+ },
+ "finds": {
+  "masjid": {
+   "n": "The Prophet's Mosque",
+   "say": "This is the Prophet's Mosque as it was first built: small, with no minaret and no dome."
+  },
+  "ayyub": {
+   "n": "House of Abu Ayyub al-Ansari",
+   "say": "This is the house of Abu Ayyub al-Ansari. It had two floors. Its location here is approximate."
+  },
+  "labin": {
+   "n": "The brick-making place",
+   "say": "Here they made bricks to build the mosque, near the well of Abu Ayyub. The location is approximate."
+  },
+  "zulla": {
+   "n": "The shaded area",
+   "say": "This is the shaded area, the roofed part. It was on the north side, toward Jerusalem. Then the direction changed with the qiblah."
+  }
+ },
+ "n": "The new city"
+}

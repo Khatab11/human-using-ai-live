@@ -1,0 +1,200 @@
+{
+ "stops": {
+  "khuruj": {
+   "n": "Without an appointed meeting",
+   "t": "Ramadan, the second year of the Hijrah",
+   "h": []
+  },
+  "shura": {
+   "n": "Go forward, and we are with you",
+   "t": "Ramadan, the second year of the Hijrah",
+   "h": []
+  },
+  "adad": {
+   "n": "Three hundred and a thousand",
+   "t": "Ramadan, the second year of the Hijrah",
+   "h": []
+  },
+  "istiftah": {
+   "n": "The prayer of Abu Jahl",
+   "t": "The morning of Badr",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "dua": {
+   "n": "The prayer at Badr",
+   "t": "The day of Badr",
+   "h": [
+    "Umar said: So Allah sent down this verse"
+   ]
+  },
+  "takhfif": {
+   "n": "One facing two",
+   "t": "Badr",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "nasr": {
+   "n": "Allah gave you victory at Badr",
+   "t": "The day of Badr",
+   "h": [
+    "The verse mentions Badr by name"
+   ]
+  },
+  "sawad": {
+   "n": "Those who stayed with Quraysh",
+   "t": "Badr",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "anfal": {
+   "n": "Whose are the spoils?",
+   "t": "After the victory",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "asra": {
+   "n": "The captives",
+   "t": "After Badr",
+   "h": []
+  },
+  "fida": {
+   "n": "Two opinions on the captives",
+   "t": "After Badr",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "darar": {
+   "n": "Except those with a disability",
+   "t": "After Badr",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  }
+ },
+ "b": {
+  "khuruj-1": {
+   "n": "In the second year of the Hijrah, the Muslims set out from Madinah. The road drawn here is approximate.",
+   "say": "In the second year of the Hijrah, the Muslims set out from Madinah. The road drawn here is approximate."
+  },
+  "khuruj-2": {
+   "w": "Ka'b ibn Malik, may Allah be pleased with him",
+   "q": "The Messenger of Allah ﷺ went out only for the caravan of Quraysh, until Allah brought them and their enemy together without an appointed meeting.",
+   "say": "Ka'b ibn Malik, may Allah be pleased with him, said: The Messenger of Allah, peace and blessings be upon him, went out only for the caravan of Quraysh, until Allah brought them and their enemy together without an appointed meeting."
+  },
+  "khuruj-3": {
+   "n": "The caravan means the camels and what they carried. That is, they did not go out for a battle.",
+   "say": "The caravan means the camels and what they carried. That is, they did not go out for a battle."
+  },
+  "shura-1": {
+   "n": "The Prophet consulted his companions. Abu Bakr spoke, then Umar, and then one of the leaders of the Ansar stood up.",
+   "say": "The Prophet consulted his companions. Abu Bakr spoke, then Umar, and then one of the leaders of the Ansar stood up."
+  },
+  "shura-2": {
+   "w": "Sa'd ibn Ubadah, may Allah be pleased with him",
+   "q": "By the One in whose hand is my soul, if you commanded us to ride them into the sea, we would do so.",
+   "say": "Sa'd ibn Ubadah said: By the One in whose hand is my soul, if you commanded us to ride them into the sea, we would do so."
+  },
+  "shura-3": {
+   "w": "Al-Miqdad ibn al-Aswad, may Allah be pleased with him",
+   "q": "Go forward, and we are with you.",
+   "say": "And Al-Miqdad said: Go forward, and we are with you."
+  },
+  "shura-4": {
+   "n": "The Prophet was pleased by his words.",
+   "say": "The Prophet was pleased by his words."
+  },
+  "adad-1": {
+   "n": "This is Badr. Here the two armies met.",
+   "say": "This is Badr. Here the two armies met."
+  },
+  "adad-2": {
+   "w": "Al-Bara ibn Azib, may Allah be pleased with them both",
+   "q": "Three hundred and some ten more.",
+   "say": "The number of the Muslims, as Al-Bara ibn Azib mentioned, was: Three hundred and some ten more."
+  },
+  "adad-3": {
+   "n": "And the polytheists were a thousand.",
+   "say": "And the polytheists were a thousand."
+  },
+  "adad-4": {
+   "n": "The books of seerah say that the Muslims had seventy camels, which they rode in turns.",
+   "say": "The books of seerah say that the Muslims had seventy camels, which they rode in turns."
+  },
+  "istiftah-1": {
+   "n": "It is narrated that when the two armies met, Abu Jahl prayed against whichever side had done more to cut the ties of kinship. The defeat came upon his own army.",
+   "say": "It is narrated that when the two armies met, Abu Jahl prayed against whichever side had done more to cut the ties of kinship. The defeat came upon his own army."
+  },
+  "dua-1": {
+   "n": "The Prophet ﷺ faced the qiblah, stretched out his hands, and began calling on his Lord.",
+   "say": "The Prophet, peace and blessings be upon him, faced the qiblah, stretched out his hands, and began calling on his Lord."
+  },
+  "dua-2": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, fulfil for me what You promised me. O Allah, give me what You promised me. O Allah, if this group of the people of Islam perishes, You will not be worshipped on the earth.",
+   "say": "He, peace and blessings be upon him, said: O Allah, fulfil for me what You promised me. O Allah, give me what You promised me. O Allah, if this group of the people of Islam perishes, You will not be worshipped on the earth."
+  },
+  "dua-3": {
+   "n": "He kept praying until his cloak fell. Abu Bakr came and put the cloak back on him.",
+   "say": "He kept praying until his cloak fell. Abu Bakr came and put the cloak back on him."
+  },
+  "dua-4": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "O Prophet of Allah, enough of your pleading with your Lord. He will fulfil for you what He promised you.",
+   "say": "Abu Bakr said: O Prophet of Allah, enough of your pleading with your Lord. He will fulfil for you what He promised you."
+  },
+  "takhfif-1": {
+   "n": "It had been a duty that one should not flee from ten. That was hard on the Muslims, so the burden was lightened.",
+   "say": "It had been a duty that one should not flee from ten. That was hard on the Muslims, so the burden was lightened."
+  },
+  "nasr-1": {
+   "n": "The Muslims won, although they were fewer. Seventy of the polytheists were killed, and seventy were captured.",
+   "say": "The Muslims won, although they were fewer. Seventy of the polytheists were killed, and seventy were captured."
+  },
+  "nasr-3": {
+   "n": "As for Iblis appearing on the day of Badr in the form of Suraqah, it is a well-known report whose chain is not established.",
+   "say": "As for Iblis appearing on the day of Badr in the form of Suraqah, it is a well-known report whose chain is not established."
+  },
+  "sawad-1": {
+   "n": "Some Muslims were with the polytheists, adding to their numbers. An arrow would strike one of them, and he would die.",
+   "say": "Some Muslims were with the polytheists, adding to their numbers. An arrow would strike one of them, and he would die."
+  },
+  "anfal-1": {
+   "n": "They disagreed about the spoils. The young men said they were theirs, and the elders said they had been their support.",
+   "say": "They disagreed about the spoils. The young men said they were theirs, and the elders said they had been their support."
+  },
+  "asra-1": {
+   "n": "The Muslims returned with the captives. The Prophet remembered a man of Quraysh who had not accepted Islam, called Al-Mut'im ibn Adi. He had already died.",
+   "say": "The Muslims returned with the captives. The Prophet remembered a man of Quraysh who had not accepted Islam, called Al-Mut'im ibn Adi. He had already died."
+  },
+  "asra-2": {
+   "n": "He said that if he were alive and asked him for these captives, he would have released them for him.",
+   "say": "He said that if he were alive and asked him for these captives, he would have released them for him."
+  },
+  "fida-1": {
+   "n": "Abu Bakr advised taking ransom for the captives, and Umar disagreed. The Prophet ﷺ inclined to the opinion of Abu Bakr. The next day, Umar found the two of them weeping.",
+   "say": "Abu Bakr advised taking ransom for the captives, and Umar disagreed. The Prophet, peace and blessings be upon him, inclined to the opinion of Abu Bakr. The next day, Umar found the two of them weeping."
+  },
+  "darar-1": {
+   "w": "Ibn Umm Maktum, may Allah be pleased with him",
+   "q": "O Messenger of Allah, I am blind.",
+   "say": "When the merit of those who strive over those who stay behind came down, Ibn Umm Maktum said: O Messenger of Allah, I am blind."
+  },
+  "asra-3": {
+   "n": "A year later, Quraysh will return. In the next episode: a mountain, and fifty archers.",
+   "say": "A year later, Quraysh will return. In the next episode: a mountain, and fifty archers."
+  }
+ },
+ "finds": {
+  "badr": {
+   "n": "Badr",
+   "say": "This is Badr, southwest of Madinah. It is still called Badr to this day."
+  }
+ },
+ "n": "Badr"
+}

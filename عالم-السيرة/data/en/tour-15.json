@@ -1,0 +1,492 @@
+{
+ "stops": {
+  "t_maqam": {
+   "n": "Maqam Ibrahim",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_say": {
+   "n": "Between As-Safa and Al-Marwah",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_abwab": {
+   "n": "Houses by their doors",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_zad": {
+   "n": "Pilgrims without provisions",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_aswaq": {
+   "n": "The markets of the Hajj season",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_hums": {
+   "n": "From where the people move on",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_zina": {
+   "n": "Take your adornment",
+   "t": "Hajj",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_tahluka": {
+   "n": "Abu Ayyub corrects a reading",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_yatim": {
+   "n": "The orphan's food",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_mahid": {
+   "n": "A question about menstruation",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_harth": {
+   "n": "A saying with no basis",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_idda": {
+   "n": "The first waiting period",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_marratan": {
+   "n": "Divorce is twice",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_dirar": {
+   "n": "Do not keep them to harm them",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_maqil": {
+   "n": "Ma'qil and his sister",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_qinw": {
+   "n": "The poor bunch of dates",
+   "t": "Madinah",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_ansiba": {
+   "n": "Charity for a polytheist relative",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_samina": {
+   "n": "We hear and we obey",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_ashath": {
+   "n": "A dispute over land",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_tawba": {
+   "n": "Can I repent?",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_kitman": {
+   "n": "Pleased with what they hid",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_yatama": {
+   "n": "The orphan girl and her guardian",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation",
+    "The occasion of its revelation"
+   ]
+  },
+  "t_wali": {
+   "n": "The due of an orphan's guardian",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_karhan": {
+   "n": "A woman is not inherited",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_tamanni": {
+   "n": "Umm Salamah's question",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_sukara": {
+   "n": "Before wine was forbidden",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_ghunayma": {
+   "n": "He greeted them, and they killed him",
+   "t": "Place unknown",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_dir": {
+   "n": "The stolen armour",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_sulh": {
+   "n": "Reconciliation is better",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_kalala": {
+   "n": "Jabir in his illness",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_tayyibat": {
+   "n": "Good things are lawful",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_suaal": {
+   "n": "Questions that do not help",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_jam": {
+   "n": "The silver vessel",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_siqaya": {
+   "n": "Which deed is best?",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_hasanat": {
+   "n": "For all people",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_fatayat": {
+   "n": "Two servant girls complain",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_muslimat": {
+   "n": "Muslim men and Muslim women",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "t_mujadila": {
+   "n": "Allah has heard",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_zill": {
+   "n": "In the shade of the room",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_dayf": {
+   "n": "She put out the lamp",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_amal": {
+   "n": "The deeds Allah loves most",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_ir": {
+   "n": "A caravan on Friday",
+   "t": "Madinah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "t_azwaj": {
+   "n": "Their families kept them from migrating",
+   "t": "Madinah · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  }
+ },
+ "b": {
+  "t_maqam-1": {
+   "w": "Umar ibn al-Khattab, may Allah be pleased with him",
+   "q": "If only we would take Maqam Ibrahim as a place of prayer.",
+   "say": "Umar said to the Prophet, peace and blessings be upon him: If only we would take Maqam Ibrahim as a place of prayer."
+  },
+  "t_say-1": {
+   "n": "Before Islam, the Ansar felt uneasy about walking between As-Safa and Al-Marwah. When they accepted Islam, they asked the Prophet ﷺ about it.",
+   "say": "Before Islam, the Ansar felt uneasy about walking between As-Safa and Al-Marwah. When they accepted Islam, they asked the Prophet, peace and blessings be upon him, about it."
+  },
+  "t_abwab-1": {
+   "n": "When the Ansar came back from Hajj, they would not enter their houses by the doors, but from the back. A man entered by his door, and they criticised him for it.",
+   "say": "When the Ansar came back from Hajj, they would not enter their houses by the doors, but from the back. A man entered by his door, and they criticised him for it."
+  },
+  "t_zad-1": {
+   "n": "The people of Yemen used to go on Hajj without provisions, saying that they were relying on Allah. When they reached Makkah, they begged from people.",
+   "say": "The people of Yemen used to go on Hajj without provisions, saying that they were relying on Allah. When they reached Makkah, they begged from people."
+  },
+  "t_aswaq-1": {
+   "n": "Ukaz, Majannah and Dhul-Majaz were markets before Islam. The Muslims feared it was a sin to trade during the Hajj season.",
+   "say": "Ukaz, Majannah and Dhul-Majaz were markets before Islam. The Muslims feared it was a sin to trade during the Hajj season."
+  },
+  "t_hums-1": {
+   "n": "People used to stand at Arafat, except Quraysh, who stood at Al-Muzdalifah. When the verse came down, they returned to Arafat.",
+   "say": "People used to stand at Arafat, except Quraysh, who stood at Al-Muzdalifah. When the verse came down, they returned to Arafat."
+  },
+  "t_zina-1": {
+   "n": "Before Islam, some people used to walk around the Kaaba without clothes. Then the command to wear clothing came down.",
+   "say": "Before Islam, some people used to walk around the Kaaba without clothes. Then the command to wear clothing came down."
+  },
+  "t_tahluka-1": {
+   "n": "Abu Ayyub said that the verse came down about the Ansar. When the Muslims grew in number, some of them wanted to stay and take care of their property, and leave the expeditions.",
+   "say": "Abu Ayyub said that the verse came down about the Ansar. When the Muslims grew in number, some of them wanted to stay and take care of their property, and leave the expeditions."
+  },
+  "t_yatim-1": {
+   "n": "It is narrated that people feared consuming the property of orphans, so they kept the orphan's food apart from theirs. Some of it would be left over until it spoiled. That was hard on them.",
+   "say": "It is narrated that people feared consuming the property of orphans, so they kept the orphan's food apart from theirs. Some of it would be left over until it spoiled. That was hard on them."
+  },
+  "t_mahid-1": {
+   "n": "When a woman menstruated, the Jews would not eat with her or stay with her in the house. The companions asked the Prophet ﷺ about that.",
+   "say": "When a woman menstruated, the Jews would not eat with her or stay with her in the house. The companions asked the Prophet, peace and blessings be upon him, about that."
+  },
+  "t_harth-1": {
+   "n": "The Jews had a saying that linked the appearance of a child to what happens between husband and wife. The verse came down to reject this saying.",
+   "say": "The Jews had a saying that linked the appearance of a child to what happens between husband and wife. The verse came down to reject this saying."
+  },
+  "t_idda-1": {
+   "n": "Asma bint Yazid al-Ansariyyah was divorced when there was no waiting period for a divorced woman. She was the first about whom the waiting period for divorced women came down.",
+   "say": "Asma bint Yazid al-Ansariyyah was divorced when there was no waiting period for a divorced woman. She was the first about whom the waiting period for divorced women came down."
+  },
+  "t_marratan-1": {
+   "n": "It is narrated that a man could divorce and take back his wife without limit. A man threatened his wife that he would never let her go and never take her in. She complained to Aishah.",
+   "say": "It is narrated that a man could divorce and take back his wife without limit. A man threatened his wife that he would never let her go and never take her in. She complained to Aishah."
+  },
+  "t_dirar-1": {
+   "n": "It is narrated that a man would divorce his wife and then take her back without wanting her, to prolong her waiting period and harm her.",
+   "say": "It is narrated that a man would divorce his wife and then take her back without wanting her, to prolong her waiting period and harm her."
+  },
+  "t_maqil-1": {
+   "n": "A man divorced the sister of Ma'qil ibn Yasar, then came to propose to her again, and she wanted to return to him. Ma'qil refused. When the verse came down, he married her to him.",
+   "say": "A man divorced the sister of Ma'qil ibn Yasar, then came to propose to her again, and she wanted to return to him. Ma'qil refused. When the verse came down, he married her to him."
+  },
+  "t_qinw-1": {
+   "n": "It is narrated that the people of Madinah used to hang dates in the mosque for the people of As-Suffah, the poor who stayed there. Some would bring dates that were bad and broken.",
+   "say": "It is narrated that the people of Madinah used to hang dates in the mosque for the people of As-Suffah, the poor who stayed there. Some would bring dates that were bad and broken."
+  },
+  "t_ansiba-1": {
+   "n": "Muslims disliked giving anything to their polytheist relatives. They asked about it, and were given permission.",
+   "say": "Muslims disliked giving anything to their polytheist relatives. They asked about it, and were given permission."
+  },
+  "t_samina-1": {
+   "n": "A verse came down saying that Allah holds people to account for what is within themselves, and that was hard on the companions. The Prophet ﷺ told them to say: We hear and we obey. Then the lightening came down.",
+   "say": "A verse came down saying that Allah holds people to account for what is within themselves, and that was hard on the companions. The Prophet, peace and blessings be upon him, told them to say: We hear and we obey. Then the lightening came down."
+  },
+  "t_ashath-1": {
+   "n": "Al-Ash'ath ibn Qays had a dispute with a man over land, and he had no proof. He feared that his opponent would swear falsely and take his property.",
+   "say": "Al-Ash'ath ibn Qays had a dispute with a man over land, and he had no proof. He feared that his opponent would swear falsely and take his property."
+  },
+  "t_tawba-1": {
+   "n": "A man of the Ansar accepted Islam, then left it, then regretted it. He sent word to his people to ask the Prophet ﷺ: Can he repent? The verses came down, and he returned to Islam.",
+   "say": "A man of the Ansar accepted Islam, then left it, then regretted it. He sent word to his people to ask the Prophet, peace and blessings be upon him: Can he repent? The verses came down, and he returned to Islam."
+  },
+  "t_kitman-1": {
+   "n": "The Prophet ﷺ asked some of the People of the Book about something. They hid it and told him something else, and went out pleased, expecting to be thanked.",
+   "say": "The Prophet, peace and blessings be upon him, asked some of the People of the Book about something. They hid it and told him something else, and went out pleased, expecting to be thanked."
+  },
+  "t_yatama-1": {
+   "n": "An orphan girl would be in the care of her guardian. He would be drawn to her beauty and wealth, and want to marry her for less than the dowry due to her. They were forbidden to do that.",
+   "say": "An orphan girl would be in the care of her guardian. He would be drawn to her beauty and wealth, and want to marry her for less than the dowry due to her. They were forbidden to do that."
+  },
+  "t_yatama-3": {
+   "n": "Then people asked the Prophet ﷺ again after that.",
+   "say": "Then people asked the Prophet, peace and blessings be upon him, again after that."
+  },
+  "t_wali-1": {
+   "n": "It is narrated from Aishah that the verse came down about the one who cares for an orphan and manages his property: if he is poor, he may take from it what is fair.",
+   "say": "It is narrated from Aishah that the verse came down about the one who cares for an orphan and manages his property: if he is poor, he may take from it what is fair."
+  },
+  "t_karhan-1": {
+   "n": "Before Islam, when a man died, his family had more right to his wife than her own family. They would marry her off or prevent her from marrying. Then the prohibition of that came down.",
+   "say": "Before Islam, when a man died, his family had more right to his wife than her own family. They would marry her off or prevent her from marrying. Then the prohibition of that came down."
+  },
+  "t_tamanni-1": {
+   "n": "It is narrated that Umm Salamah said that men go out on expeditions and women do not, and that women have half the inheritance.",
+   "say": "It is narrated that Umm Salamah said that men go out on expeditions and women do not, and that women have half the inheritance."
+  },
+  "t_sukara-1": {
+   "n": "It is narrated that some people drank wine before it was forbidden. Then one of them led them in prayer, and made a mistake in the recitation.",
+   "say": "It is narrated that some people drank wine before it was forbidden. Then one of them led them in prayer, and made a mistake in the recitation."
+  },
+  "t_ghunayma-1": {
+   "n": "Some Muslims passed by a man with a few sheep, and he greeted them with peace. They killed him and took his sheep.",
+   "say": "Some Muslims passed by a man with a few sheep, and he greeted them with peace. They killed him and took his sheep."
+  },
+  "t_dir-1": {
+   "n": "It is narrated that weapons were stolen from the house of Rifa'ah, and the thief was from Banu Ubayriq. Their people defended them, until the one who complained was blamed. Then the Quran came down to make the truth clear.",
+   "say": "It is narrated that weapons were stolen from the house of Rifa'ah, and the thief was from Banu Ubayriq. Their people defended them, until the one who complained was blamed. Then the Quran came down to make the truth clear."
+  },
+  "t_sulh-1": {
+   "n": "Sawdah grew old, and feared that the Prophet ﷺ would part from her. So she gave her day to Aishah, and the Prophet accepted that from her.",
+   "say": "Sawdah grew old, and feared that the Prophet, peace and blessings be upon him, would part from her. So she gave her day to Aishah, and the Prophet accepted that from her."
+  },
+  "t_kalala-1": {
+   "n": "Jabir ibn Abdullah fell so ill that he lost consciousness. The Prophet ﷺ and Abu Bakr visited him, coming on foot. When he awoke he asked: What should he do with his wealth?",
+   "say": "Jabir ibn Abdullah fell so ill that he lost consciousness. The Prophet, peace and blessings be upon him, and Abu Bakr visited him, coming on foot. When he awoke he asked: What should he do with his wealth?"
+  },
+  "t_tayyibat-1": {
+   "n": "A man came to the Prophet ﷺ and told him that he had forbidden himself meat.",
+   "say": "A man came to the Prophet, peace and blessings be upon him, and told him that he had forbidden himself meat."
+  },
+  "t_suaal-1": {
+   "n": "Some people used to ask the Prophet ﷺ too many questions, until one man asked: Who is his father?",
+   "say": "Some people used to ask the Prophet, peace and blessings be upon him, too many questions, until one man asked: Who is his father?"
+  },
+  "t_jam-1": {
+   "n": "A man died on a journey, and Tamim ad-Dari and Adi were with him. When they returned, his family could not find a silver vessel. Later the vessel appeared in Makkah.",
+   "say": "A man died on a journey, and Tamim ad-Dari and Adi were with him. When they returned, his family could not find a silver vessel. Later the vessel appeared in Makkah."
+  },
+  "t_siqaya-1": {
+   "n": "Some men disagreed by the pulpit about the best deed: giving water to pilgrims, tending the Sacred Mosque, or jihad? Umar told them not to raise their voices.",
+   "say": "Some men disagreed by the pulpit about the best deed: giving water to pilgrims, tending the Sacred Mosque, or jihad? Umar told them not to raise their voices."
+  },
+  "t_hasanat-1": {
+   "n": "Abu al-Yasar came in regret over a sin and told the Prophet ﷺ about it. He thought that he was ruined.",
+   "say": "Abu al-Yasar came in regret over a sin and told the Prophet, peace and blessings be upon him, about it. He thought that he was ruined."
+  },
+  "t_hasanat-3": {
+   "w": "The Prophet ﷺ",
+   "q": "Rather, it is for all people.",
+   "say": "They asked: Is this for him alone? The Prophet, peace and blessings be upon him, said: Rather, it is for all people."
+  },
+  "t_fatayat-1": {
+   "n": "Abdullah ibn Ubayy used to force two slave girls of his into prostitution. They complained to the Prophet ﷺ, and the Quran came down forbidding that.",
+   "say": "Abdullah ibn Ubayy used to force two slave girls of his into prostitution. They complained to the Prophet, peace and blessings be upon him, and the Quran came down forbidding that."
+  },
+  "t_muslimat-1": {
+   "n": "It is narrated that women asked: Why are men mentioned, and women are not?",
+   "say": "It is narrated that women asked: Why are men mentioned, and women are not?"
+  },
+  "t_mujadila-1": {
+   "n": "A woman came to complain about her husband to the Prophet ﷺ. Aishah was in a corner of the house and could not hear what she was saying.",
+   "say": "A woman came to complain about her husband to the Prophet, peace and blessings be upon him. Aishah was in a corner of the house and could not hear what she was saying."
+  },
+  "t_zill-1": {
+   "n": "The Prophet ﷺ asked a man why he and his companions were insulting him. The man went and brought them, and they swore that they had not said it and had not done it.",
+   "say": "The Prophet, peace and blessings be upon him, asked a man why he and his companions were insulting him. The man went and brought them, and they swore that they had not said it and had not done it."
+  },
+  "t_dayf-1": {
+   "n": "A man of the Ansar hosted a guest of the Prophet ﷺ, with nothing in his house but his children's food. His wife put out the lamp, they both pretended to eat, and they spent the night hungry.",
+   "say": "A man of the Ansar hosted a guest of the Prophet, peace and blessings be upon him, with nothing in his house but his children's food. His wife put out the lamp, they both pretended to eat, and they spent the night hungry."
+  },
+  "t_amal-1": {
+   "n": "A few of the companions sat together, wishing they knew which deeds Allah loves most, so that they could do them.",
+   "say": "A few of the companions sat together, wishing they knew which deeds Allah loves most, so that they could do them."
+  },
+  "t_ir-1": {
+   "n": "A caravan arrived in Madinah on a Friday, and people went out to it. Only twelve men stayed with the Prophet ﷺ.",
+   "say": "A caravan arrived in Madinah on a Friday, and people went out to it. Only twelve men stayed with the Prophet, peace and blessings be upon him."
+  },
+  "t_azwaj-1": {
+   "n": "It is narrated that some men accepted Islam in Makkah, and their families kept them from migrating. When they did migrate and found that others were ahead of them in knowledge, they wanted to punish their families.",
+   "say": "It is narrated that some men accepted Islam in Makkah, and their families kept them from migrating. When they did migrate and found that others were ahead of them in knowledge, they wanted to punish their families."
+  }
+ },
+ "finds": {},
+ "n": "Stories of the verses"
+}

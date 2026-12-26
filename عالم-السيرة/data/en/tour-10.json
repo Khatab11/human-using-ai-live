@@ -1,0 +1,259 @@
+{
+ "stops": {
+  "nakhl": {
+   "n": "The palms of Banu an-Nadir",
+   "t": "The fourth year of the Hijrah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "ikrah": {
+   "n": "No compulsion in religion",
+   "t": "After Banu an-Nadir left",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "khamr": {
+   "n": "Will you then stop?",
+   "t": "Madinah · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "sikak": {
+   "n": "The day the wine was poured out",
+   "t": "The day wine was forbidden",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "zayd": {
+   "n": "Zayd and Zaynab",
+   "t": "Around the fifth year of the Hijrah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "hijab": {
+   "n": "Guests who stayed too long",
+   "t": "The day of Zaynab's wedding feast",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "aazz": {
+   "n": "A boy who told the truth",
+   "t": "On an expedition · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "tayammum": {
+   "n": "Aishah's necklace and tayammum",
+   "t": "On a journey · place approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "iqd": {
+   "n": "The lost necklace",
+   "t": "The fifth year of the Hijrah, most likely",
+   "h": []
+  },
+  "ifk": {
+   "n": "A month of sorrow",
+   "t": "After the return",
+   "h": []
+  },
+  "baraa": {
+   "n": "Aishah's innocence",
+   "t": "A month later",
+   "h": [
+    "Aishah said: Allah sent down the ten verses about my innocence. This is the first of them"
+   ]
+  },
+  "afw": {
+   "n": "Do you not love that Allah forgive you?",
+   "t": "After her innocence was declared",
+   "h": [
+    "Aishah said: Allah sent it down when Abu Bakr swore"
+   ]
+  },
+  "khandaq10": {
+   "n": "A cold morning",
+   "t": "The fifth year of the Hijrah, or the fourth",
+   "h": []
+  },
+  "kudya": {
+   "n": "I am coming down",
+   "t": "The days of the trench",
+   "h": []
+  },
+  "ahzab": {
+   "n": "When hearts reached the throats",
+   "t": "The days of the siege",
+   "h": [
+    "Aishah said: That was on the day of the trench"
+   ]
+  }
+ },
+ "b": {
+  "nakhl-1": {
+   "n": "The Muslims besieged Banu an-Nadir and were ordered to cut down the palm trees. They cut some and left some. Then they wanted to ask: Is there any sin on them?",
+   "say": "The Muslims besieged Banu an-Nadir and were ordered to cut down the palm trees. They cut some and left some. Then they wanted to ask: Is there any sin on them?"
+  },
+  "ikrah-1": {
+   "n": "When Banu an-Nadir left, there were sons of the Ansar with them who had been raised in Judaism before Islam. Their families wanted to hold them back.",
+   "say": "When Banu an-Nadir left, there were sons of the Ansar with them who had been raised in Judaism before Islam. Their families wanted to hold them back."
+  },
+  "khamr-1": {
+   "n": "Sa'd ibn Abi Waqqas drank wine with some people before it was forbidden. They began to boast, and a man struck him and wounded him. He told the Prophet ﷺ, and the prohibition came down.",
+   "say": "Sa'd ibn Abi Waqqas drank wine with some people before it was forbidden. They began to boast, and a man struck him and wounded him. He told the Prophet, peace and blessings be upon him, and the prohibition came down."
+  },
+  "sikak-1": {
+   "n": "A caller announced that wine had been forbidden. People poured it out until it ran in the streets of Madinah. Then they asked about those who had died before that and had drunk it.",
+   "say": "A caller announced that wine had been forbidden. People poured it out until it ran in the streets of Madinah. Then they asked about those who had died before that and had drunk it."
+  },
+  "zayd-1": {
+   "w": "The Prophet ﷺ",
+   "q": "Fear Allah, and keep your wife.",
+   "say": "Zayd ibn Harithah came complaining about his wife Zaynab. The Prophet, peace and blessings be upon him, said to him: Fear Allah, and keep your wife."
+  },
+  "hijab-1": {
+   "n": "When the Prophet ﷺ married Zaynab, he invited people to eat. They ate, and then some of them sat talking and stayed long.",
+   "say": "When the Prophet, peace and blessings be upon him, married Zaynab, he invited people to eat. They ate, and then some of them sat talking and stayed long."
+  },
+  "aazz-1": {
+   "n": "On an expedition, Zayd ibn Arqam heard Abdullah ibn Ubayy say that he would drive the Muslims out of Madinah. Ibn Ubayy denied it and swore an oath, and Zayd was saddened. Then what confirmed his words came down.",
+   "say": "On an expedition, Zayd ibn Arqam heard Abdullah ibn Ubayy say that he would drive the Muslims out of Madinah. Ibn Ubayy denied it and swore an oath, and Zayd was saddened. Then what confirmed his words came down."
+  },
+  "tayammum-1": {
+   "n": "On a journey, a necklace of Aishah's was lost. The people stopped to look for it, and they had no water. Then the verse of tayammum came down, cleansing with clean earth.",
+   "say": "On a journey, a necklace of Aishah's was lost. The people stopped to look for it, and they had no water. Then the verse of tayammum came down, cleansing with clean earth."
+  },
+  "tayammum-3": {
+   "w": "Usayd ibn Hudayr, may Allah be pleased with him",
+   "q": "This is not the first of your blessings, O family of Abu Bakr.",
+   "say": "Usayd ibn Hudayr said: This is not the first of your blessings, O family of Abu Bakr."
+  },
+  "iqd-1": {
+   "n": "Aishah, the wife of the Prophet, was with him on a journey. On the way back, near Madinah, her necklace was lost, and she went to look for it.",
+   "say": "Aishah, the wife of the Prophet, was with him on a journey. On the way back, near Madinah, her necklace was lost, and she went to look for it."
+  },
+  "iqd-2": {
+   "n": "The army left, thinking she was in her howdah, the covered seat on top of the camel.",
+   "say": "The army left, thinking she was in her howdah, the covered seat on top of the camel."
+  },
+  "iqd-3": {
+   "n": "Safwan ibn al-Mu'attal, who was walking behind the army, found her. He seated her on his camel and brought her back.",
+   "say": "Safwan ibn al-Mu'attal, who was walking behind the army, found her. He seated her on his camel and brought her back."
+  },
+  "iqd-4": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "By Allah, we did not speak a single word.",
+   "say": "Aishah, may Allah be pleased with her, said: By Allah, we did not speak a single word."
+  },
+  "ifk-1": {
+   "n": "The hypocrites said false things about her, and it spread among the people. This is what is called Al-Ifk, the lie.",
+   "say": "The hypocrites said false things about her, and it spread among the people. This is what is called Al-Ifk, the lie."
+  },
+  "ifk-2": {
+   "w": "The Prophet ﷺ",
+   "q": "By Allah, I have known nothing of my family but good.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: By Allah, I have known nothing of my family but good."
+  },
+  "ifk-3": {
+   "n": "Aishah was ill for a month, not knowing what was being said. Then she found out.",
+   "say": "Aishah was ill for a month, not knowing what was being said. Then she found out."
+  },
+  "ifk-4": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "I wept that night until morning, and my tears would not stop.",
+   "say": "She said: I wept that night until morning, and my tears would not stop."
+  },
+  "baraa-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "But by Allah, I did not think that Allah would send down revelation about me that would be recited.",
+   "say": "She said: But by Allah, I did not think that Allah would send down revelation about me that would be recited."
+  },
+  "baraa-2": {
+   "n": "Then the revelation came down.",
+   "say": "Then the revelation came down."
+  },
+  "baraa-3": {
+   "w": "The Prophet ﷺ",
+   "q": "O Aishah, Allah has declared your innocence.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said to her: O Aishah, Allah has declared your innocence."
+  },
+  "afw-1": {
+   "n": "Abu Bakr, the father of Aishah, used to support a poor relative of his. This relative had taken part in the talk. So Abu Bakr swore that he would no longer support him.",
+   "say": "Abu Bakr, the father of Aishah, used to support a poor relative of his. This relative had taken part in the talk. So Abu Bakr swore that he would no longer support him."
+  },
+  "afw-3": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "Yes, by Allah, I love that Allah forgive me.",
+   "say": "Abu Bakr said: Yes, by Allah, I love that Allah forgive me."
+  },
+  "afw-4": {
+   "n": "And he went back to supporting him.",
+   "say": "And he went back to supporting him."
+  },
+  "khandaq10-1": {
+   "n": "Quraysh and other tribes gathered to attack Madinah. So the Muslims dug a trench to its north.",
+   "say": "Quraysh and other tribes gathered to attack Madinah. So the Muslims dug a trench to its north."
+  },
+  "khandaq10-2": {
+   "w": "Anas ibn Malik, may Allah be pleased with him",
+   "q": "The Messenger of Allah ﷺ went out to the trench, and there were the Muhajirun and the Ansar, digging on a cold morning.",
+   "say": "Anas said: The Messenger of Allah, peace and blessings be upon him, went out to the trench, and there were the Muhajirun and the Ansar, digging on a cold morning."
+  },
+  "khandaq10-3": {
+   "n": "They were tired and hungry.",
+   "say": "They were tired and hungry."
+  },
+  "khandaq10-4": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, the true life is the life of the Hereafter, so forgive the Ansar and the Muhajirun.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O Allah, the true life is the life of the Hereafter, so forgive the Ansar and the Muhajirun."
+  },
+  "kudya-1": {
+   "w": "Jabir ibn Abdullah, may Allah be pleased with them both",
+   "q": "On the day of the trench we were digging, and a very hard rock stood in our way.",
+   "say": "Jabir ibn Abdullah said: On the day of the trench we were digging, and a very hard rock stood in our way."
+  },
+  "kudya-2": {
+   "n": "That is, a rock they could not break.",
+   "say": "That is, a rock they could not break."
+  },
+  "kudya-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I am coming down.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I am coming down."
+  },
+  "kudya-4": {
+   "n": "He went down, hungry as they were, and struck the rock, and it became like sand.",
+   "say": "He went down, hungry as they were, and struck the rock, and it became like sand."
+  },
+  "ahzab-1": {
+   "n": "The attackers arrived and besieged Madinah. The fear was intense.",
+   "say": "The attackers arrived and besieged Madinah. The fear was intense."
+  },
+  "ahzab-3": {
+   "n": "Then the wind came, and they left.",
+   "say": "Then the wind came, and they left."
+  },
+  "ahzab-4": {
+   "w": "The Prophet ﷺ",
+   "q": "Now we will go out to them, and they will not come out to us. We will march to them.",
+   "say": "The Prophet, peace and blessings be upon him, said: Now we will go out to them, and they will not come out to us. We will march to them."
+  }
+ },
+ "finds": {
+  "khandaq": {
+   "n": "The Trench",
+   "say": "Here was the line of the trench. It is approximate. It closed off the open side to the north of Madinah."
+  }
+ },
+ "n": "From Banu an-Nadir to the Trench"
+}

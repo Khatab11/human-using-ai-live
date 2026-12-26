@@ -1,0 +1,235 @@
+{
+ "stops": {
+  "khawf": {
+   "n": "The prayer of fear",
+   "t": "Usfan · place approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "umra": {
+   "n": "We have come for Umrah",
+   "t": "Dhul-Qa'dah, the sixth year of the Hijrah",
+   "h": [
+    "The verse mentions the pledge under the tree"
+   ]
+  },
+  "fidya": {
+   "n": "Ka'b ibn Ujrah shaves his head",
+   "t": "Al-Hudaybiyah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "sulh": {
+   "n": "Write: Muhammad, son of Abdullah",
+   "t": "Dhul-Qa'dah, the sixth year of the Hijrah",
+   "h": [
+    "Anas said: The victory is Al-Hudaybiyah"
+   ]
+  },
+  "kaffa": {
+   "n": "Eighty men from the mountain",
+   "t": "Al-Hudaybiyah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "muhajirat": {
+   "n": "Believing women are not sent back",
+   "t": "After the treaty",
+   "h": [
+    "The occasion of its revelation",
+    "The occasion of its revelation"
+   ]
+  },
+  "hiraql": {
+   "n": "A letter to Heraclius",
+   "t": "During the truce",
+   "h": [
+    "The verse was written in the letter, and is not an occasion of revelation"
+   ]
+  },
+  "suaal": {
+   "n": "The questions of Heraclius",
+   "t": "In Jerusalem",
+   "h": []
+  },
+  "khaybar": {
+   "n": "Better than red camels",
+   "t": "Muharram, the seventh year of the Hijrah, disputed",
+   "h": []
+  },
+  "safina": {
+   "n": "The people of the ship",
+   "t": "After Khaybar",
+   "h": []
+  },
+  "muta": {
+   "n": "One of the swords of Allah",
+   "t": "The eighth year of the Hijrah",
+   "h": []
+  }
+ },
+ "b": {
+  "khawf-1": {
+   "n": "It is narrated that the Prophet ﷺ and his companions were at Usfan, facing polytheists who wanted to attack them while they prayed. So one row prayed, while another row kept guard.",
+   "say": "It is narrated that the Prophet, peace and blessings be upon him, and his companions were at Usfan, facing polytheists who wanted to attack them while they prayed. So one row prayed, while another row kept guard."
+  },
+  "umra-1": {
+   "n": "In the sixth year of the Hijrah, the Muslims set out for Makkah to perform Umrah. Quraysh blocked them, so they camped here, at Al-Hudaybiyah.",
+   "say": "In the sixth year of the Hijrah, the Muslims set out for Makkah to perform Umrah. Quraysh blocked them, so they camped here, at Al-Hudaybiyah."
+  },
+  "umra-2": {
+   "w": "The Prophet ﷺ",
+   "q": "We have not come to fight anyone. We have come to perform Umrah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: We have not come to fight anyone. We have come to perform Umrah."
+  },
+  "umra-3": {
+   "w": "Jabir ibn Abdullah, may Allah be pleased with them both",
+   "q": "We were one thousand four hundred.",
+   "say": "Jabir said: We were one thousand four hundred."
+  },
+  "umra-4": {
+   "n": "And they pledged themselves to the Prophet under a tree.",
+   "say": "And they pledged themselves to the Prophet under a tree."
+  },
+  "fidya-1": {
+   "n": "Ka'b ibn Ujrah was in the state of ihram, and lice were troubling his head. The Prophet ﷺ permitted him to shave it and give something in compensation.",
+   "say": "Ka'b ibn Ujrah was in the state of ihram, and lice were troubling his head. The Prophet, peace and blessings be upon him, permitted him to shave it and give something in compensation."
+  },
+  "sulh-1": {
+   "n": "Then Suhayl ibn Amr came from Quraysh to write a treaty. He objected to the words: Messenger of Allah.",
+   "say": "Then Suhayl ibn Amr came from Quraysh to write a treaty. He objected to the words: Messenger of Allah."
+  },
+  "sulh-2": {
+   "w": "The Prophet ﷺ",
+   "q": "By Allah, I am the Messenger of Allah, even if you deny me. Write: Muhammad, son of Abdullah.",
+   "say": "The Prophet, peace and blessings be upon him, said: By Allah, I am the Messenger of Allah, even if you deny me. Write: Muhammad, son of Abdullah."
+  },
+  "sulh-3": {
+   "n": "They agreed that the Muslims would go back this year, and perform Umrah the next year. Many of them were saddened.",
+   "say": "They agreed that the Muslims would go back this year, and perform Umrah the next year. Many of them were saddened."
+  },
+  "sulh-4": {
+   "w": "Umm Salamah, may Allah be pleased with her",
+   "q": "Go out, and do not say a word to any of them until you have sacrificed your camel and called your barber to shave you.",
+   "say": "Umm Salamah advised the Prophet to begin with himself. She said: Go out, and do not say a word to any of them until you have sacrificed your camel and called your barber to shave you."
+  },
+  "sulh-5": {
+   "n": "He did so, and the people rose and did the same.",
+   "say": "He did so, and the people rose and did the same."
+  },
+  "kaffa-1": {
+   "n": "Eighty armed men came down from the mountain of At-Tan'im, wanting to take the Muslims by surprise. They were captured without fighting, and the Prophet ﷺ let them live.",
+   "say": "Eighty armed men came down from the mountain of At-Tan'im, wanting to take the Muslims by surprise. They were captured without fighting, and the Prophet, peace and blessings be upon him, let them live."
+  },
+  "muhajirat-1": {
+   "n": "Umm Kulthum bint Uqbah came as a migrant, and her family asked for her to be returned to them.",
+   "say": "Umm Kulthum bint Uqbah came as a migrant, and her family asked for her to be returned to them."
+  },
+  "muhajirat-3": {
+   "n": "The polytheists refused to pay the Muslims the dowries of the wives who had gone to them, so the verse after it came down.",
+   "say": "The polytheists refused to pay the Muslims the dowries of the wives who had gone to them, so the verse after it came down."
+  },
+  "hiraql-1": {
+   "n": "During the truce, the Prophet wrote to Heraclius, the ruler of the Romans, calling him to Islam. Heraclius was far to the north, in Jerusalem.",
+   "say": "During the truce, the Prophet wrote to Heraclius, the ruler of the Romans, calling him to Islam. Heraclius was far to the north, in Jerusalem."
+  },
+  "hiraql-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Peace be upon whoever follows guidance.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said in the letter: Peace be upon whoever follows guidance."
+  },
+  "suaal-1": {
+   "n": "Abu Sufyan was there for trade, and he had not yet accepted Islam. Heraclius asked him many questions about the Prophet.",
+   "say": "Abu Sufyan was there for trade, and he had not yet accepted Islam. Heraclius asked him many questions about the Prophet."
+  },
+  "suaal-2": {
+   "w": "Heraclius, ruler of the Romans",
+   "q": "Did you ever accuse him of lying before he said what he said?",
+   "say": "Heraclius said: Did you ever accuse him of lying before he said what he said?"
+  },
+  "suaal-3": {
+   "n": "Abu Sufyan said: No.",
+   "say": "Abu Sufyan said: No."
+  },
+  "suaal-4": {
+   "w": "Heraclius, ruler of the Romans",
+   "q": "I know that he would not refrain from lying about people, and then lie about Allah.",
+   "say": "Heraclius said: I know that he would not refrain from lying about people, and then lie about Allah."
+  },
+  "khaybar-1": {
+   "n": "In the seventh year, the Muslims set out for Khaybar, north of Madinah, beyond the edge of this map.",
+   "say": "In the seventh year, the Muslims set out for Khaybar, north of Madinah, beyond the edge of this map."
+  },
+  "khaybar-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Tomorrow I will give this banner to a man through whom Allah will grant victory. He loves Allah and His Messenger, and Allah and His Messenger love him.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Tomorrow I will give this banner to a man through whom Allah will grant victory. He loves Allah and His Messenger, and Allah and His Messenger love him."
+  },
+  "khaybar-3": {
+   "n": "In the morning he gave it to Ali ibn Abi Talib, and instructed him to call them to Islam first.",
+   "say": "In the morning he gave it to Ali ibn Abi Talib, and instructed him to call them to Islam first."
+  },
+  "khaybar-4": {
+   "w": "The Prophet ﷺ",
+   "q": "By Allah, that Allah guide one man through you is better for you than having red camels.",
+   "say": "He, peace and blessings be upon him, said: By Allah, that Allah guide one man through you is better for you than having red camels."
+  },
+  "khaybar-5": {
+   "n": "Red camels were the most precious wealth of the Arabs.",
+   "say": "Red camels were the most precious wealth of the Arabs."
+  },
+  "safina-1": {
+   "n": "At that time, Ja'far ibn Abi Talib and those with him came back from Abyssinia, by ship, after many years.",
+   "say": "At that time, Ja'far ibn Abi Talib and those with him came back from Abyssinia, by ship, after many years."
+  },
+  "safina-2": {
+   "n": "Umar said to Asma bint Umays, who was one of them, that they had been ahead of them in migrating to Madinah. She was upset, and told the Prophet.",
+   "say": "Umar said to Asma bint Umays, who was one of them, that they had been ahead of them in migrating to Madinah. She was upset, and told the Prophet."
+  },
+  "safina-3": {
+   "w": "The Prophet ﷺ",
+   "q": "He has no greater right to me than you. He and his companions have one migration, and you, the people of the ship, have two.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: He has no greater right to me than you. He and his companions have one migration, and you, the people of the ship, have two."
+  },
+  "safina-4": {
+   "n": "A migration to Abyssinia, and a migration to Madinah.",
+   "say": "A migration to Abyssinia, and a migration to Madinah."
+  },
+  "muta-1": {
+   "n": "In the eighth year, an army set out for Mu'tah, far to the north. The Prophet chose three commanders for it.",
+   "say": "In the eighth year, an army set out for Mu'tah, far to the north. The Prophet chose three commanders for it."
+  },
+  "muta-2": {
+   "w": "The Prophet ﷺ",
+   "q": "If Zayd is killed, then Ja'far. And if Ja'far is killed, then Abdullah ibn Rawahah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: If Zayd is killed, then Ja'far. And if Ja'far is killed, then Abdullah ibn Rawahah."
+  },
+  "muta-3": {
+   "n": "All three were killed. The Prophet told the people here in Madinah before the news arrived, and his eyes were filled with tears.",
+   "say": "All three were killed. The Prophet told the people here in Madinah before the news arrived, and his eyes were filled with tears."
+  },
+  "muta-4": {
+   "w": "The Prophet ﷺ",
+   "q": "The banner was taken by one of the swords of Allah, until Allah granted them victory.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: The banner was taken by one of the swords of Allah, until Allah granted them victory."
+  },
+  "muta-5": {
+   "n": "He is Khalid ibn al-Walid.",
+   "say": "He is Khalid ibn al-Walid."
+  },
+  "muta-6": {
+   "n": "In the next episode: the return to Makkah.",
+   "say": "In the next episode: the return to Makkah."
+  }
+ },
+ "finds": {
+  "hudaybiya": {
+   "n": "Al-Hudaybiyah",
+   "say": "This is Al-Hudaybiyah, west of Makkah. As for the place of the tree, we do not know it."
+  }
+ },
+ "n": "Al-Hudaybiyah and the letters"
+}

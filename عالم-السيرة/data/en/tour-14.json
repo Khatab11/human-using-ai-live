@@ -1,0 +1,176 @@
+{
+ "stops": {
+  "arafa": {
+   "n": "The sermon at Arafah",
+   "t": "Dhul-Hijjah, the tenth year of the Hijrah",
+   "h": []
+  },
+  "ishhad": {
+   "n": "O Allah, bear witness",
+   "t": "The day of Arafah",
+   "h": []
+  },
+  "ikmal": {
+   "n": "Today I have completed your religion",
+   "t": "The day of Arafah, a Friday",
+   "h": [
+    "Umar said: It came down at Arafah on a Friday"
+   ]
+  },
+  "nahr": {
+   "n": "Let those present tell those absent",
+   "t": "The day of sacrifice",
+   "h": []
+  },
+  "takhyir": {
+   "n": "Why did Abu Bakr weep?",
+   "t": "Rabi al-Awwal, the eleventh year of the Hijrah",
+   "h": []
+  },
+  "sitr": {
+   "n": "The curtain",
+   "t": "Dawn on Monday",
+   "h": []
+  },
+  "rafiq": {
+   "n": "With the Highest Companion",
+   "t": "Monday",
+   "h": []
+  },
+  "hayy": {
+   "n": "Living, and does not die",
+   "t": "Monday",
+   "h": [
+    "Abu Bakr recited it on the day of the Prophet's death. It is not an occasion of revelation"
+   ]
+  },
+  "khitam": {
+   "n": "And the Quran remains",
+   "t": "To this day",
+   "h": []
+  }
+ },
+ "b": {
+  "arafa-1": {
+   "n": "In the tenth year, the Prophet ﷺ performed Hajj, and many people performed it with him. At Arafah, he spoke to them.",
+   "say": "In the tenth year, the Prophet, peace and blessings be upon him, performed Hajj, and many people performed it with him. At Arafah, he spoke to them."
+  },
+  "arafa-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Your blood and your property are sacred to one another, as sacred as this day of yours, in this month of yours, in this land of yours.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Your blood and your property are sacred to one another, as sacred as this day of yours, in this month of yours, in this land of yours."
+  },
+  "arafa-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I have left among you that which, if you hold fast to it, you will never go astray: the Book of Allah.",
+   "say": "And he, peace and blessings be upon him, said: I have left among you that which, if you hold fast to it, you will never go astray: the Book of Allah."
+  },
+  "ishhad-1": {
+   "n": "Then he asked them what they would say about him.",
+   "say": "Then he asked them what they would say about him."
+  },
+  "ishhad-2": {
+   "w": "The people at Arafah",
+   "q": "We bear witness that you have conveyed the message, fulfilled your trust, and given sincere counsel.",
+   "say": "They said: We bear witness that you have conveyed the message, fulfilled your trust, and given sincere counsel."
+  },
+  "ishhad-3": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, bear witness.",
+   "say": "He, peace and blessings be upon him, said: O Allah, bear witness."
+  },
+  "ikmal-1": {
+   "n": "On that day, in this place, a verse of Surah Al-Ma'idah came down.",
+   "say": "On that day, in this place, a verse of Surah Al-Ma'idah came down."
+  },
+  "ikmal-3": {
+   "n": "This sentence came in the middle of a verse about lawful and unlawful food.",
+   "say": "This sentence came in the middle of a verse about lawful and unlawful food."
+  },
+  "nahr-1": {
+   "n": "The next day, the day of Eid, he spoke to them again.",
+   "say": "The next day, the day of Eid, he spoke to them again."
+  },
+  "nahr-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Let the one who is present tell the one who is absent.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Let the one who is present tell the one who is absent."
+  },
+  "nahr-3": {
+   "n": "That is: whoever attended and heard should tell those who did not.",
+   "say": "That is: whoever attended and heard should tell those who did not."
+  },
+  "takhyir-1": {
+   "n": "They returned to Madinah. One day, the Prophet spoke in the mosque.",
+   "say": "They returned to Madinah. One day, the Prophet spoke in the mosque."
+  },
+  "takhyir-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Allah gave a servant the choice between this world and what is with Him, and he chose what is with Allah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Allah gave a servant the choice between this world and what is with Him, and he chose what is with Allah."
+  },
+  "takhyir-3": {
+   "n": "Abu Bakr wept. Some of them did not understand why he was weeping.",
+   "say": "Abu Bakr wept. Some of them did not understand why he was weeping."
+  },
+  "takhyir-4": {
+   "w": "Abu Sa'id al-Khudri, may Allah be pleased with him",
+   "q": "The Messenger of Allah ﷺ was that servant, and Abu Bakr was the most knowing of us.",
+   "say": "Abu Sa'id al-Khudri said: The Messenger of Allah, peace and blessings be upon him, was that servant, and Abu Bakr was the most knowing of us."
+  },
+  "sitr-1": {
+   "n": "The Prophet ﷺ fell ill, and asked permission to stay in the house of Aishah. It is this house, beside the mosque.",
+   "say": "The Prophet, peace and blessings be upon him, fell ill, and asked permission to stay in the house of Aishah. It is this house, beside the mosque."
+  },
+  "sitr-2": {
+   "n": "Abu Bakr was leading the people in prayer. At dawn on Monday, the curtain of the room was drawn aside.",
+   "say": "Abu Bakr was leading the people in prayer. At dawn on Monday, the curtain of the room was drawn aside."
+  },
+  "sitr-3": {
+   "n": "The Prophet looked at them as they stood in rows in prayer, and he smiled. Then he let the curtain fall.",
+   "say": "The Prophet looked at them as they stood in rows in prayer, and he smiled. Then he let the curtain fall."
+  },
+  "rafiq-1": {
+   "n": "On that day came his last words.",
+   "say": "On that day came his last words."
+  },
+  "rafiq-2": {
+   "w": "The Prophet ﷺ",
+   "q": "With the Highest Companion.",
+   "say": "He, peace and blessings be upon him, said: With the Highest Companion."
+  },
+  "rafiq-3": {
+   "n": "And the Messenger of Allah ﷺ passed away. He was sixty-three years old.",
+   "say": "And the Messenger of Allah, peace and blessings be upon him, passed away. He was sixty-three years old."
+  },
+  "hayy-1": {
+   "n": "Abu Bakr went out to the people while Umar was speaking to them, and they gathered around Abu Bakr.",
+   "say": "Abu Bakr went out to the people while Umar was speaking to them, and they gathered around Abu Bakr."
+  },
+  "hayy-2": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "Whoever among you worshipped Muhammad ﷺ, Muhammad ﷺ has died. And whoever worshipped Allah, Allah is living and does not die.",
+   "say": "Abu Bakr said: Whoever among you worshipped Muhammad, peace and blessings be upon him, Muhammad, peace and blessings be upon him, has died. And whoever worshipped Allah, Allah is living and does not die."
+  },
+  "hayy-4": {
+   "w": "Abdullah ibn Abbas, may Allah be pleased with them both",
+   "q": "By Allah, it was as if people did not know that Allah had sent down the verse until Abu Bakr recited it.",
+   "say": "Ibn Abbas said: By Allah, it was as if people did not know that Allah had sent down the verse until Abu Bakr recited it."
+  },
+  "khitam-1": {
+   "n": "The story began in a small cave on a mountain, with one word: Read.",
+   "say": "The story began in a small cave on a mountain, with one word: Read."
+  },
+  "khitam-2": {
+   "n": "What you heard here is a little of much more. So go back to the sources, and read.",
+   "say": "What you heard here is a little of much more. So go back to the sources, and read."
+  }
+ },
+ "finds": {
+  "aisha": {
+   "n": "Aishah's room",
+   "say": "This is Aishah's room. The Prophet was ill in it, passed away in it, and was buried in it."
+  }
+ },
+ "n": "The farewell"
+}

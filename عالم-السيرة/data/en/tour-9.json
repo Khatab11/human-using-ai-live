@@ -1,0 +1,235 @@
+{
+ "stops": {
+  "jabal": {
+   "n": "A mountain that loves us",
+   "t": "North of Madinah",
+   "h": []
+  },
+  "rujuu": {
+   "n": "Allah was their protector",
+   "t": "Shawwal, the third year of the Hijrah",
+   "h": [
+    "Jabir said: This verse came down about us"
+   ]
+  },
+  "fiatayn": {
+   "n": "Two views of those who turned back",
+   "t": "Shawwal, the third year",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "rumat": {
+   "n": "Do not leave your place",
+   "t": "The start of the day of Uhud",
+   "h": []
+  },
+  "ghanima": {
+   "n": "Have you forgotten?",
+   "t": "The middle of the day",
+   "h": []
+  },
+  "nadr": {
+   "n": "Men who were true",
+   "t": "When the Muslims were scattered",
+   "h": [
+    "Anas said: We used to think it came down about him and those like him"
+   ]
+  },
+  "jurh": {
+   "n": "Water for the wounded",
+   "t": "The end of the day of Uhud",
+   "h": []
+  },
+  "laysa": {
+   "n": "The matter is not yours to decide",
+   "t": "The day of Uhud",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "nida": {
+   "n": "Allah is higher and more majestic",
+   "t": "After the fighting",
+   "h": []
+  },
+  "shuhada9": {
+   "n": "Alive with their Lord",
+   "t": "After Uhud",
+   "h": [
+    "Ibn Abbas said: It came down about the martyrs of Uhud"
+   ]
+  },
+  "mithl": {
+   "n": "But if you are patient",
+   "t": "It came down on the day Makkah was opened",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "hamra": {
+   "n": "They went out despite their wounds",
+   "t": "The day after Uhud · place approximate",
+   "h": [
+    "The occasion of its revelation",
+    "The occasion of its revelation"
+   ]
+  },
+  "mirath": {
+   "n": "The two daughters of Sa'd",
+   "t": "After Uhud",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "kawthar": {
+   "n": "Ka'b ibn al-Ashraf in Makkah",
+   "t": "After Uhud · time approximate",
+   "h": [
+    "Narrated as the occasion of its revelation",
+    "Narrated as the occasion of its revelation"
+   ]
+  }
+ },
+ "b": {
+  "jabal-1": {
+   "n": "This is Mount Uhud, north of Madinah.",
+   "say": "This is Mount Uhud, north of Madinah."
+  },
+  "jabal-2": {
+   "w": "The Prophet ﷺ",
+   "q": "This is a mountain that loves us, and we love it.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: This is a mountain that loves us, and we love it."
+  },
+  "jabal-3": {
+   "n": "By this mountain came one of the hardest days for the Muslims.",
+   "say": "By this mountain came one of the hardest days for the Muslims."
+  },
+  "rujuu-1": {
+   "n": "The Muslims went out to meet Quraysh. On the way, some people turned back and left them.",
+   "say": "The Muslims went out to meet Quraysh. On the way, some people turned back and left them."
+  },
+  "rujuu-2": {
+   "n": "The books of seerah say that those who remained were seven hundred, and that Quraysh were three thousand.",
+   "say": "The books of seerah say that those who remained were seven hundred, and that Quraysh were three thousand."
+  },
+  "rujuu-3": {
+   "n": "Two clans of the Ansar almost turned back too, but they stood firm.",
+   "say": "Two clans of the Ansar almost turned back too, but they stood firm."
+  },
+  "fiatayn-1": {
+   "n": "Some people turned back on the road. It is narrated that the companions differed about them: one group wanted to fight them, and the other did not.",
+   "say": "Some people turned back on the road. It is narrated that the companions differed about them: one group wanted to fight them, and the other did not."
+  },
+  "rumat-1": {
+   "n": "This is a small hill in front of Uhud. The Prophet ﷺ placed fifty archers on it, led by Abdullah ibn Jubayr.",
+   "say": "This is a small hill in front of Uhud. The Prophet, peace and blessings be upon him, placed fifty archers on it, led by Abdullah ibn Jubayr."
+  },
+  "rumat-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Even if you see birds snatching us away, do not leave this place of yours until I send for you.",
+   "say": "He, peace and blessings be upon him, said to them: Even if you see birds snatching us away, do not leave this place of yours until I send for you."
+  },
+  "rumat-3": {
+   "n": "That is: stay here, whether we win or lose.",
+   "say": "That is: stay here, whether we win or lose."
+  },
+  "ghanima-1": {
+   "n": "The fighting began, and Quraysh fell back. The archers thought the battle was over and wanted to come down.",
+   "say": "The fighting began, and Quraysh fell back. The archers thought the battle was over and wanted to come down."
+  },
+  "ghanima-2": {
+   "w": "Abdullah ibn Jubayr, may Allah be pleased with him",
+   "q": "Have you forgotten what the Messenger of Allah ﷺ said to you?",
+   "say": "Their leader said: Have you forgotten what the Messenger of Allah, peace and blessings be upon him, said to you?"
+  },
+  "ghanima-3": {
+   "n": "They left their place. Then the battle turned, and seventy of the Muslims were killed.",
+   "say": "They left their place. Then the battle turned, and seventy of the Muslims were killed."
+  },
+  "nadr-1": {
+   "n": "Many people scattered. But Anas ibn an-Nadr went forward, and fought until he was killed.",
+   "say": "Many people scattered. But Anas ibn an-Nadr went forward, and fought until he was killed."
+  },
+  "nadr-2": {
+   "w": "Anas ibn Malik, may Allah be pleased with him",
+   "q": "We used to think that this verse came down about him and those like him.",
+   "say": "Anas ibn Malik, his nephew, said: We used to think that this verse came down about him and those like him."
+  },
+  "jurh-1": {
+   "n": "The Prophet ﷺ was wounded that day. Ali brought water, and Fatimah washed the wound.",
+   "say": "The Prophet, peace and blessings be upon him, was wounded that day. Ali brought water, and Fatimah washed the wound."
+  },
+  "jurh-2": {
+   "n": "Aishah and Umm Sulaym carried the waterskins, gave people to drink, then went back and filled them again.",
+   "say": "Aishah and Umm Sulaym carried the waterskins, gave people to drink, then went back and filled them again."
+  },
+  "laysa-1": {
+   "w": "The Prophet ﷺ",
+   "q": "How can a people succeed who have wounded their prophet and broken his tooth, while he calls them to Allah?",
+   "say": "The Prophet, peace and blessings be upon him, was struck on his head. He was wiping away the blood and saying: How can a people succeed who have wounded their prophet and broken his tooth, while he calls them to Allah?"
+  },
+  "nida-1": {
+   "n": "Abu Sufyan, the leader of Quraysh, stood asking: Are the Prophet, Abu Bakr and Umar dead? Then he shouted the name of his idol.",
+   "say": "Abu Sufyan, the leader of Quraysh, stood asking: Are the Prophet, Abu Bakr and Umar dead? Then he shouted the name of his idol."
+  },
+  "nida-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Say: Allah is higher and more majestic.",
+   "say": "The Prophet, peace and blessings be upon him, said to his companions: Say: Allah is higher and more majestic."
+  },
+  "nida-3": {
+   "n": "Then he shouted the name of another idol.",
+   "say": "Then he shouted the name of another idol."
+  },
+  "nida-4": {
+   "w": "The Prophet ﷺ",
+   "q": "Say: Allah is our protector, and you have no protector.",
+   "say": "He, peace and blessings be upon him, said: Say: Allah is our protector, and you have no protector."
+  },
+  "shuhada9-1": {
+   "n": "Here the martyrs of Uhud were buried. Among them were Hamzah, the uncle of the Prophet, and Mus'ab ibn Umayr, who taught the people of Madinah the Quran.",
+   "say": "Here the martyrs of Uhud were buried. Among them were Hamzah, the uncle of the Prophet, and Mus'ab ibn Umayr, who taught the people of Madinah the Quran."
+  },
+  "shuhada9-2": {
+   "w": "Abd ar-Rahman ibn Awf, may Allah be pleased with him",
+   "q": "Mus'ab ibn Umayr was killed, and he was better than me. He was shrouded in a cloak. If his head was covered, his feet showed, and if his feet were covered, his head showed.",
+   "say": "Abd ar-Rahman ibn Awf said: Mus'ab ibn Umayr was killed, and he was better than me. He was shrouded in a cloak. If his head was covered, his feet showed, and if his feet were covered, his head showed."
+  },
+  "mithl-1": {
+   "n": "It is narrated that after Uhud, the Ansar resolved to answer Quraysh with even more. On the day Makkah was opened, the command came down for justice and patience.",
+   "say": "It is narrated that after Uhud, the Ansar resolved to answer Quraysh with even more. On the day Makkah was opened, the command came down for justice and patience."
+  },
+  "hamra-1": {
+   "n": "The Prophet ﷺ feared that Quraysh would return, and asked who would go out after them. Seventy men went, among them Abu Bakr and Az-Zubayr, until they reached Hamra al-Asad.",
+   "say": "The Prophet, peace and blessings be upon him, feared that Quraysh would return, and asked who would go out after them. Seventy men went, among them Abu Bakr and Az-Zubayr, until they reached Hamra al-Asad."
+  },
+  "mirath-1": {
+   "n": "It is narrated that the wife of Sa'd ibn ar-Rabi came with her two daughters. Their father had been martyred at Uhud, and their uncle had taken all the wealth. When the verse came down, the Prophet ﷺ gave them back their right.",
+   "say": "It is narrated that the wife of Sa'd ibn ar-Rabi came with her two daughters. Their father had been martyred at Uhud, and their uncle had taken all the wealth. When the verse came down, the Prophet, peace and blessings be upon him, gave them back their right."
+  },
+  "kawthar-1": {
+   "n": "It is narrated that Ka'b ibn al-Ashraf, one of the Jews of Madinah, came to Makkah. Quraysh asked him: Are they better, or the Prophet ﷺ? He favoured them over him.",
+   "say": "It is narrated that Ka'b ibn al-Ashraf, one of the Jews of Madinah, came to Makkah. Quraysh asked him: Are they better, or the Prophet, peace and blessings be upon him? He favoured them over him."
+  },
+  "shuhada9-4": {
+   "n": "The story did not end at Uhud. In the next episode: a lost necklace, and a trench around Madinah.",
+   "say": "The story did not end at Uhud. In the next episode: a lost necklace, and a trench around Madinah."
+  }
+ },
+ "finds": {
+  "uhud": {
+   "n": "Mount Uhud",
+   "say": "This is Mount Uhud, to the north of the Prophet's Mosque."
+  },
+  "rumah": {
+   "n": "The Archers' Hill (Aynayn)",
+   "say": "This is the Archers' Hill. Whoever stands on it sees the ground between it and Uhud."
+  },
+  "shuhada": {
+   "n": "The martyrs of Uhud",
+   "say": "Here are the graves of the martyrs of Uhud."
+  }
+ },
+ "n": "Uhud"
+}

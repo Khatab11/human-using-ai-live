@@ -1,0 +1,316 @@
+{
+ "stops": {
+  "dar": {
+   "n": "The land of your migration",
+   "t": "After the Second Pledge of Al-Aqabah",
+   "h": []
+  },
+  "rislik": {
+   "n": "Take your time",
+   "t": "Four months before the Hijrah",
+   "h": []
+  },
+  "makr": {
+   "n": "The plot of Quraysh",
+   "t": "Shortly before the Hijrah",
+   "h": [
+    "A Madinan verse that recalls this plot"
+   ]
+  },
+  "idhn": {
+   "n": "Your company, O Messenger of Allah",
+   "t": "Safar or Rabi al-Awwal, year 1 of the Hijrah",
+   "h": []
+  },
+  "nitaq": {
+   "n": "She of the two belts",
+   "t": "The day of departure",
+   "h": []
+  },
+  "wadaa": {
+   "n": "The most beloved land",
+   "t": "On leaving Makkah",
+   "h": []
+  },
+  "ghar": {
+   "n": "Three nights in the cave",
+   "t": "Three nights",
+   "h": []
+  },
+  "thani": {
+   "n": "The second of two",
+   "t": "In the cave",
+   "h": [
+    "The verse speaks directly of the cave and the companion"
+   ]
+  },
+  "quhafa": {
+   "n": "Stones under a cloth",
+   "t": "After Abu Bakr left",
+   "h": []
+  },
+  "sahil": {
+   "n": "The coastal road",
+   "t": "After three nights",
+   "h": []
+  },
+  "suraqa": {
+   "n": "Suraqah",
+   "t": "On the road",
+   "h": []
+  },
+  "wusul": {
+   "n": "Here is the fortune you await",
+   "t": "A Monday in Rabi al-Awwal, year 1",
+   "h": []
+  }
+ },
+ "b": {
+  "dar-1": {
+   "n": "After the pledge, the Prophet ﷺ came to know where the Muslims would migrate.",
+   "say": "After the pledge, the Prophet, peace and blessings be upon him, came to know where the Muslims would migrate."
+  },
+  "dar-2": {
+   "w": "The Prophet ﷺ",
+   "q": "I have been shown the land of your migration: a place of palm trees between two tracts of black stone.",
+   "say": "The Prophet, peace and blessings be upon him, said to the Muslims: I have been shown the land of your migration: a place of palm trees between two tracts of black stone."
+  },
+  "dar-3": {
+   "n": "This is the description of Madinah: palm trees, with black rocky land on both sides.",
+   "say": "This is the description of Madinah: palm trees, with black rocky land on both sides."
+  },
+  "dar-4": {
+   "n": "So the Muslims left for it, group after group. Among them were Bilal, Sa'd and Ammar, and then Umar with twenty others.",
+   "say": "So the Muslims left for it, group after group. Among them were Bilal, Sa'd and Ammar, and then Umar with twenty others."
+  },
+  "rislik-1": {
+   "n": "Abu Bakr prepared to migrate as well.",
+   "say": "Abu Bakr prepared to migrate as well."
+  },
+  "rislik-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Take your time, for I hope that I will be given permission.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said to him: Take your time, for I hope that I will be given permission."
+  },
+  "rislik-3": {
+   "n": "Abu Bakr understood that the Prophet was waiting for permission from Allah, so he stayed in order to go with him.",
+   "say": "Abu Bakr understood that the Prophet was waiting for permission from Allah, so he stayed in order to go with him."
+  },
+  "rislik-4": {
+   "n": "He prepared two camels, and kept feeding them for four months.",
+   "say": "He prepared two camels, and kept feeding them for four months."
+  },
+  "makr-1": {
+   "n": "Quraysh feared that the Prophet would join his companions. So they consulted: should they imprison him, kill him, or drive him out?",
+   "say": "Quraysh feared that the Prophet would join his companions. So they consulted: should they imprison him, kill him, or drive him out?"
+  },
+  "makr-3": {
+   "n": "On the night of departure, Ali put on the Prophet's garment and slept in his place.",
+   "say": "On the night of departure, Ali put on the Prophet's garment and slept in his place."
+  },
+  "makr-4": {
+   "n": "As for Iblis attending in the form of an old man, it is well known, but its chain is not established.",
+   "say": "As for Iblis attending in the form of an old man, it is well known, but its chain is not established."
+  },
+  "idhn-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "One day, while we were sitting in the house of Abu Bakr at the height of noon...",
+   "say": "Aishah, may Allah be pleased with her, said: One day, while we were sitting in the house of Abu Bakr at the height of noon..."
+  },
+  "idhn-2": {
+   "n": "The Prophet ﷺ came at an hour when he did not usually come to them. He asked permission, and entered.",
+   "say": "The Prophet, peace and blessings be upon him, came at an hour when he did not usually come to them. He asked permission, and entered."
+  },
+  "idhn-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I have been given permission to leave.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I have been given permission to leave."
+  },
+  "idhn-4": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "Your company, O Messenger of Allah, may my father be given in ransom for you.",
+   "say": "Abu Bakr said: Your company, O Messenger of Allah, may my father be given in ransom for you."
+  },
+  "idhn-5": {
+   "n": "That is: I want to go with you. The Prophet answered him: Yes.",
+   "say": "That is: I want to go with you. The Prophet answered him: Yes."
+  },
+  "idhn-6": {
+   "n": "Abu Bakr offered him one of the two camels, but the Prophet would take it only for its price.",
+   "say": "Abu Bakr offered him one of the two camels, but the Prophet would take it only for its price."
+  },
+  "nitaq-1": {
+   "w": "Asma bint Abi Bakr, may Allah be pleased with them both",
+   "q": "I prepared food for the journey of the Prophet ﷺ and Abu Bakr when they set out for Madinah.",
+   "say": "Asma said: I prepared food for the journey of the Prophet, peace and blessings be upon him, and Abu Bakr when they set out for Madinah."
+  },
+  "nitaq-2": {
+   "w": "Asma bint Abi Bakr, may Allah be pleased with them both",
+   "q": "I find nothing to tie it with except my belt.",
+   "say": "Then she said to her father: I find nothing to tie it with except my belt."
+  },
+  "nitaq-3": {
+   "n": "It was a belt of cloth. She tore it in two and tied the food with it. So she was called: she of the two belts.",
+   "say": "It was a belt of cloth. She tore it in two and tied the food with it. So she was called: she of the two belts."
+  },
+  "nitaq-4": {
+   "n": "Abu Bakr and the Prophet hired a skilled guide who knew the roads. He was not a Muslim, but they trusted him.",
+   "say": "Abu Bakr and the Prophet hired a skilled guide who knew the roads. He was not a Muslim, but they trusted him."
+  },
+  "wadaa-1": {
+   "n": "The Prophet ﷺ stood at Al-Hazwarah, a place in Makkah.",
+   "say": "The Prophet, peace and blessings be upon him, stood at Al-Hazwarah, a place in Makkah."
+  },
+  "wadaa-2": {
+   "w": "The Prophet ﷺ",
+   "q": "By Allah, you are the best of Allah's land, and the most beloved of Allah's land to Allah. Had I not been driven out of you, I would not have left.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: By Allah, you are the best of Allah's land, and the most beloved of Allah's land to Allah. Had I not been driven out of you, I would not have left."
+  },
+  "wadaa-3": {
+   "n": "He was speaking to Makkah, his home that he had been driven out of.",
+   "say": "He was speaking to Makkah, his home that he had been driven out of."
+  },
+  "ghar-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Then the Messenger of Allah ﷺ and Abu Bakr reached a cave in Mount Thawr, and hid in it for three nights.",
+   "say": "Aishah, may Allah be pleased with her, said: Then the Messenger of Allah, peace and blessings be upon him, and Abu Bakr reached a cave in Mount Thawr, and hid in it for three nights."
+  },
+  "ghar-2": {
+   "n": "Mount Thawr is south of Makkah, while Madinah is to its north.",
+   "say": "Mount Thawr is south of Makkah, while Madinah is to its north."
+  },
+  "ghar-3": {
+   "n": "Abdullah, the son of Abu Bakr, used to spend the night with them and bring them the news of Quraysh.",
+   "say": "Abdullah, the son of Abu Bakr, used to spend the night with them and bring them the news of Quraysh."
+  },
+  "ghar-4": {
+   "n": "And Amir ibn Fuhayrah used to bring the sheep at night, so they could drink their milk.",
+   "say": "And Amir ibn Fuhayrah used to bring the sheep at night, so they could drink their milk."
+  },
+  "thani-1": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "If one of them looked beneath his feet, he would see us.",
+   "say": "Abu Bakr, may Allah be pleased with him, said to the Prophet while they were in the cave: If one of them looked beneath his feet, he would see us."
+  },
+  "thani-2": {
+   "w": "The Prophet ﷺ",
+   "q": "What do you think, Abu Bakr, of two when Allah is the third with them?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: What do you think, Abu Bakr, of two when Allah is the third with them?"
+  },
+  "thani-4": {
+   "n": "We do not draw a spider or two doves, because some hadith scholars said that nothing about them is authentic.",
+   "say": "We do not draw a spider or two doves, because some hadith scholars said that nothing about them is authentic."
+  },
+  "quhafa-1": {
+   "n": "In Makkah, Abu Quhafah, the father of Abu Bakr, came in to his grandchildren. He had lost his sight, and he feared that Abu Bakr had taken all his wealth.",
+   "say": "In Makkah, Abu Quhafah, the father of Abu Bakr, came in to his grandchildren. He had lost his sight, and he feared that Abu Bakr had taken all his wealth."
+  },
+  "quhafa-2": {
+   "w": "Asma bint Abi Bakr, may Allah be pleased with them both",
+   "q": "I took some stones and put them in a niche in the house where my father used to keep his money.",
+   "say": "Asma said: I took some stones and put them in a niche in the house where my father used to keep his money."
+  },
+  "quhafa-3": {
+   "n": "Then she covered them with a cloth and placed her grandfather's hand on it, and he was reassured.",
+   "say": "Then she covered them with a cloth and placed her grandfather's hand on it, and he was reassured."
+  },
+  "quhafa-4": {
+   "w": "Abu Quhafah",
+   "q": "No harm, then. If he has left you this, he has done well.",
+   "say": "He said: No harm, then. If he has left you this, he has done well."
+  },
+  "sahil-1": {
+   "n": "Then the guide took them by the coastal road. The line here is approximate, from the books of seerah.",
+   "say": "Then the guide took them by the coastal road. The line here is approximate, from the books of seerah."
+  },
+  "sahil-2": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "We travelled through our night and into the next day, until it was full noon and the road was empty, with no one passing.",
+   "say": "Abu Bakr as-Siddiq, may Allah be pleased with him, said: We travelled through our night and into the next day, until it was full noon and the road was empty, with no one passing."
+  },
+  "sahil-3": {
+   "n": "They found a rock that had shade. Abu Bakr levelled the ground with his hand, so the Prophet ﷺ could sleep.",
+   "say": "They found a rock that had shade. Abu Bakr levelled the ground with his hand, so the Prophet, peace and blessings be upon him, could sleep."
+  },
+  "sahil-4": {
+   "n": "A shepherd passed with his sheep and milked for them. Abu Bakr did not wake the Prophet, but waited until he awoke.",
+   "say": "A shepherd passed with his sheep and milked for them. Abu Bakr did not wake the Prophet, but waited until he awoke."
+  },
+  "sahil-5": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "He drank, until I was content.",
+   "say": "Then Abu Bakr said: He drank, until I was content."
+  },
+  "suraqa-1": {
+   "n": "Quraysh offered great wealth to whoever killed or captured either of them. So Suraqah ibn Malik rode out on his horse after them.",
+   "say": "Quraysh offered great wealth to whoever killed or captured either of them. So Suraqah ibn Malik rode out on his horse after them."
+  },
+  "suraqa-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Do not grieve. Allah is with us.",
+   "say": "The Prophet, peace and blessings be upon him, said to Abu Bakr: Do not grieve. Allah is with us."
+  },
+  "suraqa-3": {
+   "w": "Suraqah ibn Malik, may Allah be pleased with him",
+   "q": "The front legs of my horse sank into the ground up to the knees.",
+   "say": "Suraqah said later: The front legs of my horse sank into the ground up to the knees."
+  },
+  "suraqa-4": {
+   "n": "He asked for safety and offered them provisions. They asked nothing of him except to keep their news hidden.",
+   "say": "He asked for safety and offered them provisions. They asked nothing of him except to keep their news hidden."
+  },
+  "suraqa-5": {
+   "n": "So he went back turning people away from them, after he had been chasing them.",
+   "say": "So he went back turning people away from them, after he had been chasing them."
+  },
+  "wusul-1": {
+   "n": "In Madinah, the Muslims used to go out every morning and wait until the heat grew strong.",
+   "say": "In Madinah, the Muslims used to go out every morning and wait until the heat grew strong."
+  },
+  "wusul-2": {
+   "n": "One day, after they had returned to their homes, a Jewish man saw them from the top of a fort and called out.",
+   "say": "One day, after they had returned to their homes, a Jewish man saw them from the top of a fort and called out."
+  },
+  "wusul-3": {
+   "w": "A Jewish man of Madinah",
+   "q": "O Arabs, here is the good fortune you are waiting for!",
+   "say": "He said at the top of his voice: O Arabs, here is the good fortune you are waiting for!"
+  },
+  "wusul-4": {
+   "n": "They hurried to receive him, and he stayed in Quba.",
+   "say": "They hurried to receive him, and he stayed in Quba."
+  },
+  "wusul-5": {
+   "w": "The people of Madinah",
+   "q": "The Prophet of Allah has come.",
+   "say": "The people were saying: The Prophet of Allah has come."
+  },
+  "wusul-6": {
+   "n": "As for the song, the full moon rose over us, it is well known, but its chain is not authentic.",
+   "say": "As for the song, the full moon rose over us, it is well known, but its chain is not authentic."
+  },
+  "wusul-7": {
+   "n": "The journey of the Hijrah has ended. In the next episode: a new city begins.",
+   "say": "The journey of the Hijrah has ended. In the next episode: a new city begins."
+  }
+ },
+ "finds": {
+  "hazwara": {
+   "n": "The market of Al-Hazwarah",
+   "say": "This is Al-Hazwarah. The Prophet stood here as he spoke to Makkah."
+  },
+  "thawr": {
+   "n": "Mount Thawr",
+   "say": "This is Mount Thawr, south of Makkah, in the opposite direction from Madinah."
+  },
+  "cave": {
+   "n": "The Cave of Thawr",
+   "say": "This is the place of the cave, near the summit of Mount Thawr."
+  },
+  "quba": {
+   "n": "Quba: Banu Amr ibn Awf",
+   "say": "This is Quba, south of Madinah. It is the first place where the Prophet stayed, and the Mosque of Quba was built here."
+  }
+ },
+ "n": "The migration to Madinah"
+}

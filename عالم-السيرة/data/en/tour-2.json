@@ -1,0 +1,373 @@
+{
+ "stops": {
+  "bayt": {
+   "n": "The first believing home",
+   "t": "The start of the call",
+   "h": []
+  },
+  "duha": {
+   "n": "Two nights without prayer",
+   "t": "Early in the mission, exact time disputed",
+   "h": [
+    "The opening of Surah Ad-Duha came down"
+   ]
+  },
+  "siddiq": {
+   "n": "Abu Bakr said: He speaks the truth",
+   "t": "Early in the call",
+   "h": []
+  },
+  "thulth": {
+   "n": "A third of Islam",
+   "t": "Early in the call",
+   "h": []
+  },
+  "umm": {
+   "n": "Sa'd and his mother",
+   "t": "Early in the call",
+   "h": [
+    "It came down about Sa'd and his mother"
+   ]
+  },
+  "eight": {
+   "n": "Only eight",
+   "t": "Early in the call",
+   "h": []
+  },
+  "ghanam": {
+   "n": "The young shepherd",
+   "t": "Early in the call",
+   "h": []
+  },
+  "sirr": {
+   "n": "A man comes asking",
+   "t": "While the call was still secret",
+   "h": []
+  },
+  "arqam": {
+   "n": "The house of Al-Arqam",
+   "t": "While the call was still secret",
+   "h": []
+  },
+  "ghareeb": {
+   "n": "A stranger by Zamzam",
+   "t": "Early in the call",
+   "h": []
+  },
+  "warah": {
+   "n": "Follow me",
+   "t": "Right after that",
+   "h": []
+  },
+  "jahr": {
+   "n": "In front of Quraysh",
+   "t": "Right after that",
+   "h": []
+  },
+  "dimad": {
+   "n": "He came to heal, and believed",
+   "t": "Early in the call, time approximate",
+   "h": []
+  }
+ },
+ "b": {
+  "bayt-1": {
+   "n": "The call began in this house. Khadijah, may Allah be pleased with her, was the first to believe.",
+   "say": "The call began in this house. Khadijah, may Allah be pleased with her, was the first to believe."
+  },
+  "bayt-2": {
+   "n": "Ali ibn Abi Talib, may Allah be pleased with him, was living in the care of the Prophet ﷺ. Ibn Hajar considered it most likely that he was ten years old.",
+   "say": "Ali ibn Abi Talib, may Allah be pleased with him, was living in the care of the Prophet, peace and blessings be upon him. Ibn Hajar considered it most likely that he was ten years old."
+  },
+  "bayt-3": {
+   "n": "Zayd ibn Harithah, may Allah be pleased with him, the freed servant of the Prophet ﷺ, was among the first to accept Islam. As for the order of those who came after Khadijah, scholars differed.",
+   "say": "Zayd ibn Harithah, may Allah be pleased with him, the freed servant of the Prophet, peace and blessings be upon him, was among the first to accept Islam. As for the order of those who came after Khadijah, scholars differed."
+  },
+  "duha-1": {
+   "w": "Jundub ibn Sufyan, may Allah be pleased with him",
+   "q": "The Messenger of Allah ﷺ fell ill, and did not rise for prayer for two or three nights.",
+   "say": "Jundub ibn Sufyan, may Allah be pleased with him, said: The Messenger of Allah, peace and blessings be upon him, fell ill, and did not rise for prayer for two or three nights."
+  },
+  "duha-2": {
+   "n": "The Prophet ﷺ used to stand in prayer at night, reciting the Quran.",
+   "say": "The Prophet, peace and blessings be upon him, used to stand in prayer at night, reciting the Quran."
+  },
+  "duha-3": {
+   "n": "Then a woman came and claimed that the one who brought him the revelation had left him. Ibn Hajar mentioned that she was Umm Jamil, the wife of Abu Lahab.",
+   "say": "Then a woman came and claimed that the one who brought him the revelation had left him. Ibn Hajar mentioned that she was Umm Jamil, the wife of Abu Lahab."
+  },
+  "duha-5": {
+   "n": "The verses answered what had been said: his Lord had not left him, and did not hate him.",
+   "say": "The verses answered what had been said: his Lord had not left him, and did not hate him."
+  },
+  "siddiq-1": {
+   "w": "The Prophet ﷺ",
+   "q": "Allah sent me to you, and you said: You lie. But Abu Bakr said: He speaks the truth. And he supported me with himself and his wealth.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Allah sent me to you, and you said: You lie. But Abu Bakr said: He speaks the truth. And he supported me with himself and his wealth."
+  },
+  "siddiq-2": {
+   "n": "The Prophet ﷺ said these words years later. Ibn Kathir took them as evidence that Abu Bakr, may Allah be pleased with him, was the first person to accept Islam.",
+   "say": "The Prophet, peace and blessings be upon him, said these words years later. Ibn Kathir took them as evidence that Abu Bakr, may Allah be pleased with him, was the first person to accept Islam."
+  },
+  "siddiq-3": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "I never knew my parents except as followers of this religion. Not a day passed without the Messenger of Allah ﷺ coming to us at both ends of the day, morning and evening.",
+   "say": "Aishah, may Allah be pleased with her, said: I never knew my parents except as followers of this religion. Not a day passed without the Messenger of Allah, peace and blessings be upon him, coming to us at both ends of the day, morning and evening."
+  },
+  "siddiq-4": {
+   "n": "That is, from the time she was old enough to understand, her father and mother were Muslims, and the Prophet ﷺ visited them every day, at its beginning and its end.",
+   "say": "That is, from the time she was old enough to understand, her father and mother were Muslims, and the Prophet, peace and blessings be upon him, visited them every day, at its beginning and its end."
+  },
+  "thulth-1": {
+   "w": "Sa'd ibn Abi Waqqas, may Allah be pleased with him",
+   "q": "No one accepted Islam except on the day I accepted it. And for seven days I remained a third of Islam.",
+   "say": "Sa'd ibn Abi Waqqas, may Allah be pleased with him, said: No one accepted Islam except on the day I accepted it. And for seven days I remained a third of Islam."
+  },
+  "thulth-2": {
+   "n": "That is, for seven days he believed that there were only three Muslims, and he was one of them.",
+   "say": "That is, for seven days he believed that there were only three Muslims, and he was one of them."
+  },
+  "umm-1": {
+   "w": "Mus'ab ibn Sa'd, from his father",
+   "q": "The mother of Sa'd swore that she would never speak to him until he left his religion, and that she would not eat or drink. She said: You claim that Allah has commanded you to be good to your parents. I am your mother, and I command you to do this.",
+   "say": "Mus'ab ibn Sa'd narrated from his father: The mother of Sa'd swore that she would never speak to him until he left his religion, and that she would not eat or drink. She said: You claim that Allah has commanded you to be good to your parents. I am your mother, and I command you to do this."
+  },
+  "umm-2": {
+   "w": "Mus'ab ibn Sa'd, from his father",
+   "q": "She stayed that way for three days, until she fainted from exhaustion. Then a son of hers called Umarah got up and gave her water.",
+   "say": "He said: She stayed that way for three days, until she fainted from exhaustion. Then a son of hers called Umarah got up and gave her water."
+  },
+  "umm-4": {
+   "n": "Kindness to parents is a duty, but they are not obeyed in associating partners with Allah. Muslim's narration also includes words from Surah Luqman. Al-Muzayni considered it most likely that the occasion belongs to the verse of Surah Al-Ankabut.",
+   "say": "Kindness to parents is a duty, but they are not obeyed in associating partners with Allah. Muslim's narration also includes words from Surah Luqman. Al-Muzayni considered it most likely that the occasion belongs to the verse of Surah Al-Ankabut."
+  },
+  "eight-1": {
+   "w": "Ammar ibn Yasir, may Allah be pleased with him",
+   "q": "I saw the Messenger of Allah ﷺ when there was no one with him but five slaves, two women, and Abu Bakr.",
+   "say": "Ammar ibn Yasir, may Allah be pleased with him, said: I saw the Messenger of Allah, peace and blessings be upon him, when there was no one with him but five slaves, two women, and Abu Bakr."
+  },
+  "eight-2": {
+   "n": "Here they are in front of you: five slaves, two women, and Abu Bakr.",
+   "say": "Here they are in front of you: five slaves, two women, and Abu Bakr."
+  },
+  "eight-3": {
+   "n": "The hadith names only Abu Bakr. Ibn Hajar tried to identify the slaves. He said they were Bilal, Zayd, Amir ibn Fuhayrah and Abu Fukayhah, and that the fifth may be Shuqran.",
+   "say": "The hadith names only Abu Bakr. Ibn Hajar tried to identify the slaves. He said they were Bilal, Zayd, Amir ibn Fuhayrah and Abu Fukayhah, and that the fifth may be Shuqran."
+  },
+  "eight-4": {
+   "n": "As for the two women, in his view they were Khadijah, and with her Umm Ayman or Sumayyah.",
+   "say": "As for the two women, in his view they were Khadijah, and with her Umm Ayman or Sumayyah."
+  },
+  "ghanam-1": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "I was herding sheep for Uqbah ibn Abi Mu'ayt, and the Messenger of Allah ﷺ and Abu Bakr passed by me.",
+   "say": "Abdullah ibn Mas'ud, may Allah be pleased with him, said: I was herding sheep for Uqbah ibn Abi Mu'ayt, and the Messenger of Allah, peace and blessings be upon him, and Abu Bakr passed by me."
+  },
+  "ghanam-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Young man, is there any milk?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Young man, is there any milk?"
+  },
+  "ghanam-3": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "Yes, but I have been entrusted with them.",
+   "say": "Ibn Mas'ud said: Yes, but I have been entrusted with them."
+  },
+  "ghanam-4": {
+   "n": "That is, the sheep were not his, and he was their trusted keeper.",
+   "say": "That is, the sheep were not his, and he was their trusted keeper."
+  },
+  "ghanam-5": {
+   "w": "The Prophet ﷺ",
+   "q": "Is there a ewe that has never been with a ram?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Is there a ewe that has never been with a ram?"
+  },
+  "ghanam-6": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "I brought him a ewe. He wiped its udder, and milk came down. He milked it into a vessel, drank, and gave Abu Bakr to drink. Then he said to the udder: Shrink. And it shrank.",
+   "say": "Ibn Mas'ud said: I brought him a ewe. He wiped its udder, and milk came down. He milked it into a vessel, drank, and gave Abu Bakr to drink. Then he said to the udder: Shrink. And it shrank."
+  },
+  "ghanam-7": {
+   "n": "This ewe had no milk, because she had never given birth. Shrink here means: return to how you were.",
+   "say": "This ewe had no milk, because she had never given birth. Shrink here means: return to how you were."
+  },
+  "ghanam-8": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "Then I came to him after that and said: O Messenger of Allah, teach me some of these words. He wiped my head and said: May Allah have mercy on you. You are a young boy who is taught.",
+   "say": "Ibn Mas'ud said: Then I came to him after that and said: O Messenger of Allah, teach me some of these words. He wiped my head and said: May Allah have mercy on you. You are a young boy who is taught."
+  },
+  "sirr-1": {
+   "w": "Amr ibn Abasah, may Allah be pleased with him",
+   "q": "I heard of a man in Makkah who was telling of certain things. So I mounted my camel and came to him. There I found the Messenger of Allah ﷺ in hiding, for his people were bold against him.",
+   "say": "Amr ibn Abasah, may Allah be pleased with him, said: I heard of a man in Makkah who was telling of certain things. So I mounted my camel and came to him. There I found the Messenger of Allah, peace and blessings be upon him, in hiding, for his people were bold against him."
+  },
+  "sirr-2": {
+   "n": "In hiding means that the call was still secret. As for saying that this lasted three years, it is not established.",
+   "say": "In hiding means that the call was still secret. As for saying that this lasted three years, it is not established."
+  },
+  "sirr-3": {
+   "w": "Amr ibn Abasah, may Allah be pleased with him",
+   "q": "I said to him: What are you? He said: I am a prophet. I said: What is a prophet? He said: Allah has sent me. I said: With what did He send you? He said: He sent me to keep the ties of kinship, to break the idols, and so that Allah be held as One, with nothing associated with Him.",
+   "say": "Amr said: I said to him: What are you? He said: I am a prophet. I said: What is a prophet? He said: Allah has sent me. I said: With what did He send you? He said: He sent me to keep the ties of kinship, to break the idols, and so that Allah be held as One, with nothing associated with Him."
+  },
+  "sirr-4": {
+   "w": "Amr ibn Abasah, may Allah be pleased with him",
+   "q": "Who is with you in this? He said: A free man and a slave.",
+   "say": "Amr said: Who is with you in this? He said: A free man and a slave."
+  },
+  "sirr-5": {
+   "n": "On that day Abu Bakr and Bilal were with him, among those who believed in him.",
+   "say": "On that day Abu Bakr and Bilal were with him, among those who believed in him."
+  },
+  "sirr-6": {
+   "n": "Amr then wished to follow the Prophet ﷺ.",
+   "say": "Amr then wished to follow the Prophet, peace and blessings be upon him."
+  },
+  "sirr-7": {
+   "w": "The Prophet ﷺ",
+   "q": "You cannot do that at this time. Do you not see my situation and that of the people? Go back to your family, and when you hear that I have prevailed, come to me.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: You cannot do that at this time. Do you not see my situation and that of the people? Go back to your family, and when you hear that I have prevailed, come to me."
+  },
+  "sirr-8": {
+   "n": "The hadith does not say where in Makkah they met, so the place here is approximate.",
+   "say": "The hadith does not say where in Makkah they met, so the place here is approximate."
+  },
+  "arqam-1": {
+   "n": "This is the house of Al-Arqam, near As-Safa. Al-Azraqi mentioned that the Prophet ﷺ used to stay hidden in it from the polytheists, and meet his companions there to recite the Quran to them and teach them.",
+   "say": "This is the house of Al-Arqam, near As-Safa. Al-Azraqi mentioned that the Prophet, peace and blessings be upon him, used to stay hidden in it from the polytheists, and meet his companions there to recite the Quran to them and teach them."
+  },
+  "arqam-2": {
+   "n": "This report is well known in the books of seerah, but its chain is weak, because it comes through Al-Waqidi. What is established is that the call began in secret.",
+   "say": "This report is well known in the books of seerah, but its chain is weak, because it comes through Al-Waqidi. What is established is that the call began in secret."
+  },
+  "ghareeb-1": {
+   "n": "Abu Dharr, may Allah be pleased with him, was from the tribe of Ghifar. He heard that a man in Makkah was saying he was a prophet, so he came himself to learn the truth.",
+   "say": "Abu Dharr, may Allah be pleased with him, was from the tribe of Ghifar. He heard that a man in Makkah was saying he was a prophet, so he came himself to learn the truth."
+  },
+  "ghareeb-2": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "I took a bag and a staff and set out for Makkah. I did not know him, and I did not like to ask about him. I drank from the water of Zamzam and stayed in the mosque.",
+   "say": "Abu Dharr, may Allah be pleased with him, said: I took a bag and a staff and set out for Makkah. I did not know him, and I did not like to ask about him. I drank from the water of Zamzam and stayed in the mosque."
+  },
+  "ghareeb-3": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "Ali passed by me and said: The man seems to be a stranger. I said: Yes. He said: Then come to the house.",
+   "say": "Abu Dharr said: Ali passed by me and said: The man seems to be a stranger. I said: Yes. He said: Then come to the house."
+  },
+  "ghareeb-4": {
+   "n": "Ali, may Allah be pleased with him, hosted him and asked him nothing. The next day he asked him why he had come.",
+   "say": "Ali, may Allah be pleased with him, hosted him and asked him nothing. The next day he asked him why he had come."
+  },
+  "ghareeb-5": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "If you keep my secret, I will tell you. He said: I will.",
+   "say": "Abu Dharr said: If you keep my secret, I will tell you. He said: I will."
+  },
+  "warah-1": {
+   "w": "Ali ibn Abi Talib, may Allah be pleased with him",
+   "q": "You have been guided. I am on my way to him now, so follow me, and enter where I enter. If I see anyone I fear may harm you, I will stop by the wall as if I were mending my sandal, and you walk on.",
+   "say": "Ali, may Allah be pleased with him, said: You have been guided. I am on my way to him now, so follow me, and enter where I enter. If I see anyone I fear may harm you, I will stop by the wall as if I were mending my sandal, and you walk on."
+  },
+  "warah-2": {
+   "n": "That is: if I see someone I fear may harm you, I will stop at the wall as if mending my sandal, and you continue on your way.",
+   "say": "That is: if I see someone I fear may harm you, I will stop at the wall as if mending my sandal, and you continue on your way."
+  },
+  "warah-3": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "He went on and I went with him, until he entered, and I entered with him, to the Prophet ﷺ. I said to him: Present Islam to me. He presented it, and I accepted Islam right there.",
+   "say": "Abu Dharr said: He went on and I went with him, until he entered, and I entered with him, to the Prophet, peace and blessings be upon him. I said to him: Present Islam to me. He presented it, and I accepted Islam right there."
+  },
+  "warah-4": {
+   "w": "The Prophet ﷺ",
+   "q": "O Abu Dharr, keep this matter hidden and return to your land. When you hear that we have prevailed, come.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: O Abu Dharr, keep this matter hidden and return to your land. When you hear that we have prevailed, come."
+  },
+  "jahr-1": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "By the One who sent you with the truth, I will cry it out among them.",
+   "say": "Abu Dharr said: By the One who sent you with the truth, I will cry it out among them."
+  },
+  "jahr-2": {
+   "w": "Abu Dharr, may Allah be pleased with him",
+   "q": "O people of Quraysh, I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and His Messenger.",
+   "say": "Then he came to the mosque while Quraysh were there, and said: O people of Quraysh, I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and His Messenger."
+  },
+  "jahr-3": {
+   "n": "They rose against him and beat him. Al-Abbas, may Allah be pleased with him, reached him and bent over him to shield him.",
+   "say": "They rose against him and beat him. Al-Abbas, may Allah be pleased with him, reached him and bent over him to shield him."
+  },
+  "jahr-4": {
+   "w": "Al-Abbas ibn Abd al-Muttalib, may Allah be pleased with him",
+   "q": "Woe to you! You are killing a man from Ghifar, when your trade and your road pass through Ghifar?",
+   "say": "Al-Abbas said: Woe to you! You are killing a man from Ghifar, when your trade and your road pass through Ghifar?"
+  },
+  "jahr-5": {
+   "n": "Ghifar lived on their trade route, so they left him. The next day he came back and said it again, and Al-Abbas saved him again.",
+   "say": "Ghifar lived on their trade route, so they left him. The next day he came back and said it again, and Al-Abbas saved him again."
+  },
+  "jahr-6": {
+   "n": "Muslim narrated the story with different details. What you heard here is the narration of Al-Bukhari alone.",
+   "say": "Muslim narrated the story with different details. What you heard here is the narration of Al-Bukhari alone."
+  },
+  "dimad-1": {
+   "w": "Abdullah ibn Abbas, may Allah be pleased with them both",
+   "q": "Dimad came to Makkah. He was from Azd Shanu'ah, and he used to heal, with recited words, those touched by this wind.",
+   "say": "Abdullah ibn Abbas, may Allah be pleased with them both, narrated: Dimad came to Makkah. He was from Azd Shanu'ah, and he used to heal, with recited words, those touched by this wind."
+  },
+  "dimad-2": {
+   "n": "That is, he treated people with ruqyah. He heard some foolish people of Makkah saying that the Prophet ﷺ was mad, so he went to him to offer him treatment.",
+   "say": "That is, he treated people with ruqyah. He heard some foolish people of Makkah saying that the Prophet, peace and blessings be upon him, was mad, so he went to him to offer him treatment."
+  },
+  "dimad-3": {
+   "w": "The Prophet ﷺ",
+   "q": "All praise belongs to Allah. We praise Him and seek His help. Whoever Allah guides, none can lead astray, and whoever He leads astray, none can guide. I bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and His Messenger. To proceed.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: All praise belongs to Allah. We praise Him and seek His help. Whoever Allah guides, none can lead astray, and whoever He leads astray, none can guide. I bear witness that there is no god but Allah alone, with no partner, and that Muhammad is His servant and His Messenger. To proceed."
+  },
+  "dimad-4": {
+   "w": "Dimad, may Allah be pleased with him",
+   "q": "Repeat these words of yours to me.",
+   "say": "Dimad said: Repeat these words of yours to me."
+  },
+  "dimad-5": {
+   "w": "Dimad, may Allah be pleased with him",
+   "q": "I have heard the words of soothsayers, the words of sorcerers, and the words of poets, but I have never heard anything like these words of yours. They have reached the depths of the sea.",
+   "say": "Then Dimad said: I have heard the words of soothsayers, the words of sorcerers, and the words of poets, but I have never heard anything like these words of yours. They have reached the depths of the sea."
+  },
+  "dimad-6": {
+   "n": "That is, these words have reached the furthest extent.",
+   "say": "That is, these words have reached the furthest extent."
+  },
+  "dimad-7": {
+   "w": "Dimad, may Allah be pleased with him",
+   "q": "Give me your hand, and I will pledge myself to Islam.",
+   "say": "Dimad said: Give me your hand, and I will pledge myself to Islam."
+  },
+  "dimad-8": {
+   "n": "Until now, people were coming one by one. In the next episode: the call from Mount As-Safa, in front of Quraysh.",
+   "say": "Until now, people were coming one by one. In the next episode: the call from Mount As-Safa, in front of Quraysh."
+  }
+ },
+ "finds": {
+  "masaa": {
+   "n": "Al-Mas'a",
+   "say": "This is Al-Mas'a, the path between As-Safa and Al-Marwah. It ran along the valley floor, among the houses."
+  },
+  "ajyad": {
+   "n": "Ajyad",
+   "say": "This is Ajyad, two valleys south of the Kaaba. The homes of Banu Makhzum were here, the clan of Abu Jahl and Khalid ibn al-Walid."
+  },
+  "quayqian": {
+   "n": "Mount Qu'ayqi'an",
+   "say": "This is Mount Qu'ayqi'an, facing Mount Abu Qubays from the west and north. The houses of Banu Sahm were on its slope."
+  },
+  "maqam": {
+   "n": "Maqam Ibrahim",
+   "say": "This is Maqam Ibrahim, a stone in front of the door of the Kaaba. Al-Azraqi measured the distance between it and the wall as twenty-seven cubits. Its exact place before the Hijrah is disputed."
+  },
+  "shayba": {
+   "n": "House of Shaybah",
+   "say": "This is the house of Shaybah, next to Dar an-Nadwa. Its owners were Banu Abd ad-Dar, and the treasury of the Kaaba was in it."
+  }
+ },
+ "n": "The first believers"
+}

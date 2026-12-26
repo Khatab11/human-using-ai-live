@@ -53,3 +53,4 @@ button.go{background:var(--red);border-color:var(--red);color:#fff6e4}button.go:
 #start .rv{border:3px solid #a7332a;padding:8px 14px 10px;font-size:16px;line-height:1.6;margin:0}#start .rv b{display:block;color:#a7332a;font-size:18px;font-weight:600}#start .rv a{color:inherit;text-underline-offset:4px;white-space:nowrap}#start{overflow:auto}
 @media(min-width:821px){#start #eps{grid-template-rows:repeat(9,auto);max-height:max(200px,calc(100vh - 556px))}}
 @media(max-width:820px){#start>div{gap:8px}#start .rv{font-size:15px;padding:6px 10px 8px}#start #eps{max-height:26svh}}
+#paused button{flex:none}[lang=en] :is(#fin,#found,#invite) .nav button{white-space:normal;max-width:100%;padding-top:6px;padding-bottom:6px}

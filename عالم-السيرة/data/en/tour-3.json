@@ -1,0 +1,405 @@
+{
+ "stops": {
+  "safa": {
+   "n": "The call from As-Safa",
+   "t": "After the secret stage",
+   "h": [
+    "The command to warn his closest kin"
+   ]
+  },
+  "tabbat": {
+   "n": "The answer of Abu Lahab",
+   "t": "In the same moment",
+   "h": [
+    "Surah Al-Masad came down"
+   ]
+  },
+  "tuharrik": {
+   "n": "Do not move your tongue with it",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "talib": {
+   "n": "A complaint to Abu Talib",
+   "t": "Early in the open call",
+   "h": []
+  },
+  "jinn": {
+   "n": "They heard the Quran and believed",
+   "t": "Before the Hijrah · Nakhlah's location approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "ahad": {
+   "n": "One, One",
+   "t": "Early in the open call",
+   "h": []
+  },
+  "yasir": {
+   "n": "The family of Yasir",
+   "t": "Early in the open call",
+   "h": []
+  },
+  "zill": {
+   "n": "In the shade of the Kaaba",
+   "t": "Makkan period, year not known",
+   "h": []
+  },
+  "dayn": {
+   "n": "A debt that would not be paid",
+   "t": "Makkan period, year not known",
+   "h": [
+    "So these verses came down"
+   ]
+  },
+  "abas": {
+   "n": "The blind man who came to ask",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  },
+  "naha": {
+   "n": "The one who forbids",
+   "t": "Makkan period, year not known",
+   "h": [
+    "Verses of Surah Al-Alaq came down"
+   ]
+  },
+  "thalatha": {
+   "n": "Does Allah hear what we say?",
+   "t": "Before the Hijrah · time approximate",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "fatima": {
+   "n": "Fatimah defends her father",
+   "t": "Makkan period, year not known",
+   "h": []
+  },
+  "rabbi": {
+   "n": "For saying: My Lord is Allah",
+   "t": "Makkan period, year not known",
+   "h": []
+  },
+  "sawtayn": {
+   "n": "Between loud and quiet",
+   "t": "While the Prophet ﷺ was hidden in Makkah",
+   "h": [
+    "The occasion of its revelation"
+   ]
+  },
+  "tatrud": {
+   "n": "Do not send them away",
+   "t": "Early in the open call",
+   "h": [
+    "It came down about six of the companions"
+   ]
+  },
+  "wajhah": {
+   "n": "The gathering that stayed open",
+   "t": "Time not known",
+   "h": [
+    "Narrated as the occasion of its revelation"
+   ]
+  }
+ },
+ "b": {
+  "safa-1": {
+   "n": "The secret stage ended, and the command came down for the Prophet ﷺ to warn those closest to him.",
+   "say": "The secret stage ended, and the command came down for the Prophet, peace and blessings be upon him, to warn those closest to him."
+  },
+  "safa-3": {
+   "w": "Abdullah ibn Abbas, may Allah be pleased with them both",
+   "q": "The Prophet ﷺ climbed As-Safa and began to call: O Banu Fihr! O Banu Adi! calling the clans of Quraysh, until they gathered.",
+   "say": "Ibn Abbas, may Allah be pleased with them both, said: The Prophet, peace and blessings be upon him, climbed As-Safa and began to call: O Banu Fihr! O Banu Adi! calling the clans of Quraysh, until they gathered."
+  },
+  "safa-4": {
+   "w": "Abdullah ibn Abbas, may Allah be pleased with them both",
+   "q": "When a man could not come himself, he would send someone to see what it was.",
+   "say": "He said: When a man could not come himself, he would send someone to see what it was."
+  },
+  "safa-5": {
+   "w": "The Prophet ﷺ",
+   "q": "Tell me, if I informed you that horsemen in the valley were about to attack you, would you believe me?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Tell me, if I informed you that horsemen in the valley were about to attack you, would you believe me?"
+  },
+  "safa-6": {
+   "w": "Quraysh",
+   "q": "Yes. We have never found anything from you but truth.",
+   "say": "They said: Yes. We have never found anything from you but truth."
+  },
+  "safa-7": {
+   "w": "The Prophet ﷺ",
+   "q": "Then I am a warner to you before a severe punishment.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Then I am a warner to you before a severe punishment."
+  },
+  "tabbat-1": {
+   "n": "Abu Lahab was the uncle of the Prophet ﷺ. He was the one who answered him.",
+   "say": "Abu Lahab was the uncle of the Prophet, peace and blessings be upon him. He was the one who answered him."
+  },
+  "tabbat-2": {
+   "w": "Abu Lahab",
+   "q": "May you perish for the rest of this day! Is this why you gathered us?",
+   "say": "Abu Lahab said: May you perish for the rest of this day! Is this why you gathered us?"
+  },
+  "tabbat-4": {
+   "n": "Abu Lahab and his wife were both alive the day it came down. The surah told of their end. They did not accept Islam, and it happened as it said.",
+   "say": "Abu Lahab and his wife were both alive the day it came down. The surah told of their end. They did not accept Islam, and it happened as it said."
+  },
+  "tuharrik-1": {
+   "n": "When the revelation came down to him, the Prophet ﷺ used to move his tongue and lips with it, and it was hard on him. So Allah promised him that He would gather the Quran in his heart.",
+   "say": "When the revelation came down to him, the Prophet, peace and blessings be upon him, used to move his tongue and lips with it, and it was hard on him. So Allah promised him that He would gather the Quran in his heart."
+  },
+  "talib-1": {
+   "n": "Quraysh went to Abu Talib to complain about his nephew, and asked him to stop him from calling people in their gatherings and at the Kaaba.",
+   "say": "Quraysh went to Abu Talib to complain about his nephew, and asked him to stop him from calling people in their gatherings and at the Kaaba."
+  },
+  "talib-2": {
+   "n": "His uncle called for him and spoke to him about it. The Prophet ﷺ raised his eyes to the sky.",
+   "say": "His uncle called for him and spoke to him about it. The Prophet, peace and blessings be upon him, raised his eyes to the sky."
+  },
+  "talib-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I am no more able to leave that for you than you are able to light me a flame from it.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I am no more able to leave that for you than you are able to light me a flame from it."
+  },
+  "talib-4": {
+   "n": "That is, just as you cannot bring me a flame from the sun, I cannot leave the call.",
+   "say": "That is, just as you cannot bring me a flame from the sun, I cannot leave the call."
+  },
+  "talib-5": {
+   "w": "Abu Talib",
+   "q": "My nephew has not lied. So go back.",
+   "say": "Abu Talib said to Quraysh: My nephew has not lied. So go back."
+  },
+  "talib-6": {
+   "n": "As for the saying, if they put the sun in my right hand, it is well known, but its chain is weak.",
+   "say": "As for the saying, if they put the sun in my right hand, it is well known, but its chain is weak."
+  },
+  "jinn-1": {
+   "n": "The Prophet ﷺ set out with his companions for the market of Ukaz. At Nakhlah he led them in the dawn prayer, and a group of jinn heard the Quran and believed. We do not draw them.",
+   "say": "The Prophet, peace and blessings be upon him, set out with his companions for the market of Ukaz. At Nakhlah he led them in the dawn prayer, and a group of jinn heard the Quran and believed. We do not draw them."
+  },
+  "ahad-1": {
+   "n": "Quraysh began to harm those who accepted Islam, especially those with no family to protect them. We do not show scenes of torture here. What those who were present narrated is enough.",
+   "say": "Quraysh began to harm those who accepted Islam, especially those with no family to protect them. We do not show scenes of torture here. What those who were present narrated is enough."
+  },
+  "ahad-2": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "The first to show their Islam openly were seven: the Messenger of Allah ﷺ, Abu Bakr, Ammar, his mother Sumayyah, Suhayb, Bilal, and Al-Miqdad.",
+   "say": "Ibn Mas'ud, may Allah be pleased with him, said: The first to show their Islam openly were seven: the Messenger of Allah, peace and blessings be upon him, Abu Bakr, Ammar, his mother Sumayyah, Suhayb, Bilal, and Al-Miqdad."
+  },
+  "ahad-3": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "As for the rest of them, the polytheists took them, dressed them in iron armour, and scorched them in the sun.",
+   "say": "He said: As for the rest of them, the polytheists took them, dressed them in iron armour, and scorched them in the sun."
+  },
+  "ahad-4": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "Except Bilal. His own self was worth little to him for the sake of Allah, and he was worth little to his people. So they gave him to the boys, who led him around the valleys of Makkah while he said: One, One.",
+   "say": "Then he said: Except Bilal. His own self was worth little to him for the sake of Allah, and he was worth little to his people. So they gave him to the boys, who led him around the valleys of Makkah while he said: One, One."
+  },
+  "ahad-5": {
+   "n": "Then Abu Bakr, may Allah be pleased with him, bought Bilal and set him free.",
+   "say": "Then Abu Bakr, may Allah be pleased with him, bought Bilal and set him free."
+  },
+  "ahad-6": {
+   "w": "Umar ibn al-Khattab, may Allah be pleased with him",
+   "q": "Abu Bakr is our master, and he freed our master.",
+   "say": "Umar, may Allah be pleased with him, used to say: Abu Bakr is our master, and he freed our master."
+  },
+  "ahad-7": {
+   "n": "The second master is Bilal.",
+   "say": "The second master is Bilal."
+  },
+  "yasir-1": {
+   "n": "Ammar ibn Yasir, may Allah be pleased with him, and his family were among those who were harmed. The Prophet ﷺ passed by them and gave them good news.",
+   "say": "Ammar ibn Yasir, may Allah be pleased with him, and his family were among those who were harmed. The Prophet, peace and blessings be upon him, passed by them and gave them good news."
+  },
+  "yasir-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Good news, family of Ammar, family of Yasir. Your appointed place is Paradise.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Good news, family of Ammar, family of Yasir. Your appointed place is Paradise."
+  },
+  "yasir-3": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "As for the Messenger of Allah ﷺ, Allah protected him through his uncle Abu Talib. As for Abu Bakr, Allah protected him through his people.",
+   "say": "Ibn Mas'ud, may Allah be pleased with him, said: As for the Messenger of Allah, peace and blessings be upon him, Allah protected him through his uncle Abu Talib. As for Abu Bakr, Allah protected him through his people."
+  },
+  "yasir-4": {
+   "n": "That is, those who had a clan were protected. The others endured without protection.",
+   "say": "That is, those who had a clan were protected. The others endured without protection."
+  },
+  "zill-1": {
+   "w": "Khabbab ibn al-Aratt, may Allah be pleased with him",
+   "q": "I came to the Prophet ﷺ while he was resting his head on a cloak in the shade of the Kaaba. We had met hardship from the polytheists. I said: Will you not pray to Allah?",
+   "say": "Khabbab, may Allah be pleased with him, said: I came to the Prophet, peace and blessings be upon him, while he was resting his head on a cloak in the shade of the Kaaba. We had met hardship from the polytheists. I said: Will you not pray to Allah?"
+  },
+  "zill-2": {
+   "n": "The Prophet ﷺ told him that believers before them had been severely harmed and did not leave their religion. Then he gave him good news.",
+   "say": "The Prophet, peace and blessings be upon him, told him that believers before them had been severely harmed and did not leave their religion. Then he gave him good news."
+  },
+  "zill-3": {
+   "w": "The Prophet ﷺ",
+   "q": "Allah will complete this matter, until a rider travels from Sana'a to Hadramawt fearing none but Allah.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Allah will complete this matter, until a rider travels from Sana'a to Hadramawt fearing none but Allah."
+  },
+  "zill-4": {
+   "n": "That is, safety will spread, until a man travels alone from Yemen and fears no one.",
+   "say": "That is, safety will spread, until a man travels alone from Yemen and fears no one."
+  },
+  "dayn-1": {
+   "w": "Khabbab ibn al-Aratt, may Allah be pleased with him",
+   "q": "I was a blacksmith, and I did some work for Al-As ibn Wa'il. He came to owe me for it, so I went to him to ask for what was due.",
+   "say": "Khabbab said: I was a blacksmith, and I did some work for Al-As ibn Wa'il. He came to owe me for it, so I went to him to ask for what was due."
+  },
+  "dayn-2": {
+   "n": "He had made him a sword, and then came to ask for his pay.",
+   "say": "He had made him a sword, and then came to ask for his pay."
+  },
+  "dayn-3": {
+   "w": "Al-As ibn Wa'il",
+   "q": "No, by Allah, I will not pay you until you disbelieve in Muhammad.",
+   "say": "Al-As said: No, by Allah, I will not pay you until you disbelieve in Muhammad."
+  },
+  "dayn-4": {
+   "w": "Khabbab ibn al-Aratt, may Allah be pleased with him",
+   "q": "By Allah, not until you die and are raised again.",
+   "say": "Khabbab said: By Allah, not until you die and are raised again."
+  },
+  "dayn-5": {
+   "w": "Al-As ibn Wa'il",
+   "q": "Then I will have wealth and children there, and I will pay you.",
+   "say": "Al-As said: Then I will have wealth and children there, and I will pay you."
+  },
+  "abas-1": {
+   "n": "It is narrated that Ibn Umm Maktum, who was blind, came asking the Prophet ﷺ to guide him. One of the leaders of the polytheists was with him, so he turned away from him and gave his attention to that man.",
+   "say": "It is narrated that Ibn Umm Maktum, who was blind, came asking the Prophet, peace and blessings be upon him, to guide him. One of the leaders of the polytheists was with him, so he turned away from him and gave his attention to that man."
+  },
+  "naha-1": {
+   "w": "Abu Jahl",
+   "q": "If I see Muhammad praying at the Kaaba, I will step on his neck.",
+   "say": "Ibn Abbas said: Abu Jahl said: If I see Muhammad praying at the Kaaba, I will step on his neck."
+  },
+  "naha-2": {
+   "n": "Then he came to the Prophet ﷺ while he was praying, wanting to do what he had said.",
+   "say": "Then he came to the Prophet, peace and blessings be upon him, while he was praying, wanting to do what he had said."
+  },
+  "naha-3": {
+   "w": "Abu Hurayrah, may Allah be pleased with him",
+   "q": "Suddenly they saw him turning back on his heels, shielding himself with his hands.",
+   "say": "Abu Hurayrah, may Allah be pleased with him, said: Suddenly they saw him turning back on his heels, shielding himself with his hands."
+  },
+  "naha-4": {
+   "n": "He had turned back suddenly, shielding his face with his hands. They asked him: What is wrong with you?",
+   "say": "He had turned back suddenly, shielding his face with his hands. They asked him: What is wrong with you?"
+  },
+  "naha-5": {
+   "w": "Abu Jahl",
+   "q": "Between me and him there is a trench of fire, and terror, and wings.",
+   "say": "He said: Between me and him there is a trench of fire, and terror, and wings."
+  },
+  "naha-7": {
+   "n": "The narrator was not certain that the mention of the verses is from the words of Abu Hurayrah. Al-Muzayni considered it most likely that this story is the occasion of their revelation.",
+   "say": "The narrator was not certain that the mention of the verses is from the words of Abu Hurayrah. Al-Muzayni considered it most likely that this story is the occasion of their revelation."
+  },
+  "thalatha-1": {
+   "w": "Abdullah ibn Mas'ud",
+   "q": "Do you think Allah hears what we say? Another said: He hears if we speak aloud, and does not hear if we whisper.",
+   "say": "Three men gathered at the House, and one of them said: Do you think Allah hears what we say? Another said: He hears if we speak aloud, and does not hear if we whisper."
+  },
+  "fatima-1": {
+   "n": "On another day, the Prophet ﷺ was praying at the Kaaba while a group of Quraysh sat nearby. One of them brought the afterbirth of a camel and placed it between his shoulders while he was in prostration.",
+   "say": "On another day, the Prophet, peace and blessings be upon him, was praying at the Kaaba while a group of Quraysh sat nearby. One of them brought the afterbirth of a camel and placed it between his shoulders while he was in prostration."
+  },
+  "fatima-2": {
+   "n": "They placed it on him, and they began to laugh.",
+   "say": "They placed it on him, and they began to laugh."
+  },
+  "fatima-3": {
+   "w": "Abdullah ibn Mas'ud, may Allah be pleased with him",
+   "q": "Someone went to Fatimah, peace be upon her, who was a young girl. She came running, and the Prophet ﷺ remained in prostration until she threw it off him. Then she turned to them and rebuked them.",
+   "say": "Ibn Mas'ud, may Allah be pleased with him, said: Someone went to Fatimah, peace be upon her, who was a young girl. She came running, and the Prophet, peace and blessings be upon him, remained in prostration until she threw it off him. Then she turned to them and rebuked them."
+  },
+  "fatima-4": {
+   "n": "The word used in the hadith means a little girl.",
+   "say": "The word used in the hadith means a little girl."
+  },
+  "fatima-5": {
+   "w": "The Prophet ﷺ",
+   "q": "O Allah, deal with Quraysh.",
+   "say": "When he, peace and blessings be upon him, finished his prayer, he said: O Allah, deal with Quraysh."
+  },
+  "rabbi-1": {
+   "w": "Urwah ibn az-Zubayr",
+   "q": "I asked Abdullah ibn Amr about the worst thing the polytheists did to the Messenger of Allah ﷺ.",
+   "say": "Urwah ibn az-Zubayr said: I asked Abdullah ibn Amr about the worst thing the polytheists did to the Messenger of Allah, peace and blessings be upon him."
+  },
+  "rabbi-2": {
+   "n": "He mentioned that Uqbah ibn Abi Mu'ayt came to the Prophet ﷺ while he was praying, put his cloak around his neck, and choked him with it violently.",
+   "say": "He mentioned that Uqbah ibn Abi Mu'ayt came to the Prophet, peace and blessings be upon him, while he was praying, put his cloak around his neck, and choked him with it violently."
+  },
+  "rabbi-3": {
+   "n": "Then Abu Bakr, may Allah be pleased with him, came and pushed him away.",
+   "say": "Then Abu Bakr, may Allah be pleased with him, came and pushed him away."
+  },
+  "rabbi-4": {
+   "w": "Abu Bakr as-Siddiq, may Allah be pleased with him",
+   "q": "Would you kill a man for saying: My Lord is Allah? And he has brought you clear proofs from your Lord.",
+   "say": "And he said: Would you kill a man for saying: My Lord is Allah? And he has brought you clear proofs from your Lord."
+  },
+  "sawtayn-1": {
+   "n": "The Prophet ﷺ used to raise his voice with the Quran when he led his companions in prayer. When the polytheists heard it, they insulted the Quran. So he was commanded to use a middle voice that only his companions would hear.",
+   "say": "The Prophet, peace and blessings be upon him, used to raise his voice with the Quran when he led his companions in prayer. When the polytheists heard it, they insulted the Quran. So he was commanded to use a middle voice that only his companions would hear."
+  },
+  "tatrud-1": {
+   "n": "Some of the companions used to sit with the Prophet ﷺ, and among them were the weak. The polytheists did not like that.",
+   "say": "Some of the companions used to sit with the Prophet, peace and blessings be upon him, and among them were the weak. The polytheists did not like that."
+  },
+  "tatrud-2": {
+   "w": "Sa'd ibn Abi Waqqas, may Allah be pleased with him",
+   "q": "It came down about six people. Ibn Mas'ud and I were among them. The polytheists had said to him: You bring these people close?",
+   "say": "Sa'd ibn Abi Waqqas, may Allah be pleased with him, said: It came down about six people. Ibn Mas'ud and I were among them. The polytheists had said to him: You bring these people close?"
+  },
+  "wajhah-1": {
+   "n": "It is narrated that some tribal leaders asked the Prophet ﷺ for a gathering without Bilal, Ammar, Khabbab and Suhayb. Then the command came down for him to stay with his companions.",
+   "say": "It is narrated that some tribal leaders asked the Prophet, peace and blessings be upon him, for a gathering without Bilal, Ammar, Khabbab and Suhayb. Then the command came down for him to stay with his companions."
+  },
+  "tatrud-4": {
+   "n": "So his gathering stayed open to them. But the harm kept growing. In the next episode: the sea, a distant land, and a king in whose land no one is wronged.",
+   "say": "So his gathering stayed open to them. But the harm kept growing. In the next episode: the sea, a distant land, and a king in whose land no one is wronged."
+  }
+ },
+ "finds": {
+  "safa": {
+   "n": "Mount As-Safa",
+   "say": "This is Mount As-Safa, a rock at the foot of Mount Abu Qubays. Al-Azraqi measured the distance between it and the Black Stone as two hundred and sixty-two cubits."
+  },
+  "mawlid": {
+   "n": "House of the Birth",
+   "say": "According to the people of Makkah, this is the house where the Prophet ﷺ was born. It stands at the start of the valley of Abu Talib."
+  },
+  "adi": {
+   "n": "Homes of Banu Adi",
+   "say": "Here were the homes of Banu Adi, the clan of Umar ibn al-Khattab, between the Kaaba and As-Safa. Later they moved next to Banu Sahm."
+  },
+  "zamzam": {
+   "n": "The Well of Zamzam",
+   "say": "This is the Well of Zamzam. Al-Azraqi measured the distance between it and the Black Stone as forty cubits, about twenty metres. Its shape here is our best estimate."
+  },
+  "hijr": {
+   "n": "The Hijr",
+   "say": "This is the Hijr, and it is part of the House itself. Quraysh left it outside the building when their funds ran short."
+  },
+  "sufyan": {
+   "n": "House of Abu Sufyan",
+   "say": "This is the house of Abu Sufyan, near Al-Marwah. It will matter on the day Makkah is opened."
+  }
+ },
+ "n": "The open call"
+}
