@@ -5,3 +5,9 @@
 @font-face{font-family:'Quran UI';font-style:normal;font-weight:400;font-display:swap;size-adjust:122%;ascent-override:118%;descent-override:58%;line-gap-override:0%;src:url(quran.woff2) format('woff2')}
 /* الأرقام والأقواس والعلامات غير موجودة فيه: من Amiri، نفس العيلة (OFL) */
 @font-face{font-family:'Quran UI';font-style:normal;font-weight:400;font-display:swap;size-adjust:112%;ascent-override:128.5%;descent-override:63.2%;line-gap-override:0%;src:url(amiri-digits.woff2) format('woff2');unicode-range:U+21-7E,U+AB,U+B7,U+BB,U+D7,U+2013-2014,U+2018-201D,U+2026,U+2212}
+
+/* هوية Human Using AI: الإنجليزي والأرقام Chakra Petch، والعربي Changa. العناوين والأزرار بس، والكلام المشكّل بخط القرآن */
+@font-face{font-family:'Chakra Petch';font-weight:500;font-display:swap;src:url(chakra-500.woff2) format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:600;font-display:swap;src:url(chakra-600.woff2) format('woff2')}
+@font-face{font-family:'Chakra Petch';font-weight:700;font-display:swap;src:url(chakra-700.woff2) format('woff2')}
+@font-face{font-family:Changa;font-weight:200 800;font-display:swap;src:url(changa-arabic.woff2) format('woff2')}
