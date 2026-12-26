@@ -145,7 +145,7 @@ td .bar{height:3px;background:var(--ink);margin-top:4px}
     table('#t-lang',count(entries,r=>(r.lang||'?').split('-')[0]),x=>x);
     table('#t-back',count(entries,r=>r.back),x=>x?'راجع تاني':'أول مرة');
     $('#log').innerHTML='<tr class="mut"><td>الوقت</td><td>الصفحة</td><td>جاي منين</td><td>الجهاز</td><td>المكان</td><td>قعد قد إيه</td></tr>'+
-      R.slice(0,60).map(r=>`<tr><td class="ltr">${new Date(r.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</td><td>${esc(page(r.path))}</td><td>${esc(src(r.src))}</td><td>${DEV[r.device]||r.device} · ${esc(r.os)}</td><td>${esc(place(r.tz))}</td><td class="ltr">${dur(r.secs)}</td></tr>`).join('');
+      R.slice(0,60).map(r=>`<tr><td class="ltr">${new Date(r.at).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</td><td>${esc(page(r.path))}</td><td>${esc(src(r.src))}</td><td>${esc(DEV[r.device]||r.device)} · ${esc(r.os)}</td><td>${esc(place(r.tz))}</td><td class="ltr">${dur(r.secs)}</td></tr>`).join('');
   }
 
   $('#door').onsubmit=e=>{e.preventDefault();key=$('#key').value.trim();$('#key').value='';open()};

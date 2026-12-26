@@ -5,7 +5,7 @@
 <!--HEAD-->
 <script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
 if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
-l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+l=[q,g(localStorage)].filter(ok)[0]||'en';
 window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
 if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='/fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="Spec-driven development from GitHub. You write what to build and why, and the agent turns it into a plan, a task list and working code, one checked step at a time.">

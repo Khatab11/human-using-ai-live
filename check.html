@@ -5,7 +5,7 @@
 
 <script>(function(){var d=document.documentElement,g=function(s){try{return s.getItem('hua-lang')}catch(e){}},ok=function(x){return x==='ar'||x==='en'},q=new URLSearchParams(location.search).get('lang'),l;
 if(ok(q))try{localStorage.setItem('hua-lang',q)}catch(e){}
-l=[q,g(localStorage),g(sessionStorage),/^ar/i.test(navigator.language||'')?'ar':d.lang].filter(ok)[0]||'en';try{sessionStorage.setItem('hua-lang',l)}catch(e){}
+l=[q,g(localStorage)].filter(ok)[0]||'en';
 window.HUA_LANG=l;if(l!==d.lang){d.lang=l;d.dir=l==='ar'?'rtl':'ltr';d.classList.add('lx');setTimeout(function(){d.classList.remove('lx')},3000)}
 if(l==='ar'){var f=document.createElement('link');f.rel='preload';f.as='font';f.type='font/woff2';f.crossOrigin='';f.href='fonts/changa-arabic.woff2';document.head.appendChild(f)}})()</script><style>.lx body{visibility:hidden}</style>
 <meta name="description" content="افتح اللينك واتأكد من الكود: مين خلّص الكورس وإمتى.">
@@ -298,11 +298,11 @@ html[lang=en] .hero h1{line-height:.98}
 <main class="end" id="m"><section class="box pad"><h1 id="t">اتأكد من الكود</h1><p class="lead" id="l">اكتب الكود اللي على الشاشة، واعرف صاحبه خلّص الكورس فعلًا ولا لأ.</p>
 <form class="f" id="f"><label><span id="lb">الكود</span><input id="c" dir="ltr" placeholder="HUA-XXXX-XXXX" maxlength="16" autocomplete="off" autocapitalize="characters" spellcheck="false"></label><button class="btn" type="submit"><span id="go">اتأكد</span></button></form></section>
 <div id="r" aria-live="polite" style="display:grid;gap:24px"></div></main>
-<footer class="foot"><div class="row"><span>© 2026 أحمد خطّاب</span><span>معمول بإيد إنسان، بيستخدم الـAI</span></div></footer>
+<footer class="foot"><div class="row"><span id="f1">© 2026 أحمد خطّاب</span><span id="f2">معمول بإيد إنسان، بيستخدم الـAI</span></div></footer>
 <script src="course/cert.js"></script><script>
 const $=q=>document.querySelector(q);let en=(window.HUA_LANG||'ar')==='en';const W=(a,e)=>en?e:a;
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-function words(){document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.documentElement.classList.remove('lx');$('#t').textContent=W('اتأكد من الكود','Check a code');$('#l').textContent=W('اكتب الكود اللي على الشاشة، واعرف صاحبه خلّص الكورس فعلًا ولا لأ.','Type the code from the screen to see if its owner really finished the course.');$('#lb').textContent=W('الكود','Code');$('#go').textContent=W('اتأكد','Check');$('#back span').textContent=W('الموقع','Site');document.querySelector('[data-lang]').textContent=en?'عربي':'EN'}
+function words(){document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.documentElement.classList.remove('lx');$('#t').textContent=W('اتأكد من الكود','Check a code');$('#f1').textContent=W('© 2026 أحمد خطّاب','© 2026 Ahmed Khattab');$('#f2').textContent=W('معمول بإيد إنسان، بيستخدم الـAI','Made by a human, using AI');$('#l').textContent=W('اكتب الكود اللي على الشاشة، واعرف صاحبه خلّص الكورس فعلًا ولا لأ.','Type the code from the screen to see if its owner really finished the course.');$('#lb').textContent=W('الكود','Code');$('#go').textContent=W('اتأكد','Check');$('#back span').textContent=W('الموقع','Site');document.querySelector('[data-lang]').textContent=en?'عربي':'EN'}
 async function look(){const raw=$('#c').value.toUpperCase().replace(/[^0-9A-Z]/g,'').replace(/^HUA/,'');if(!raw)return;const code=`HUA-${raw.slice(0,4)}-${raw.slice(4)}`;$('#c').value=code;const r=$('#r'),go=$('#f button');go.disabled=true;let d,bad;try{d=await HUAEnd.check(code)}catch(e){bad=e}go.disabled=false;r.textContent='';
   const s=document.createElement('section');s.className='box pad';const h=document.createElement('h1'),p=document.createElement('p');p.className='lead';p.style.marginBottom=0;s.append(h,p);r.append(s);
   if(bad){h.textContent=W('ما قدرناش نتأكد دلوقتي.','We could not check right now.');p.textContent=bad.message==='slow'?W('محاولات كتير. جرّب تاني بعد ساعة.','Too many tries. Try again in an hour.'):W('راجع النت وجرّب تاني.','Check your connection and try again.');return}
