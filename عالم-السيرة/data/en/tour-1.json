@@ -1,0 +1,301 @@
+{
+ "n": "The revelation begins",
+ "stops": {
+  "old": {
+   "n": "The old Kaaba",
+   "t": "More than 5 years before the revelation"
+  },
+  "new": {
+   "n": "Quraysh rebuild it",
+   "t": "About 5 years before the revelation"
+  },
+  "ruya": {
+   "n": "The true dreams",
+   "t": "How the revelation began"
+  },
+  "khala": {
+   "n": "The road to Hira",
+   "t": "Before the Quran came down"
+  },
+  "hira": {
+   "n": "The cave",
+   "t": "A Monday, at the age of 40"
+  },
+  "iqra": {
+   "n": "The first verses",
+   "t": "A Monday, at the age of 40",
+   "h": "The first of the Quran to come down"
+  },
+  "zammil": {
+   "n": "Back to Khadijah",
+   "t": "The same day"
+  },
+  "waraqa": {
+   "n": "With Waraqah ibn Nawfal",
+   "t": "Right after that"
+  },
+  "fatra": {
+   "n": "The pause in revelation",
+   "t": "Its length is disputed"
+  },
+  "sawt": {
+   "n": "A voice from the sky",
+   "t": "After the pause"
+  },
+  "qum": {
+   "n": "The command to warn",
+   "t": "After the pause",
+   "h": "The first to come down after the pause"
+  }
+ },
+ "b": {
+  "old-1": {
+   "n": "This is Makkah, before the revelation came down. The Kaaba in front of you is not the one you will see in a moment. It is stones stacked without mortar, with no roof, and its door is at ground level.",
+   "say": "This is Makkah, before the revelation came down. The Kaaba in front of you is not the one you will see in a moment. It is stones stacked without mortar, with no roof, and its door is at ground level."
+  },
+  "old-2": {
+   "n": "It stood nine cubits high, about four and a half metres. Its covering hung down over the walls from the outside.",
+   "say": "It stood nine cubits high, about four and a half metres. Its covering hung down over the walls from the outside."
+  },
+  "new-1": {
+   "n": "Then Quraysh took it down and rebuilt it. They made it taller, raised its door above the ground, and gave it a roof. But their funds ran short, so they left part of the House outside the building. That part is the Hijr.",
+   "say": "Then Quraysh took it down and rebuilt it. They made it taller, raised its door above the ground, and gave it a roof. But their funds ran short, so they left part of the House outside the building. That part is the Hijr."
+  },
+  "new-2": {
+   "n": "When they reached the place of the Black Stone, they disagreed. Who would set it in place? Then they agreed that the first man to appear before them would judge between them.",
+   "say": "When they reached the place of the Black Stone, they disagreed. Who would set it in place? Then they agreed that the first man to appear before them would judge between them."
+  },
+  "new-3": {
+   "w": "The freed servant of Mujahid, one of those who built the Kaaba",
+   "q": "Then the Prophet ﷺ came, and they said: The trustworthy one has come to you.",
+   "say": "The freed servant of Mujahid, one of those who built the Kaaba, said: Then the Prophet, peace and blessings be upon him, came, and they said: The trustworthy one has come to you."
+  },
+  "new-4": {
+   "w": "The freed servant of Mujahid, one of those who built the Kaaba",
+   "q": "He placed it in a cloth, then called their clans, and they took hold of its sides with him. Then he ﷺ set it in place himself.",
+   "say": "He said: He placed it in a cloth, then called their clans, and they took hold of its sides with him. Then he, peace and blessings be upon him, set it in place himself."
+  },
+  "ruya-1": {
+   "n": "The years passed, and the Prophet ﷺ was nearing forty. Before the Quran came down, the revelation began with dreams in his sleep.",
+   "say": "The years passed, and the Prophet, peace and blessings be upon him, was nearing forty. Before the Quran came down, the revelation began with dreams in his sleep."
+  },
+  "ruya-2": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "The first of the revelation to come to the Messenger of Allah ﷺ was the good dream in his sleep. He never saw a dream but it came true like the break of dawn.",
+   "say": "Aishah, may Allah be pleased with her, said: The first of the revelation to come to the Messenger of Allah, peace and blessings be upon him, was the good dream in his sleep. He never saw a dream but it came true like the break of dawn."
+  },
+  "ruya-3": {
+   "n": "The break of dawn is the first light of morning, when it appears and no one can doubt it.",
+   "say": "The break of dawn is the first light of morning, when it appears and no one can doubt it."
+  },
+  "khala-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Then solitude was made dear to him. He would withdraw to the cave of Hira and devote himself there, meaning in worship, for a number of nights.",
+   "say": "Aishah, may Allah be pleased with her, said: Then solitude was made dear to him. He would withdraw to the cave of Hira and devote himself there, meaning in worship, for a number of nights."
+  },
+  "khala-2": {
+   "n": "Between Makkah and Mount Hira there are about five kilometres in a straight line. The road between the mountains is longer, and the path drawn here is approximate.",
+   "say": "Between Makkah and Mount Hira there are about five kilometres in a straight line. The road between the mountains is longer, and the path drawn here is approximate."
+  },
+  "khala-3": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "He would take provisions for that, then return to Khadijah and take provisions for as long again.",
+   "say": "Aishah said: He would take provisions for that, then return to Khadijah and take provisions for as long again."
+  },
+  "khala-4": {
+   "n": "He would take his food, worship in the cave for several nights, then return to Khadijah, take more, and go back.",
+   "say": "He would take his food, worship in the cave for several nights, then return to Khadijah, take more, and go back."
+  },
+  "hira-1": {
+   "n": "This is the Cave of Hira, a small cave near the top of the mountain. It was a Monday, and the Prophet ﷺ was forty years old.",
+   "say": "This is the Cave of Hira, a small cave near the top of the mountain. It was a Monday, and the Prophet, peace and blessings be upon him, was forty years old."
+  },
+  "hira-2": {
+   "n": "Ibn Ishaq mentioned that this was in the month of Ramadan. As for which night it was, nothing is certain.",
+   "say": "Ibn Ishaq mentioned that this was in the month of Ramadan. As for which night it was, nothing is certain."
+  },
+  "hira-3": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Until the truth came to him while he was in the cave of Hira.",
+   "say": "Aishah, may Allah be pleased with her, said: Until the truth came to him while he was in the cave of Hira."
+  },
+  "iqra-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "The angel came to him and said: Read.",
+   "say": "Aishah said: The angel came to him and said: Read."
+  },
+  "iqra-2": {
+   "n": "Then the Prophet ﷺ told what happened. These are his words, as Al-Bukhari narrated them, in translation.",
+   "say": "Then the Prophet, peace and blessings be upon him, told what happened. These are his words, as Al-Bukhari narrated them, in translation."
+  },
+  "iqra-3": {
+   "w": "The Prophet ﷺ",
+   "q": "I am not one who reads.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I am not one who reads."
+  },
+  "iqra-4": {
+   "w": "The Prophet ﷺ",
+   "q": "Then he took me and pressed me until I could bear no more. Then he released me and said: Read.",
+   "say": "He said: Then he took me and pressed me until I could bear no more. Then he released me and said: Read."
+  },
+  "iqra-5": {
+   "w": "The Prophet ﷺ",
+   "q": "I said: I am not one who reads. He took me and pressed me a second time until I could bear no more. Then he released me and said: Read.",
+   "say": "He said: I said: I am not one who reads. He took me and pressed me a second time until I could bear no more. Then he released me and said: Read."
+  },
+  "iqra-6": {
+   "w": "The Prophet ﷺ",
+   "q": "I said: I am not one who reads. He took me and pressed me a third time. Then he released me and said:",
+   "say": "He said: I said: I am not one who reads. He took me and pressed me a third time. Then he released me and said:"
+  },
+  "iqra-8": {
+   "n": "These were the first verses of the Quran to come down. The rest of the surah came down later.",
+   "say": "These were the first verses of the Quran to come down. The rest of the surah came down later."
+  },
+  "zammil-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "The Messenger of Allah ﷺ returned with them, his heart trembling, and went in to Khadijah bint Khuwaylid.",
+   "say": "Aishah, may Allah be pleased with her, said: The Messenger of Allah, peace and blessings be upon him, returned with them, his heart trembling, and went in to Khadijah bint Khuwaylid."
+  },
+  "zammil-2": {
+   "w": "The Prophet ﷺ",
+   "q": "Wrap me up. Wrap me up.",
+   "say": "He, peace and blessings be upon him, said: Wrap me up. Wrap me up."
+  },
+  "zammil-3": {
+   "n": "To wrap here means to cover him with a garment.",
+   "say": "To wrap here means to cover him with a garment."
+  },
+  "zammil-4": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "So they wrapped him, until the fear left him.",
+   "say": "Aishah said: So they wrapped him, until the fear left him."
+  },
+  "zammil-5": {
+   "w": "The Prophet ﷺ",
+   "q": "I feared for myself.",
+   "say": "Then he, peace and blessings be upon him, said to Khadijah: I feared for myself."
+  },
+  "zammil-6": {
+   "w": "Khadijah, may Allah be pleased with her",
+   "q": "Never! By Allah, Allah will never disgrace you. You keep the ties of kinship, you carry the burdens of the weak, you give to those who have nothing, you honour the guest, and you help when true hardship strikes.",
+   "say": "Khadijah, may Allah be pleased with her, said: Never! By Allah, Allah will never disgrace you. You keep the ties of kinship, you carry the burdens of the weak, you give to those who have nothing, you honour the guest, and you help when true hardship strikes."
+  },
+  "waraqa-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Khadijah went with him until she brought him to Waraqah ibn Nawfal ibn Asad ibn Abd al-Uzza, the cousin of Khadijah.",
+   "say": "Aishah, may Allah be pleased with her, said: Khadijah went with him until she brought him to Waraqah ibn Nawfal ibn Asad ibn Abd al-Uzza, the cousin of Khadijah."
+  },
+  "waraqa-2": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "He was a man who had become a Christian before Islam. He used to write in Hebrew, and he would write from the Gospel in Hebrew as much as Allah willed him to write. He was a very old man who had gone blind.",
+   "say": "She said: He was a man who had become a Christian before Islam. He used to write in Hebrew, and he would write from the Gospel in Hebrew as much as Allah willed him to write. He was a very old man who had gone blind."
+  },
+  "waraqa-3": {
+   "w": "Khadijah, may Allah be pleased with her",
+   "q": "O cousin, listen to your nephew.",
+   "say": "Khadijah said to him: O cousin, listen to your nephew."
+  },
+  "waraqa-4": {
+   "w": "Waraqah ibn Nawfal",
+   "q": "My nephew, what do you see?",
+   "say": "Waraqah said: My nephew, what do you see?"
+  },
+  "waraqa-5": {
+   "w": "Waraqah ibn Nawfal",
+   "q": "This is the Namus whom Allah sent down to Moses, may Allah bless him and grant him peace. How I wish I were a young man now. How I wish I could be alive when your people drive you out.",
+   "say": "When he heard what had happened, Waraqah said: This is the Namus whom Allah sent down to Moses, may Allah bless him and grant him peace. How I wish I were a young man now. How I wish I could be alive when your people drive you out."
+  },
+  "waraqa-6": {
+   "w": "The Prophet ﷺ",
+   "q": "Will they drive me out?",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: Will they drive me out?"
+  },
+  "waraqa-7": {
+   "w": "Waraqah ibn Nawfal",
+   "q": "Yes. No man has ever brought what you have brought without being met with hostility. If I live to see your day, I will support you with all my strength.",
+   "say": "Waraqah said: Yes. No man has ever brought what you have brought without being met with hostility. If I live to see your day, I will support you with all my strength."
+  },
+  "waraqa-8": {
+   "n": "The Namus is the keeper of secrets. Here it means Jibril, the angel Gabriel, peace be upon him. As for the house of Waraqah, we did not find its location in the sources we checked, so its place here is approximate.",
+   "say": "The Namus is the keeper of secrets. Here it means Jibril, the angel Gabriel, peace be upon him. As for the house of Waraqah, we did not find its location in the sources we checked, so its place here is approximate."
+  },
+  "fatra-1": {
+   "w": "Aishah, may Allah be pleased with her",
+   "q": "Before long, Waraqah died, and the revelation paused.",
+   "say": "Aishah, may Allah be pleased with her, said: Before long, Waraqah died, and the revelation paused."
+  },
+  "fatra-2": {
+   "n": "Night followed day, and no revelation came. There is no authentic hadith that sets how long this lasted.",
+   "say": "Night followed day, and no revelation came. There is no authentic hadith that sets how long this lasted."
+  },
+  "sawt-1": {
+   "n": "Then the revelation returned. These are the words of the Prophet ﷺ about what happened, as Al-Bukhari narrated them, in translation.",
+   "say": "Then the revelation returned. These are the words of the Prophet, peace and blessings be upon him, about what happened, as Al-Bukhari narrated them, in translation."
+  },
+  "sawt-2": {
+   "w": "The Prophet ﷺ",
+   "q": "I stayed in seclusion at Hira. When I had completed my stay, I came down.",
+   "say": "The Messenger of Allah, peace and blessings be upon him, said: I stayed in seclusion at Hira. When I had completed my stay, I came down."
+  },
+  "sawt-3": {
+   "w": "The Prophet ﷺ",
+   "q": "Then I was called. I looked to my right and saw nothing. I looked to my left and saw nothing. I looked ahead of me and saw nothing. I looked behind me and saw nothing.",
+   "say": "He said: Then I was called. I looked to my right and saw nothing. I looked to my left and saw nothing. I looked ahead of me and saw nothing. I looked behind me and saw nothing."
+  },
+  "sawt-4": {
+   "w": "The Prophet ﷺ",
+   "q": "Then I heard a voice from the sky. I raised my eyes, and there was the angel who had come to me at Hira, sitting on a chair between the sky and the earth.",
+   "say": "He said: Then I heard a voice from the sky. I raised my eyes, and there was the angel who had come to me at Hira, sitting on a chair between the sky and the earth."
+  },
+  "sawt-5": {
+   "w": "The Prophet ﷺ",
+   "q": "I was terrified of him, so I went back and said: Wrap me up.",
+   "say": "He said: I was terrified of him, so I went back and said: Wrap me up."
+  },
+  "qum-1": {
+   "w": "The Prophet ﷺ",
+   "q": "I came to Khadijah and said: Cover me, and pour cold water over me.",
+   "say": "He, peace and blessings be upon him, said: I came to Khadijah and said: Cover me, and pour cold water over me."
+  },
+  "qum-3": {
+   "n": "Jabir, may Allah be pleased with him, called these verses the first to come down. But his hadith mentions the angel who had already come at Hira, which shows that the verses of Hira came first.",
+   "say": "Jabir, may Allah be pleased with him, called these verses the first to come down. But his hadith mentions the angel who had already come at Hira, which shows that the verses of Hira came first."
+  },
+  "qum-4": {
+   "w": "Jabir ibn Abdullah, may Allah be pleased with them both",
+   "q": "Then the revelation grew intense, and came one after another.",
+   "say": "Jabir said: Then the revelation grew intense, and came one after another."
+  },
+  "qum-5": {
+   "n": "First came the opening of Surah Al-Alaq. Then, after the pause, came the opening of Surah Al-Muddaththir. And from here, the call began.",
+   "say": "First came the opening of Surah Al-Alaq. Then, after the pause, came the opening of Surah Al-Muddath-thir. And from here, the call began."
+  }
+ },
+ "finds": {
+  "nadwa": {
+   "n": "Dar an-Nadwa",
+   "say": "This is Dar an-Nadwa, the house of Qusayy ibn Kilab. Quraysh would not consult on any matter except here. It stood north of the Kaaba. Its shape here is our best estimate."
+  },
+  "humayd": {
+   "n": "House of Humayd ibn Zuhayr",
+   "say": "This is the house of Humayd ibn Zuhayr, the first square house in Makkah. People used to build their houses round, out of reverence for the Kaaba."
+  },
+  "judan": {
+   "n": "House of Ibn Jud'an",
+   "say": "This is the house of Ibn Jud'an, on the valley at the entrance to Ajyad. The pact of Al-Fudul was made here."
+  },
+  "top": {
+   "n": "Summit of Mount Hira",
+   "say": "This is the summit of Mount Hira, known today as Jabal an-Nur, the Mountain of Light. Its shape comes from real elevation data, but the actual peak is sharper than what you see."
+  },
+  "qubays": {
+   "n": "Mount Abu Qubays",
+   "say": "This is Mount Abu Qubays, overlooking As-Safa. It is one of the two mountains called the Akhshabs of Makkah. Its shape here comes from real measurements of the land."
+  },
+  "wadi": {
+   "n": "The Valley of Ibrahim",
+   "say": "This is the Valley of Ibrahim, the flood channel of Makkah. It passed between the Kaaba and As-Safa, through the houses. That is why floods used to reach the Kaaba."
+  }
+ }
+}
