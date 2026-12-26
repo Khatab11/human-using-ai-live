@@ -185,6 +185,20 @@ details.box .in2{border-top:var(--line);padding:20px 26px 24px}
 .foot{max-width:1140px;margin:0 auto 30px;padding:0 20px}
 .foot .row{display:flex;justify-content:space-between;gap:10px;color:#1a1a19;background:rgba(244,244,241,.86);padding:5px 12px 7px;border:var(--line);font:500 14px/1.4 var(--disp)}
 
+/* strict order: a lesson opens after the one before it was really watched */
+.les a.lock,.side a.lock{cursor:not-allowed}
+.les .lock img{filter:grayscale(1) brightness(.45)}.les .lock b,.side .lock>span:not(.d),.side .lock>b{color:#a3a39d}
+.les a.lock:hover{background:none;color:inherit}.les a.lock:hover small,.les a.lock:hover .d{color:var(--g3)}
+.lock .ck{border-color:transparent!important;color:var(--g3)}.lock .ck .i{visibility:visible!important}.les .lock .ck .i{width:20px;height:20px}.side .lock .ck .i{width:16px;height:16px}
+.les .lock small.hint{display:block;color:var(--ink);font-weight:500}
+.side .hint{grid-column:2/-1;font-size:14px;line-height:1.45;color:var(--ink);font-weight:500}
+.order{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:15px;line-height:1.5;color:var(--g4)}.order .i{margin-top:3px}
+.seen{margin:14px 0 18px;font-size:15.5px;line-height:1.5;color:var(--g4)}.seen .pbar{height:10px;margin:0 0 8px}.seen.ok .t{color:var(--green);font-weight:600}
+.lockmsg{display:flex;gap:12px;align-items:flex-start;padding:14px 26px 16px;font-weight:600}.lockmsg .i{margin-top:5px}
+.over p{color:var(--g4);max-width:34em}
+
+@media (min-width:981px){.split .seen{margin-bottom:0}}
+
 /* quiz */
 .qbar{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;padding:14px 26px 0}.qbar i{height:10px;border:2px solid #8d8d88}.qbar .now{border-color:var(--ink);background:var(--ink)}.qbar .ok{background:var(--green);border-color:var(--green)}.qbar .no{background:#e0302a;border-color:#e0302a}
 .quiz h3{font:700 clamp(21px,2.2vw,28px)/1.5 var(--disp);margin-bottom:18px;max-width:34em}.quiz h3:focus{outline:none}
@@ -264,7 +278,7 @@ html[lang=en] .hero h1{line-height:.98}
 <path d="M8 18H21" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none"><path d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" stroke-width="2" stroke="currentColor"/>
 <path d="M2 12H22" stroke-width="2" stroke="currentColor"/>
 <path d="M10.2 2.2L8 7V17L10.2 21.8" stroke-width="2" stroke="currentColor"/>
-<path d="M13.8 2.2L16 7V17L13.8 21.8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none"><path d="M5 9L12 16L19 9" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none"><path d="M6 6L18 18" stroke-width="2" stroke="currentColor"/>
+<path d="M13.8 2.2L16 7V17L13.8 21.8" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none"><path d="M5 9L12 16L19 9" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none"><path d="M4 10.5H20V21H4V10.5Z" stroke-width="2" stroke="currentColor"/><path d="M7.5 10.5V3H16.5V10.5" stroke-width="2" stroke="currentColor"/><path d="M12 14V17.5" stroke-width="2" stroke="currentColor"/></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none"><path d="M6 6L18 18" stroke-width="2" stroke="currentColor"/>
 <path d="M18 6L6 18" stroke-width="2" stroke="currentColor"/></symbol></svg>
 
 <header class="top" id="topbar"><div class="in">
@@ -310,6 +324,7 @@ html[lang=en] .hero h1{line-height:.98}
       <div><b class="n" id="pgN">0</b> <span class="sm" id="pgS"></span></div>
       <div class="pbar"><i id="pgB"></i></div>
       <a class="btn go" href="#e1-00-intro"><span data-en="Start the course">ابدأ الكورس</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a>
+    <p class="order"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg><span data-en="Lessons open in order. Watch one to the end and the next one opens.">الدروس بتفتح بالترتيب. اتفرج على الدرس كامل، يفتح اللي بعده.</span></p>
     </section>
     <section class="box pad" aria-label="محتاج إيه" data-en-label="What you need">
       <h3 data-en="What do you need to start?">محتاج إيه علشان تبدأ؟</h3>
@@ -330,11 +345,13 @@ html[lang=en] .hero h1{line-height:.98}
 <div class="wrap" id="lesson" hidden>
   <main class="main" id="pane">
     <section class="box quiz" id="qzB" aria-label="الامتحان" data-en-label="Quiz" hidden><div class="bar"><h2 id="qzT" tabindex="-1"></h2><span class="sm" id="qzN"></span></div><div class="qbar" id="qzP" aria-hidden="true"></div><div class="pad" id="qz"></div></section>
+    <p class="box lockmsg" id="lockM" role="status" hidden></p>
     <div id="ctlQ"></div>
     <section class="box" aria-label="الدرس" data-en-label="Lesson">
       <div class="stage" id="stage"></div>
       <div class="lh"><span class="sm" id="lEp"></span><h1 id="lT" tabindex="-1"></h1>
         <p class="sm en vnote">The video is in Arabic for now. An English version is planned.</p>
+        <div class="seen" id="seen"></div>
         <div id="ctlM"><div class="ctl" id="ctl"><a class="btn o" id="prev"><svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg><span data-en="Previous">اللي فات</span></a><a class="btn o" id="next"><span data-en="Next">اللي بعده</span><svg class="i" aria-hidden="true"><use href="#i-arrow-left"/></svg></a><button class="btn o sp" type="button" id="shape"></button></div></div>
       </div>
     </section>
@@ -377,16 +394,28 @@ const mins=s=>en()?`${Math.round(s/60)} min`:count(Math.round(s/60),'دقيقة'
 
 // progress: this browser only. {d:{id:1}, p:{id:seconds}, q:{episode:best score}, last:id, shape:'w'|'v'}
 const best=n=>S.q[n]==null?W('5 أسئلة','5 questions'):`${S.q[n]}/5`;
-let S={d:{},p:{},q:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem('hua-course')||'{}'))}catch(e){}
+let S={d:{},p:{},q:{},w:{}};try{S=Object.assign(S,JSON.parse(localStorage.getItem('hua-course')||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem('hua-course',JSON.stringify(S))}catch(e){}};
 const doneN=()=>ALL.filter(l=>S.d[l.id]).length;
-const resume=()=>{const l=ALL.find(l=>l.id===S.last);if(l&&!S.d[l.id])return l;const i=l?ALL.indexOf(l):-1;return ALL.slice(i+1).find(x=>!S.d[x.id])||ALL.find(x=>!S.d[x.id])||ALL[0]};
+// ── strict order. w:{id:"0110…"} = which seconds of a lesson really played; NEED of them opens the next one. Skipping ahead counts for nothing. ──
+const NEED=.95;
+const before=x=>{const o=[];for(const y of SEQ){if(y===x)break;if(!y.q)o.push(y)}return o}; // quizzes never block
+const isOpen=x=>!!(x.q?S.q[x.e.n]!=null:S.d[x.id])||before(x).every(l=>S.d[l.id]);
+const firstLeft=()=>ALL.find(l=>!S.d[l.id])||ALL[0];
+const seen=l=>S.d[l.id]?1:[...(S.w[l.id]||'')].filter(c=>c==='1').length/l.d;
+const why=()=>W(`كمّل درس «${esc(lt(firstLeft()))}» الأول، علشان يفتح.`,`Finish “${esc(lt(firstLeft()))}” first to open it.`);
+const row=(x,cls='')=>isOpen(x)?`href="#${x.id}" class="${cls} ${(x.q?S.q[x.e.n]!=null:S.d[x.id])?'done':''}"`:`role="link" aria-disabled="true" tabindex="0" data-lock class="${cls} lock"`;
+const box=x=>`<i class="ck">${ic(isOpen(x)?'check':'lock')}</i>`;
+const tell=e=>{const a=e.target.closest('[data-lock]');if(!a||(e.type==='keydown'&&e.key!=='Enter'&&e.key!==' '))return;e.preventDefault();
+  document.querySelectorAll('.hint').forEach(x=>x.remove());const p=a.closest('.les')?a.querySelector('b').parentElement:a;p.insertAdjacentHTML('beforeend',`<small class="hint" role="status">${why()}</small>`)};
+addEventListener('click',tell);addEventListener('keydown',tell);
+const resume=()=>{const l=ALL.find(l=>l.id===S.last);return l&&!S.d[l.id]&&isOpen(l)?l:firstLeft()};
 
 const CAN=['تفهم الـAI بيشتغل إزاي، وليه بيغلط بثقة','تعرف الموديل بيشوف إيه من كلامك، وبيقوى فين وبيضعف فين','تعرف إيه اللي ينفع تحطّه فيه، وتظبط الخصوصية','تكتب طلب واضح يطلّع نتيجة صح من أول مرة','تنظّم شغلك المتكرر بالمشاريع والتعليمات والمهارات','تراجع أي ناتج، وتمسك غلطه قبل ما تسلّمه','تسلّم مهمة كاملة لوكيل ذكي بحدود وصلاحيات واضحة','تستخدم الصور والفيديو المتولّدين صح، وتقول إنهم متولّدين','تقيس: الـAI وفّر لك وقت فعلًا ولا لأ؟'],CAN_EN=['Understand how AI works, and why it is wrong with confidence','Know what the model sees of your words, and where it is strong or weak','Know what is safe to put in it, and set your privacy','Write a clear request that gets the right result the first time','Organise repeated work with projects, instructions and skills','Check any result and catch its mistakes before you hand it in','Hand a whole task to an AI agent with clear limits and permissions','Use generated images and video properly, and say they are generated','Measure it: did AI really save you time or not?'];
 
 function home(){
   $('#can').innerHTML=W(CAN,CAN_EN).map(t=>`<li>${ic('check')}<span>${t}</span></li>`).join('');
-  $('#eps').innerHTML=EPS.map(e=>{const L=e.l.filter(l=>l.id!=='e1-00-intro');return `<section class="box ep" aria-label="${W('الحلقة','Episode')} ${e.n}"><div class="bar"><h2>${eh(e)}</h2><span class="sm">${lessons(L.length)} · ${mins(L.reduce((a,l)=>a+l.d,0))}</span></div><p class="de">${ed(e)}</p><ol class="les">${L.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}"><img src="course/img/${l.id}.jpg" alt="" loading="lazy" width="104" height="72"><span><b>${esc(lt(l))}</b>${l.s.length?`<small>${esc(ls(l)[0])}</small>`:''}</span><span class="d">${mm(l.d)}<i class="ck">${ic('check')}</i></span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="qz ${S.q[e.n]!=null?'done':''}"><span><b>${qt(e)}</b><small>${W('اختيارات، والنتيجة والشرح على طول','Multiple choice, with the answer explained at once')}</small></span><span class="d"><span dir="auto">${best(e.n)}</span><i class="ck">${ic('check')}</i></span></a></li></ol><div class="epf"><div><b>${W('ملف الحلقة:','Episode file:')}</b> <span>${W('الملخص والصيغ الجاهزة والتمرين','the summary, ready-made prompts and the exercise, in Arabic')}</span></div><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>${W('نزّل الـPDF','Download the PDF')}</span></a></div></section>`}).join('');
+  $('#eps').innerHTML=EPS.map(e=>{const L=e.l.filter(l=>l.id!=='e1-00-intro');return `<section class="box ep" aria-label="${W('الحلقة','Episode')} ${e.n}"><div class="bar"><h2>${eh(e)}</h2><span class="sm">${lessons(L.length)} · ${mins(L.reduce((a,l)=>a+l.d,0))}</span></div><p class="de">${ed(e)}</p><ol class="les">${L.map(l=>`<li><a ${row(l)}><img src="course/img/${l.id}.jpg" alt="" loading="lazy" width="104" height="72"><span><b>${esc(lt(l))}</b>${l.s.length?`<small>${esc(ls(l)[0])}</small>`:''}</span><span class="d">${mm(l.d)}${box(l)}</span></a></li>`).join('')}<li><a ${row(QZ[e.n-1],'qz')}><span><b>${qt(e)}</b><small>${W('اختيارات، والنتيجة والشرح على طول','Multiple choice, with the answer explained at once')}</small></span><span class="d"><span dir="auto">${best(e.n)}</span>${box(QZ[e.n-1])}</span></a></li></ol><div class="epf"><div><b>${W('ملف الحلقة:','Episode file:')}</b> <span>${W('الملخص والصيغ الجاهزة والتمرين','the summary, ready-made prompts and the exercise, in Arabic')}</span></div><a class="btn o" href="${e.pdf}" download>${ic('download')}<span>${W('نزّل الـPDF','Download the PDF')}</span></a></div></section>`}).join('');
   const n=doneN(),r=resume(),started=n>0||S.last;
   $('#pgT').textContent=n===ALL.length?W('خلّصت الكورس. برافو عليك.','You finished the course. Well done.'):started?W('تقدّمك','Your progress'):W('الكورس كله','The whole course');
   $('#pgN').textContent=started?`${n}/${ALL.length}`:ALL.length;$('#pgS').textContent=started?W('فيديو خلص','videos done'):`${W('فيديو قصير','short videos')} · ${mins(ALL.reduce((a,l)=>a+l.d,0))}`;$('#pgB').style.width=100*n/ALL.length+'%';
@@ -396,11 +425,24 @@ function home(){
 let cur=null,vid=null,cues=[],timer=0;
 const phone=()=>innerWidth<=640,shape=()=>S.shape||(phone()?'v':'w');
 function count2(){const n=doneN();$('#sdN').textContent=`${n}/${ALL.length}`;$('#sdB').style.width=100*n/ALL.length+'%'}
-function side(){count2();$('#list').innerHTML=EPS.map(e=>`<details ${e===cur.e?'open':''}><summary><span>${e.n}. ${et(e)}</span>${ic('chevron-down')}</summary><ol>${e.l.map(l=>`<li><a href="#${l.id}" class="${S.d[l.id]?'done':''}" ${l===cur?'aria-current="true"':''}><i class="ck">${ic('check')}</i><span>${esc(lt(l))}</span><span class="d">${mm(l.d)}</span></a></li>`).join('')}<li><a href="#quiz-${e.n}" class="${S.q[e.n]!=null?'done':''}" ${cur.q&&cur.e===e?'aria-current="true"':''}><i class="ck">${ic('check')}</i><b>${qt(e)}</b><span class="d" dir="auto">${best(e.n)}</span></a></li></ol></details>`).join('');
+function side(){count2();$('#list').innerHTML=EPS.map(e=>`<details ${e===cur.e?'open':''}><summary><span>${e.n}. ${et(e)}</span>${ic('chevron-down')}</summary><ol>${e.l.map(l=>`<li><a ${row(l)} ${l===cur?'aria-current="true"':''}>${box(l)}<span>${esc(lt(l))}</span><span class="d">${mm(l.d)}</span></a></li>`).join('')}<li><a ${row(QZ[e.n-1])} ${cur.q&&cur.e===e?'aria-current="true"':''}>${box(QZ[e.n-1])}<b>${qt(e)}</b><span class="d" dir="auto">${best(e.n)}</span></a></li></ol></details>`).join('');
   center()}
 function center(){const b=$('#list'),a=b.querySelector('[aria-current]');if(wide.matches&&a)b.scrollTop+=a.getBoundingClientRect().top-b.getBoundingClientRect().top-b.clientHeight/2}
 document.fonts.ready.then(center);
-const mark=l=>{if(!S.d[l.id]){S.d[l.id]=1;save();count2();const a=document.querySelector(`#list a[href="#${l.id}"]`);if(a)a.classList.add('done')}};
+const mark=l=>{if(S.d[l.id])return;S.d[l.id]=1;delete S.w[l.id];save();
+  const b=$('#list'),y=b.scrollTop,op=[...b.querySelectorAll('details')].map(d=>d.open);side();b.querySelectorAll('details').forEach((d,i)=>d.open=op[i]);b.scrollTop=y;around(cur);meter()};
+function meter(){const l=cur,ok=!!S.d[l.id],p=Math.min(100,Math.floor(100*seen(l)/NEED)),n=SEQ[SEQ.indexOf(l)+1],m=$('#seen');m.classList.toggle('ok',ok);
+  m.innerHTML=`<div class="pbar"><i style="width:${ok?100:p}%"></i></div><span class="t">${ok?(n.q?W('الدرس خلص، والامتحان اتفتح.','Lesson done. The quiz is open.'):W('الدرس خلص، واللي بعده اتفتح.','Lesson done. The next one is open.')):W(`شفت ${p}% من الدرس. ${n.q?'الامتحان':'الدرس اللي بعده'} يفتح لما تتفرج عليه كامل.`,`You watched ${p}% of this lesson. The ${n.q?'quiz':'next lesson'} opens when you watch it all.`)}</span>`;
+  const k=$('#lockM');if(!k.hidden)k.innerHTML=lockText()}
+let no=null;const lockText=()=>`${ic('lock')}<span>${W(`«${esc(no.q?qt(no.e):lt(no))}» لسه مقفول. كمّل الدرس ده الأول، والدروس تفتح بالترتيب.`,`“${esc(no.q?qt(no.e):lt(no))}” is still locked. Finish this lesson first. Lessons open in order.`)}</span>`;
+// count only what plays: a second counts when the picture moved through it at normal speed (up to 2.5x), never when it was skipped
+function watch(v,l){let a=null,w=0,shown=-1;const cut=()=>{a=null};for(const e of ['seeking','pause','waiting','emptied'])v.addEventListener(e,cut);
+  v.addEventListener('timeupdate',()=>{if(v!==vid||!v.duration||v.seeking||S.d[l.id])return;const t=v.currentTime,now=performance.now();
+    if(a!=null&&t>a&&v.playbackRate<=2.5&&t-a<=(now-w)/1000*v.playbackRate+.6){const s=(S.w[l.id]||'').padEnd(l.d,'0').split(''),k=l.d/v.duration;
+      for(let i=Math.floor(a*k);i<=Math.min(l.d-1,Math.floor(t*k));i++)s[i]='1';S.w[l.id]=s.join('');
+      if(seen(l)>=NEED)mark(l);else{const p=Math.floor(100*seen(l)/NEED);if(p!==shown){shown=p;save();meter()}}}
+    a=t;w=now})}
+const gap=l=>{const s=(S.w[l.id]||'').padEnd(l.d,'0');return Math.max(0,s.indexOf('0'))};
 // controls sit in the right pane on wide screens, under the video on small ones
 const wide=matchMedia('(min-width:981px)'),place=()=>$(wide.matches?'#ctlS':cur&&cur.q?'#ctlQ':'#ctlM').append($('#ctl'));wide.addEventListener('change',place);place();
 const shapeWord=()=>{$('#shape').innerHTML=`<span>${shape()==='w'?W('فيديو بالطول','Portrait video'):W('فيديو بالعرض','Landscape video')}</span>`};
@@ -408,9 +450,9 @@ function player(play,at){clearInterval(timer);const l=cur,s=shape(),st=$('#stage
   st.innerHTML=`<video controls playsinline preload="metadata" poster="course/img/${l.id}.jpg" src="${MEDIA}${s}/${l.id}.mp4"><track kind="subtitles" srclang="ar" label="العربية" src="course/sub/${s}/${l.id}.vtt"></video>`;
   const v=vid=st.querySelector('video');let last=0;
   v.addEventListener('loadedmetadata',()=>{const p=at??S.p[l.id]??0;if(p>3&&p<v.duration-8)v.currentTime=p},{once:true});
-  v.addEventListener('timeupdate',()=>{if(v!==vid||!v.readyState)return;const t=v.currentTime;/* a player being closed reports 0 */if(Math.abs(t-last)>4){last=t;S.p[l.id]=Math.round(t);save()}if(v.duration&&t>v.duration*.92)mark(l);
+  v.addEventListener('timeupdate',()=>{if(v!==vid||!v.readyState)return;const t=v.currentTime;/* a player being closed reports 0 */if(Math.abs(t-last)>4){last=t;S.p[l.id]=Math.round(t);save()}
     let k=-1;cues.forEach((c,i)=>{if(t>=c[0])k=i});document.querySelectorAll('#tr button').forEach((b,i)=>b.classList.toggle('on',i===k))});
-  v.addEventListener('ended',()=>{mark(l);delete S.p[l.id];save();ended()});
+  watch(v,l);v.addEventListener('ended',()=>{if(v!==vid)return;delete S.p[l.id];save();S.d[l.id]?ended():missed(l,v)});
   v.addEventListener('error',()=>{st.insertAdjacentHTML('beforeend','<div class="over"><b>'+W('الفيديو ما اشتغلش.','The video didn’t load.')+'</b><button class="btn" type="button">'+W('جرّب تاني','Try again')+'</button></div>');st.querySelector('.over button').onclick=()=>player(true)});
   if(play)v.play().catch(()=>{});
   shapeWord();
@@ -420,6 +462,9 @@ function player(play,at){clearInterval(timer);const l=cur,s=shape(),st=$('#stage
     $('#tr').innerHTML=cues.map((c,i)=>`<button type="button" data-i="${i}">${esc(c[1])}</button> `).join('')})}
 $('#tr').onclick=e=>{const b=e.target.closest('button');if(b&&vid){vid.currentTime=cues[+b.dataset.i][0]+.01;vid.play().catch(()=>{});$('#stage').scrollIntoView({behavior:still?'auto':'smooth',block:'center'})}};
 $('#shape').onclick=()=>{const t=vid&&vid.duration?vid.currentTime/vid.duration:0,p=vid&&!vid.paused;S.shape=shape()==='w'?'v':'w';save();player(p,t*cur.d)};
+function missed(l,v){if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});const o=document.createElement('div');o.className='over';
+  o.innerHTML=`<b>${W('فاتك جزء من الدرس.','You skipped part of this lesson.')}</b><p>${W('علشان يفتح اللي بعده، اتفرج على الجزء اللي عدّيته.','Watch the part you skipped to open the next one.')}</p><div class="row"><button class="btn" type="button">${ic('play')}<span>${W('كمّل من','Continue from')} ${mm(gap(l))}</span></button></div>`;
+  o.querySelector('button').onclick=()=>{o.remove();v.currentTime=gap(l)/l.d*v.duration;v.play().catch(()=>{})};$('#stage').append(o)}
 function ended(){const i=ALL.indexOf(cur),n=ALL[i+1],st=$('#stage');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
   const o=document.createElement('div');o.className='over';
   if(!n||n.e!==cur.e)o.innerHTML=`<b>${n?W(`خلّصت دروس الحلقة ${cur.e.n}.`,`You finished the lessons of episode ${cur.e.n}.`):W('خلّصت دروس الكورس. برافو عليك.','You finished every lesson. Well done.')}</b><div class="row"><a class="btn" href="#quiz-${cur.e.n}"><span>${W('ابدأ الامتحان','Start the quiz')}</span>${ic('arrow-left')}</a><a class="btn o" href="#exB" data-ex>${n?W('شوف التمرين','See the exercise'):W('شوف خطة الـ90 يوم','See the 90-day plan')}</a></div>`;
@@ -428,8 +473,8 @@ function ended(){const i=ALL.indexOf(cur),n=ALL[i+1],st=$('#stage');if(document.
     o.querySelector('button').onclick=()=>{clearInterval(timer);o.remove()}}
   st.append(o);const x=o.querySelector('[data-ex]');if(x)x.onclick=e=>{e.preventDefault();o.remove();$('#exB').scrollIntoView({behavior:still?'auto':'smooth'})}}
 function closeVid(){if(vid){const v=vid;vid=null;v.pause();v.removeAttribute('src');v.load();$('#stage').innerHTML=''}}
-function around(l){const i=SEQ.indexOf(l);for(const [q,x] of [['#prev',SEQ[i-1]],['#next',SEQ[i+1]]]){const a=$(q);if(x){a.href='#'+x.id;a.removeAttribute('aria-disabled')}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}}
-  const z=!!l.q;for(const c of $('#pane').children)if(c.id==='qzB')c.hidden=!z;else if(c.id!=='ctlQ')c.hidden=z;$('#shape').hidden=z;place()}
+function around(l){const i=SEQ.indexOf(l);for(const [q,x] of [['#prev',SEQ[i-1]],['#next',SEQ[i+1]]]){const a=$(q);const u=a.querySelector('use'),sh=q==='#prev'?'arrow-right':'arrow-left';u.setAttribute('href','#i-'+(x&&!isOpen(x)?'lock':sh));if(x&&isOpen(x)){a.href='#'+x.id;a.removeAttribute('aria-disabled')}else{a.removeAttribute('href');a.setAttribute('aria-disabled','true')}}
+  const z=!!l.q;for(const c of $('#pane').children)if(c.id==='qzB')c.hidden=!z;else if(c.id!=='ctlQ')c.hidden=z;$('#shape').hidden=z;$('#lockM').hidden=true;place()}
 // ── quiz: one question at a time, the answer is explained at once, only the best score is kept ──
 let run=null;
 function quiz(z){cur=z;closeVid();around(z);side();document.title=`${qt(z.e)} · ${NAME()}`;$('#qzT').textContent=qt(z.e);run={i:0,r:[]};ask()}
@@ -448,7 +493,7 @@ function result(){const z=cur,n=z.q.filter((Q,k)=>run.r[k]===Q.a).length,e=EPS[E
   $('#pane').scrollTop=0;if(!wide.matches)scrollTo(0,0);$('#qzQ').focus({preventScroll:true})}
 function show(l,play){cur=l;S.last=l.id;save();around(l);words();side();player(play)}
 // everything on the lesson screen except the player, so switching the language does not restart the video
-function words(){const l=cur,k=l.e.l.indexOf(l);
+function words(){const l=cur,k=l.e.l.indexOf(l);meter();
   $('#lEp').textContent=eh(l.e);$('#lT').textContent=lt(l);document.title=`${lt(l)} · ${NAME()}`;
   $('#takeB').hidden=!l.s.length;$('#take').innerHTML=ls(l).map(s=>`<li>${esc(s)}</li>`).join('');
   $('#srB').hidden=!l.src.length;$('#srB').open=$('#trB').open=false;$('#srT').textContent=`${W('المصادر','Sources')} (${l.src.length})`;$('#srcs').innerHTML=l.src.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('');
@@ -456,9 +501,9 @@ function words(){const l=cur,k=l.e.l.indexOf(l);
 
 let first=true;
 const backWord=()=>{const b=$('#back'),t=$('#lesson').hidden?W('الموقع','Site'):W('صفحة الكورس','Course page');b.querySelector('span').textContent=t;b.setAttribute('aria-label',t)};
-function route(){clearInterval(timer);const l=SEQ.find(l=>'#'+l.id===location.hash);
+function route(){clearInterval(timer);let l=SEQ.find(l=>'#'+l.id===location.hash);no=null;if(l&&!isOpen(l)){no=l;l=firstLeft();history.replaceState(null,'','#'+l.id)}
   document.documentElement.classList.toggle('split',!!l);$('#home').hidden=!!l;$('#lesson').hidden=!l;const b=$('#back');b.href=l?'#':'./';backWord();
-  if(l){$('#tz').pause();l.q?quiz(l):show(l,!first);scrollTo(0,0);$('#pane').scrollTop=0;if(!first)$(l.q?'#qzT':'#lT').focus({preventScroll:true})}
+  if(l){$('#tz').pause();l.q?quiz(l):show(l,!first&&!no);if(no){const m=$('#lockM');m.innerHTML=lockText();m.hidden=false}scrollTo(0,0);$('#pane').scrollTop=0;if(!first)$(l.q?'#qzT':'#lT').focus({preventScroll:true})}
   else{closeVid();document.title=TITLE();home();if(!first)scrollTo(0,0);if(!still&&$('#tz').muted)$('#tz').play().catch(()=>{})}
   $('#topbar').classList.remove('up');first=false}
 const TITLE_AR=document.title,TITLE=()=>W(TITLE_AR,'AI at Work · Free course | Human Using AI');
@@ -469,7 +514,7 @@ function applyLang(l){LANG=l;const h=document.documentElement;h.lang=l;h.dir=l==
   document.querySelectorAll('[data-lang]').forEach(b=>{b.textContent=en()?'عربي':'EN';b.lang=en()?'ar':'en';b.setAttribute('aria-label',en()?'اقرأ بالعربي':'Read in English')});h.classList.remove('lx')}
 applyLang(LANG);
 document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{applyLang(en()?'ar':'en');backWord();try{localStorage.setItem('hua-lang',LANG)}catch(e){}
-  if(!$('#lesson').hidden){if(cur.q){const r=run;quiz(cur);if(r.r.length>=cur.q.length&&r.i>=cur.q.length){run=r;result()}else{run={i:Math.min(r.r.length,cur.q.length-1),r:r.r.slice(0,cur.q.length-1)};ask()}}else{words();shapeWord();side();const o=$('#stage .over');if(o&&vid&&vid.ended){clearInterval(timer);o.remove();ended()}}}
+  if(!$('#lesson').hidden){if(cur.q){const r=run;quiz(cur);if(r.r.length>=cur.q.length&&r.i>=cur.q.length){run=r;result()}else{run={i:Math.min(r.r.length,cur.q.length-1),r:r.r.slice(0,cur.q.length-1)};ask()}}else{words();shapeWord();side();const o=$('#stage .over');if(o&&vid&&vid.ended){clearInterval(timer);o.remove();S.d[cur.id]?ended():missed(cur,vid)}}}
   else{document.title=TITLE();home()}});
 addEventListener('hashchange',route);route();
 
@@ -488,3 +533,4 @@ $('#tz').addEventListener('ended',()=>{const v=$('#tz');v.controls=false;$('#tzG
 (()=>{const t=$('#topbar');let y0=scrollY;addEventListener('scroll',()=>{const y=scrollY,d=y-y0;if(Math.abs(d)<6&&y>90)return;t.classList.toggle('up',d>0&&y>90);y0=y},{passive:true})})();
 </script>
 </body></html>
+
