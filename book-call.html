@@ -180,6 +180,7 @@ html[lang=ar] .opts button{font-family:var(--disp);text-transform:none;font-size
 .f .mono{color:var(--g3)}
 .f input,.f textarea{border:var(--line);background:rgba(0,0,0,.35);padding:12px 14px;font-size:16px;outline:none}
 .f textarea{min-height:96px;resize:vertical}
+.f ::placeholder{color:#9a9a94;opacity:1}
 .f input:focus,.f textarea:focus{box-shadow:4px 4px 0 var(--ink)}
 .go{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:14px}
 .btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--disp);letter-spacing:.08em;text-transform:uppercase;padding:15px 22px;border:var(--thick);background:var(--ink);color:var(--paper);box-shadow:var(--sh);cursor:pointer;text-decoration:none;transition:transform var(--t-press),box-shadow var(--t-press)}
@@ -287,8 +288,8 @@ html.xl .line span{width:max-content;max-width:none}
     <div class="pad">
       <div class="sum"><svg class="i" aria-hidden="true" style="width:24px;height:24px"><use href="#i-calendar"/></svg><b id="sumWhen">—</b><span class="kd" id="sumKind"></span><span class="mono" id="sumIst"></span><button class="chg" type="button" id="chg" data-ar="غيّر">Change</button></div>
       <form class="f" id="form" novalidate>
-        <label><span class="mono" data-ar="اسمك">Your name</span><input name="name" autocomplete="name" data-req></label>
-        <label><span class="mono" data-ar="إيميلك">Your email</span><input name="email" type="email" autocomplete="email" data-req></label>
+        <label><span class="mono" data-ar="اسمك">Your name</span><input name="name" autocomplete="name" data-req data-ph-ar="مثلاً: سارة محمود" placeholder="e.g. Sara Mahmoud"></label>
+        <label><span class="mono" data-ar="إيميلك">Your email</span><input name="email" type="email" autocomplete="email" data-req data-ph-ar="sara@example.com" placeholder="sara@example.com"></label>
         <!-- learn -->
         <div class="grp w" data-for="learn">
           <div class="w"><span class="mono" data-ar="إنت فين دلوقتي؟">Where are you now?</span><div class="opts" data-name="level"><button type="button" data-v="Student" data-ar="طالب">Student</button><button type="button" data-v="Junior" data-ar="جونيور">Junior</button><button type="button" data-v="Switching careers" data-ar="بغيّر مجالي">Switching careers</button></div></div>
@@ -297,19 +298,19 @@ html.xl .line span{width:max-content;max-width:none}
         <!-- consult: project context, so he understands the project before the call -->
         <div class="grp w" data-for="consult">
           <p class="ctx w" data-ar="<b>كونتكست المشروع.</b> كل ما تكتب أكتر، كل ما أجي المكالمة فاهم وأفيدك أسرع."><b>Project context.</b> The more you tell me here, the more useful the call. I read it all before we talk.</p>
-          <label><span class="mono" data-ar="اسم المشروع *">Project name *</span><input name="project" data-req></label>
+          <label><span class="mono" data-ar="اسم المشروع *">Project name *</span><input name="project" data-req data-ph-ar="مثلاً: تطبيق حجز ملاعب" placeholder="e.g. Pitch booking app"></label>
           <label><span class="mono" data-ar="لمين؟ *">Who is it for? *</span><input name="audience" data-req data-ph-ar="مثلاً: لاعيبة كورة هواة" placeholder="e.g. Amateur football players"></label>
-          <label class="w"><span class="mono" data-ar="المشروع بيعمل إيه؟ *">What does it do? *</span><input name="what" data-req data-ph-ar="في سطر واحد" placeholder="In one line"></label>
+          <label class="w"><span class="mono" data-ar="المشروع بيعمل إيه؟ *">What does it do? *</span><input name="what" data-req data-ph-ar="مثلاً: بيحجز لك ملعب قريب في دقيقة" placeholder="e.g. Books a pitch near you"></label>
           <div class="w"><span class="mono" data-ar="وصل لفين؟">Where is it now?</span><div class="opts" data-name="stage"><button type="button" data-v="Idea" data-ar="فكرة">Idea</button><button type="button" data-v="Designing" data-ar="بيتصمم">Designing</button><button type="button" data-v="Building" data-ar="بيتبني">Building</button><button type="button" data-v="Live" data-ar="شغال ونازل">Live</button></div></div>
           <label class="w"><span class="mono" data-ar="محتاج مني إيه في المكالمة؟ *">What do you need from the call? *</span><textarea name="need" data-req data-ph-ar="مثلاً: الناس بتسجّل وبتمشي بعد أول يوم، ومش عارفين ليه." placeholder="e.g. People sign up and leave after day one, and we don't know why."></textarea></label>
-          <label class="w"><span class="mono" data-ar="لينكات (فيجما، موقع، ديك)">Links (Figma, site, deck)</span><input name="links" data-ph-ar="اختياري" placeholder="Optional"></label>
+          <label class="w"><span class="mono" data-ar="لينكات: فيجما، موقع، ديك (اختياري)">Links: Figma, site, deck (optional)</span><input name="links" data-ph-ar="مثلاً: figma.com/design/my-app" placeholder="e.g. figma.com/design/my-app"></label>
         </div>
         <!-- hire -->
         <div class="grp w" data-for="hire">
-          <label><span class="mono" data-ar="الشركة *">Company *</span><input name="company" data-req autocomplete="organization"></label>
+          <label><span class="mono" data-ar="الشركة *">Company *</span><input name="company" data-req autocomplete="organization" data-ph-ar="مثلاً: شركة نور للبرمجيات" placeholder="e.g. Noor Software"></label>
           <label><span class="mono" data-ar="الدور أو المشروع *">Role or project *</span><input name="role" data-req data-ph-ar="مثلاً: Lead Product Designer" placeholder="e.g. Lead Product Designer"></label>
-          <label class="w"><span class="mono" data-ar="لينك الوظيفة">Link to the role</span><input name="joblink" data-ph-ar="اختياري" placeholder="Optional"></label>
-          <label class="w"><span class="mono" data-ar="حاجة تانية؟">Anything else?</span><textarea name="note"></textarea></label>
+          <label class="w"><span class="mono" data-ar="لينك الوظيفة (اختياري)">Link to the role (optional)</span><input name="joblink" data-ph-ar="مثلاً: example.com/jobs/designer" placeholder="e.g. example.com/jobs/designer"></label>
+          <label class="w"><span class="mono" data-ar="حاجة تانية؟ (اختياري)">Anything else? (optional)</span><textarea name="note" data-ph-ar="مثلاً: الشغل عن بُعد، ومحتاجين حد يبدأ الشهر الجاي." placeholder="e.g. The role is remote and we want someone to start next month."></textarea></label>
         </div>
       </form>
       <div class="go"><button class="btn" type="button" id="book"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span data-ar="أكّد المكالمة">Confirm the call</span></button>

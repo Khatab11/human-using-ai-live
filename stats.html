@@ -21,6 +21,7 @@ button{background:var(--paper);border:var(--line);box-shadow:4px 4px 0 var(--ink
 button:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 button:active{transform:translate(4px,4px);box-shadow:none}
 button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+input::placeholder{color:var(--mut);opacity:1}
 input{background:var(--paper);border:var(--line);padding:8px 12px;width:100%;direction:ltr}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .top{justify-content:space-between}
@@ -49,7 +50,7 @@ td .bar{height:3px;background:var(--ink);margin-top:4px}
 
   <form id="door" class="box" style="display:grid;gap:12px;max-width:440px">
     <label for="key">مفتاح الـ inbox</label>
-    <input id="key" type="password" autocomplete="current-password" required>
+    <input id="key" type="password" autocomplete="current-password" required placeholder="الصق المفتاح هنا">
     <button type="submit">افتح</button>
     <p id="say" class="mut"></p>
   </form>
