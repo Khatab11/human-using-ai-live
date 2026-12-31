@@ -28,7 +28,7 @@ window.HUACert=(()=>{
     y+=ns*(en?1.08:1.22);t(d.name,start,y,ns,700,INK,undefined,dir,room);
     const say=en?['You finished “AI at Work”, all of it.','You can now use AI in your work.']:['خلّصت كورس «الـAI في الشغل» كامل،','وبقيت تقدر تستخدم الـAI في شغلك.'];
     y+=tall?112:158;for(const l of say){t(l,start,y,tall?52:70,500,INK,undefined,dir,room);y+=tall?78:106}
-    const facts=en?['33 lessons','3 quizzes']:['33 درس','3 امتحانات'];
+    const facts=en?['3 episodes','3 quizzes']:['3 حلقات','3 امتحانات'];
     if(tall)facts.forEach((f,i)=>t(f,start,qy+q-14-(1-i)*62,42,500,'#d2d2cd'));else t(facts.join(' · '),start,y+34,50,500,'#d2d2cd');
     // code
     x.fillStyle=INK;x.fillRect(L+b,by,PW-2*b,barH);
